@@ -1,0 +1,11 @@
+{
+  "data": {
+    "already_completed": true,
+    "message": "报告已生成",
+    "progress": 100,
+    "report_id": "report_952a5d02cad8",
+    "simulation_id": "sim_5c7b6b81e9b9",
+    "status": "completed"
+  },
+  "success": true
+}

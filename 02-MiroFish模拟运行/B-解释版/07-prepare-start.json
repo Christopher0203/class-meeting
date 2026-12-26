@@ -1,0 +1,19 @@
+{
+  "data": {
+    "already_prepared": false,
+    "entity_types": [
+      "StudentLeader",
+      "Student",
+      "Teacher",
+      "SchoolAdministrator",
+      "MediaOperator",
+      "Parent"
+    ],
+    "expected_entities_count": 9,
+    "message": "准备任务已启动，请通过 /api/simulation/prepare/status 查询进度",
+    "simulation_id": "sim_4e921c21a473",
+    "status": "preparing",
+    "task_id": "4fe155c7-07e5-4fcd-bbb5-982bc2b0284a"
+  },
+  "success": true
+}

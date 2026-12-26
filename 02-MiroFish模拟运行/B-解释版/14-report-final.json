@@ -1,0 +1,24 @@
+{
+  "data": {
+    "created_at": "2026-12-26T19:59:23.663618",
+    "error": null,
+    "message": "任务完成",
+    "metadata": {
+      "graph_id": "mirofish_900f0a0ae0574e45",
+      "report_id": "report_37716c652c29",
+      "simulation_id": "sim_4e921c21a473"
+    },
+    "progress": 100,
+    "progress_detail": {},
+    "result": {
+      "report_id": "report_37716c652c29",
+      "simulation_id": "sim_4e921c21a473",
+      "status": "completed"
+    },
+    "status": "completed",
+    "task_id": "926e0ac7-e8c1-44a8-b074-19404dfc19e0",
+    "task_type": "report_generate",
+    "updated_at": "2026-12-26T20:07:19.154854"
+  },
+  "success": true
+}

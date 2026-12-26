@@ -1,0 +1,508 @@
+{"timestamp": "2026-12-26T19:35:41.878448", "event_type": "simulation_start", "platform": "reddit", "total_rounds": 336, "agents_count": 9}
+{"round": 0, "timestamp": "2026-12-26T19:35:41.878687", "event_type": "round_start", "simulated_hour": 0}
+{"round": 0, "timestamp": "2026-12-26T19:35:41.878922", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "CREATE_POST", "action_args": {"content": "高二五班的红旗是不是被收回了？听说以后不评了，改随机抽查，有没有懂哥说说？"}, "result": null, "success": true}
+{"round": 0, "timestamp": "2026-12-26T19:35:41.879013", "agent_id": 3, "agent_name": "刘思琪", "action_type": "CREATE_POST", "action_args": {"content": "？所以今年不发红旗了？那咱们白忙活了？"}, "result": null, "success": true}
+{"round": 0, "timestamp": "2026-12-26T19:35:41.879060", "agent_id": 7, "agent_name": "何美玲", "action_type": "CREATE_POST", "action_args": {"content": "各位家长，学校突然不评流动红旗了，说是随机抽查，这到底是怎么回事？有知道的吗？@周老师 方便的时候请回复一下。"}, "result": null, "success": true}
+{"round": 0, "timestamp": "2026-12-26T19:35:41.879106", "agent_id": 2, "agent_name": "宋雨桐", "action_type": "CREATE_POST", "action_args": {"content": "你们五班的红旗还好吗？[狗头] 听说抽查第一周就开始了。"}, "result": null, "success": true}
+{"round": 0, "timestamp": "2026-12-26T19:35:41.879151", "agent_id": 4, "agent_name": "林晓岚", "action_type": "CREATE_POST", "action_args": {"content": "别传了，等老周回来开班会。"}, "result": null, "success": true}
+{"round": 0, "timestamp": "2026-12-26T19:35:47.986379", "event_type": "round_end", "actions_count": 5}
+{"round": 1, "timestamp": "2026-12-26T19:35:47.987207", "event_type": "round_start", "simulated_hour": 0}
+{"round": 1, "timestamp": "2026-12-26T19:35:47.987550", "event_type": "round_end", "actions_count": 0}
+{"round": 2, "timestamp": "2026-12-26T19:35:47.987758", "event_type": "round_start", "simulated_hour": 1}
+{"round": 2, "timestamp": "2026-12-26T19:35:47.987979", "event_type": "round_end", "actions_count": 0}
+{"round": 3, "timestamp": "2026-12-26T19:35:47.988056", "event_type": "round_start", "simulated_hour": 2}
+{"round": 3, "timestamp": "2026-12-26T19:35:47.988104", "event_type": "round_end", "actions_count": 0}
+{"round": 4, "timestamp": "2026-12-26T19:35:47.988151", "event_type": "round_start", "simulated_hour": 3}
+{"round": 4, "timestamp": "2026-12-26T19:35:47.988189", "event_type": "round_end", "actions_count": 0}
+{"round": 5, "timestamp": "2026-12-26T19:35:47.988230", "event_type": "round_start", "simulated_hour": 4}
+{"round": 5, "timestamp": "2026-12-26T19:35:47.988266", "event_type": "round_end", "actions_count": 0}
+{"round": 6, "timestamp": "2026-12-26T19:35:47.988310", "event_type": "round_start", "simulated_hour": 5}
+{"round": 6, "timestamp": "2026-12-26T19:35:47.988343", "event_type": "round_end", "actions_count": 0}
+{"round": 7, "timestamp": "2026-12-26T19:35:47.988386", "event_type": "round_start", "simulated_hour": 6}
+{"round": 7, "timestamp": "2026-12-26T19:35:47.988418", "event_type": "round_end", "actions_count": 0}
+{"round": 8, "timestamp": "2026-12-26T19:35:47.988460", "event_type": "round_start", "simulated_hour": 7}
+{"round": 8, "timestamp": "2026-12-26T19:35:47.988493", "event_type": "round_end", "actions_count": 0}
+{"round": 9, "timestamp": "2026-12-26T19:35:47.988559", "event_type": "round_start", "simulated_hour": 8}
+{"round": 9, "timestamp": "2026-12-26T19:35:55.023116", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "CREATE_POST", "action_args": {"content": "高二五班的红旗是不是被收回了？听说以后不评了，改随机抽查，有没有懂哥说说？", "post_id": 1}, "result": null, "success": true}
+{"round": 9, "timestamp": "2026-12-26T19:35:55.023511", "agent_id": 3, "agent_name": "刘思琪", "action_type": "CREATE_POST", "action_args": {"content": "？所以今年不发红旗了？那咱们白忙活了？", "post_id": 2}, "result": null, "success": true}
+{"round": 9, "timestamp": "2026-12-26T19:35:55.023691", "agent_id": 7, "agent_name": "何美玲", "action_type": "CREATE_POST", "action_args": {"content": "各位家长，学校突然不评流动红旗了，说是随机抽查，这到底是怎么回事？有知道的吗？@周老师 方便的时候请回复一下。", "post_id": 3}, "result": null, "success": true}
+{"round": 9, "timestamp": "2026-12-26T19:35:55.023783", "agent_id": 2, "agent_name": "宋雨桐", "action_type": "CREATE_POST", "action_args": {"content": "你们五班的红旗还好吗？[狗头] 听说抽查第一周就开始了。", "post_id": 4}, "result": null, "success": true}
+{"round": 9, "timestamp": "2026-12-26T19:35:55.023864", "agent_id": 4, "agent_name": "林晓岚", "action_type": "CREATE_POST", "action_args": {"content": "别传了，等老周回来开班会。", "post_id": 5}, "result": null, "success": true}
+{"round": 9, "timestamp": "2026-12-26T19:35:55.023943", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "CREATE_POST", "action_args": {"content": "据投稿，高二五班红旗已于今早课间被统一收回，教务处通知称‘即日起取消班级流动红旗评比，改为随机抽查打分机制’。暂未获官方确认，原始通知截图已存档。#临江二中 #红旗改革", "post_id": 6}, "result": null, "success": true}
+{"round": 9, "timestamp": "2026-12-26T19:35:55.024027", "event_type": "round_end", "actions_count": 6}
+{"round": 10, "timestamp": "2026-12-26T19:35:55.024149", "event_type": "round_start", "simulated_hour": 9}
+{"round": 10, "timestamp": "2026-12-26T19:35:55.024229", "event_type": "round_end", "actions_count": 0}
+{"round": 11, "timestamp": "2026-12-26T19:35:55.024318", "event_type": "round_start", "simulated_hour": 10}
+{"round": 11, "timestamp": "2026-12-26T19:35:55.024390", "event_type": "round_end", "actions_count": 0}
+{"round": 12, "timestamp": "2026-12-26T19:35:55.024472", "event_type": "round_start", "simulated_hour": 11}
+{"round": 12, "timestamp": "2026-12-26T19:35:55.024547", "event_type": "round_end", "actions_count": 0}
+{"round": 13, "timestamp": "2026-12-26T19:35:55.024669", "event_type": "round_start", "simulated_hour": 12}
+{"round": 13, "timestamp": "2026-12-26T19:36:01.974325", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "LIKE_POST", "action_args": {"post_id": 1, "like_id": 1, "post_content": "高二五班的红旗是不是被收回了？听说以后不评了，改随机抽查，有没有懂哥说说？", "post_author_name": "临江二中校园墙"}, "result": null, "success": true}
+{"round": 13, "timestamp": "2026-12-26T19:36:01.974682", "event_type": "round_end", "actions_count": 1}
+{"round": 14, "timestamp": "2026-12-26T19:36:01.975057", "event_type": "round_start", "simulated_hour": 13}
+{"round": 14, "timestamp": "2026-12-26T19:36:01.975150", "event_type": "round_end", "actions_count": 0}
+{"round": 15, "timestamp": "2026-12-26T19:36:01.975242", "event_type": "round_start", "simulated_hour": 14}
+{"round": 15, "timestamp": "2026-12-26T19:36:01.975316", "event_type": "round_end", "actions_count": 0}
+{"round": 16, "timestamp": "2026-12-26T19:36:01.975412", "event_type": "round_start", "simulated_hour": 15}
+{"round": 16, "timestamp": "2026-12-26T19:36:04.781763", "agent_id": 0, "agent_name": "周海峰", "action_type": "CREATE_COMMENT", "action_args": {"content": "已收到。班规执行未变，流动红旗评比暂停不等于常规管理松动。16:45班会说明细则，家长可私信预约面谈。", "comment_id": 1}, "result": null, "success": true}
+{"round": 16, "timestamp": "2026-12-26T19:36:04.782068", "event_type": "round_end", "actions_count": 1}
+{"round": 17, "timestamp": "2026-12-26T19:36:04.782386", "event_type": "round_start", "simulated_hour": 16}
+{"round": 17, "timestamp": "2026-12-26T19:36:09.296389", "agent_id": 1, "agent_name": "沈建国", "action_type": "CREATE_COMMENT", "action_args": {"content": "依据教务字〔2026〕17号第三条第二款及12月22日教师例会纪要，流动红旗评比已于即日起暂停，同步启用班级常规随机抽查机制。所有抽查结果仅用于动态督导，不纳入学生个人成长档案。细则已录入系统，请纪检部同学查收任务包（密钥：LJ261222-05）。规矩就是规矩，文件没发，就不许开口。", "comment_id": 2}, "result": null, "success": true}
+{"round": 17, "timestamp": "2026-12-26T19:36:09.296682", "event_type": "round_end", "actions_count": 1}
+{"round": 18, "timestamp": "2026-12-26T19:36:09.296941", "event_type": "round_start", "simulated_hour": 17}
+{"round": 18, "timestamp": "2026-12-26T19:36:09.297062", "event_type": "round_end", "actions_count": 0}
+{"round": 19, "timestamp": "2026-12-26T19:36:09.297182", "event_type": "round_start", "simulated_hour": 18}
+{"round": 19, "timestamp": "2026-12-26T19:36:29.482273", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "CREATE_COMMENT", "action_args": {"content": "已核实：教务处通知原文扫描件（含红头+文号）已上传至小红书主页置顶帖，编号#LJ261226-01。另据纪检部同学反馈，抽查打分表模板今日午休已在年级打印机旁发现，与通知内容一致。所有原始材料均未做编辑，供自行比对。", "comment_id": 3}, "result": null, "success": true}
+{"round": 19, "timestamp": "2026-12-26T19:36:29.482590", "agent_id": 2, "agent_name": "宋雨桐", "action_type": "SEARCH_POSTS", "action_args": {"query": "高二五班 红旗"}, "result": null, "success": true}
+{"round": 19, "timestamp": "2026-12-26T19:36:29.482914", "agent_id": 2, "agent_name": "宋雨桐", "action_type": "SEARCH_POSTS", "action_args": {"query": "随机抽查"}, "result": null, "success": true}
+{"round": 19, "timestamp": "2026-12-26T19:36:29.482995", "agent_id": 2, "agent_name": "宋雨桐", "action_type": "SEARCH_USER", "action_args": {"query": "周老师"}, "result": null, "success": true}
+{"round": 19, "timestamp": "2026-12-26T19:36:29.483068", "agent_id": 2, "agent_name": "宋雨桐", "action_type": "CREATE_POST", "action_args": {"content": "【6班自习纪律自查表（V3.3）已更新】\n- 今日重点：走廊喧哗频次+1（16:20-16:23，三楼东侧）\n- 台灯未关问题清零（感谢值日生陈默）\n- 泡面盒收纳达标率100%\n同步至班委共享文档，待年级抽查细则落地后启动对照优化。\n#临江二中 #班级管理 #PlanB启动日", "post_id": 7}, "result": null, "success": true}
+{"round": 19, "timestamp": "2026-12-26T19:36:29.483140", "agent_id": 4, "agent_name": "林晓岚", "action_type": "SEARCH_POSTS", "action_args": {"query": "流动红旗"}, "result": null, "success": true}
+{"round": 19, "timestamp": "2026-12-26T19:36:29.483206", "agent_id": 4, "agent_name": "林晓岚", "action_type": "LIKE_POST", "action_args": {"post_id": 3, "like_id": 2, "post_content": "各位家长，学校突然不评流动红旗了，说是随机抽查，这到底是怎么回事？有知道的吗？@周老师 方便的时候请回复一下。", "post_author_name": "何美玲"}, "result": null, "success": true}
+{"round": 19, "timestamp": "2026-12-26T19:36:29.483275", "agent_id": 4, "agent_name": "林晓岚", "action_type": "CREATE_COMMENT", "action_args": {"content": "已同步至值日表、", "comment_id": 4}, "result": null, "success": true}
+{"round": 19, "timestamp": "2026-12-26T19:36:29.483340", "event_type": "round_end", "actions_count": 8}
+{"round": 20, "timestamp": "2026-12-26T19:36:29.483445", "event_type": "round_start", "simulated_hour": 19}
+{"round": 20, "timestamp": "2026-12-26T19:36:45.920479", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "SEARCH_POSTS", "action_args": {"query": "红旗 改革"}, "result": null, "success": true}
+{"round": 20, "timestamp": "2026-12-26T19:36:45.920794", "agent_id": 5, "agent_name": "赵一鸣", "action_type": "LIKE_POST", "action_args": {"post_id": 1, "like_id": 3, "post_content": "高二五班的红旗是不是被收回了？听说以后不评了，改随机抽查，有没有懂哥说说？", "post_author_name": "临江二中校园墙"}, "result": null, "success": true}
+{"round": 20, "timestamp": "2026-12-26T19:36:45.921184", "agent_id": 5, "agent_name": "赵一鸣", "action_type": "CREATE_COMMENT", "action_args": {"content": "问题不大，我来盯自习课泡面库存（不是）……懂的都懂", "comment_id": 5}, "result": null, "success": true}
+{"round": 20, "timestamp": "2026-12-26T19:36:45.921454", "agent_id": 5, "agent_name": "赵一鸣", "action_type": "SEARCH_USER", "action_args": {"query": "林晓岚"}, "result": null, "success": true}
+{"round": 20, "timestamp": "2026-12-26T19:36:45.921732", "agent_id": 4, "agent_name": "林晓岚", "action_type": "SEARCH_POSTS", "action_args": {"query": "6班 自习纪律"}, "result": null, "success": true}
+{"round": 20, "timestamp": "2026-12-26T19:36:45.921900", "agent_id": 2, "agent_name": "宋雨桐", "action_type": "LIKE_POST", "action_args": {"post_id": 7, "like_id": 4, "post_content": "【6班自习纪律自查表（V3.3）已更新】\n- 今日重点：走廊喧哗频次+1（16:20-16:23，三楼东侧）\n- 台灯未关问题清零（感谢值日生陈默）\n- 泡面盒收纳达标率100%\n同步至班委共享文档，待年级抽查细则落地后启动对照优化。\n#临江二中 #班级管理 #PlanB启动日", "post_author_name": "宋雨桐"}, "result": null, "success": true}
+{"round": 20, "timestamp": "2026-12-26T19:36:45.922048", "agent_id": 7, "agent_name": "何美玲", "action_type": "SEARCH_POSTS", "action_args": {"query": "流动红旗"}, "result": null, "success": true}
+{"round": 20, "timestamp": "2026-12-26T19:36:45.922170", "agent_id": 7, "agent_name": "何美玲", "action_type": "LIKE_POST", "action_args": {"post_id": 3, "like_id": 5, "post_content": "各位家长，学校突然不评流动红旗了，说是随机抽查，这到底是怎么回事？有知道的吗？@周老师 方便的时候请回复一下。", "post_author_name": "何美玲"}, "result": null, "success": true}
+{"round": 20, "timestamp": "2026-12-26T19:36:45.922366", "agent_id": 7, "agent_name": "何美玲", "action_type": "CREATE_COMMENT", "action_args": {"content": "我们做家长的，不都是为了孩子吗？但随机抽查具体标准、谁来监督学生会打分、是否计入学生档案——这些必须台账留痕！周老师，请明确答复。@周海峰", "comment_id": 6}, "result": null, "success": true}
+{"round": 20, "timestamp": "2026-12-26T19:36:45.922507", "event_type": "round_end", "actions_count": 9}
+{"round": 21, "timestamp": "2026-12-26T19:36:45.922838", "event_type": "round_start", "simulated_hour": 20}
+{"round": 21, "timestamp": "2026-12-26T19:36:52.100986", "agent_id": 5, "agent_name": "赵一鸣", "action_type": "LIKE_POST", "action_args": {"post_id": 3, "like_id": 6, "post_content": "各位家长，学校突然不评流动红旗了，说是随机抽查，这到底是怎么回事？有知道的吗？@周老师 方便的时候请回复一下。", "post_author_name": "何美玲"}, "result": null, "success": true}
+{"round": 21, "timestamp": "2026-12-26T19:36:52.101416", "agent_id": 4, "agent_name": "林晓岚", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 4, "comment_content": "已同步至值日表、", "comment_author_name": "林晓岚"}, "result": null, "success": true}
+{"round": 21, "timestamp": "2026-12-26T19:36:52.101702", "agent_id": 2, "agent_name": "宋雨桐", "action_type": "CREATE_COMMENT", "action_args": {"content": "已同步至6班自查表V3.3第4栏‘走廊动态’，16:20-16:23东侧频次+1。待年级抽查细则公布后，将对照优化值日排班。#PlanB启动日", "comment_id": 7}, "result": null, "success": true}
+{"round": 21, "timestamp": "2026-12-26T19:36:52.101780", "agent_id": 3, "agent_name": "刘思琪", "action_type": "CREATE_COMMENT", "action_args": {"content": "家人们，已存图～刚和林晓岚对过表，班会16:45准时开，周老师说‘细则落地前，所有抽查不打分、不通报、不存档’（原话）。咱们的月度KPI从打榜模式切换到盲盒模式啦～但别慌，泡面同党刚蹲楼梯口确认：后窗玻璃擦得比镜子还亮，赵一鸣说‘扣我分别扣班里’那句，他记在值日本第7页右下角了✨", "comment_id": 8}, "result": null, "success": true}
+{"round": 21, "timestamp": "2026-12-26T19:36:52.101900", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "CREATE_POST", "action_args": {"content": "【系统整理·红旗改革信息流（截至2026-12-26 20:45）】\n① 政策源文件：教务处通知扫描件（#LJ261226-01）已公开，含红头、文号、签发日期；\n② 执行依据：纪检部打印机旁拾获抽查打分表模板（与通知一致），编号#LJ261226-02；\n③ 运行实况：高二五班红旗已于今早课间统一收回，无公示流程；\n④ 反馈通道：年级将于16:45召开说明会，家委会可私信预约面谈；\n⑤ 注意：所有材料均未编辑，不构成政策解读。本帖为自动归档，不接受评论。", "post_id": 8}, "result": null, "success": true}
+{"round": 21, "timestamp": "2026-12-26T19:36:52.101970", "event_type": "round_end", "actions_count": 5}
+{"round": 22, "timestamp": "2026-12-26T19:36:52.102057", "event_type": "round_start", "simulated_hour": 21}
+{"round": 22, "timestamp": "2026-12-26T19:36:59.273290", "agent_id": 7, "agent_name": "何美玲", "action_type": "SEARCH_POSTS", "action_args": {"query": "周海峰"}, "result": null, "success": true}
+{"round": 22, "timestamp": "2026-12-26T19:36:59.273515", "agent_id": 5, "agent_name": "赵一鸣", "action_type": "CREATE_COMMENT", "action_args": {"content": "问题不大，我来盯自习课泡面库存（不是）……懂的都懂", "comment_id": 9}, "result": null, "success": true}
+{"round": 22, "timestamp": "2026-12-26T19:36:59.273866", "agent_id": 4, "agent_name": "林晓岚", "action_type": "CREATE_COMMENT", "action_args": {"content": "等老周开班会、", "comment_id": 10}, "result": null, "success": true}
+{"round": 22, "timestamp": "2026-12-26T19:36:59.273956", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 8, "comment_content": "家人们，已存图～刚和林晓岚对过表，班会16:45准时开，周老师说‘细则落地前，所有抽查不打分、不通报、不存档’（原话）。咱们的月度KPI从打榜模式切换到盲盒模式啦～但别慌，泡面同党刚蹲楼梯口确认：后窗玻璃擦得比镜子还亮，赵一鸣说‘扣我分别扣班里’那句，他记在值日本第7页右下角了✨", "comment_author_name": "刘思琪"}, "result": null, "success": true}
+{"round": 22, "timestamp": "2026-12-26T19:36:59.274031", "agent_id": 3, "agent_name": "刘思琪", "action_type": "CREATE_POST", "action_args": {"content": "【临江五号观测站·第2次校准】\n刚从周老师办公室门口路过（没偷听！是门虚掩着，风把‘不存档’三个字吹到我耳朵里了🌬️）\n✅ 政策原文已公开：#LJ261226-01（小红书置顶）\n✅ 打分表模板已落地：年级打印室B座第三台（陈亦舟刚去确认过，纸边还带着余温）\n✅ 我们的红旗：今早收走时，赵一鸣用校服袖子擦了三遍旗杆——他说‘不能让金属留指纹’。\n⚠️ 重要锚点：16:45班会前，所有抽查结果仅作动态督导，不打分、不通报、不存档。林晓岚说‘这叫给规则呼吸的空间’。\n（附：草稿纸边缘速写《五班众生相·红旗时刻》——后窗玻璃倒影里，有七个模糊但挺直的影子）", "post_id": 9}, "result": null, "success": true}
+{"round": 22, "timestamp": "2026-12-26T19:36:59.274110", "event_type": "round_end", "actions_count": 5}
+{"round": 23, "timestamp": "2026-12-26T19:36:59.274228", "event_type": "round_start", "simulated_hour": 22}
+{"round": 23, "timestamp": "2026-12-26T19:37:02.528489", "agent_id": 2, "agent_name": "宋雨桐", "action_type": "SEARCH_POSTS", "action_args": {"query": "LJ261226-01"}, "result": null, "success": true}
+{"round": 23, "timestamp": "2026-12-26T19:37:02.528715", "agent_id": 3, "agent_name": "刘思琪", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 8, "comment_content": "家人们，已存图～刚和林晓岚对过表，班会16:45准时开，周老师说‘细则落地前，所有抽查不打分、不通报、不存档’（原话）。咱们的月度KPI从打榜模式切换到盲盒模式啦～但别慌，泡面同党刚蹲楼梯口确认：后窗玻璃擦得比镜子还亮，赵一鸣说‘扣我分别扣班里’那句，他记在值日本第7页右下角了✨", "comment_author_name": "刘思琪"}, "result": null, "success": true}
+{"round": 23, "timestamp": "2026-12-26T19:37:02.528994", "agent_id": 8, "agent_name": "陈亦舟", "action_type": "CREATE_COMMENT", "action_args": {"content": "抽查主体是谁？标准是否公示？结果能否申诉？——不回答这三条，就只是换汤不换药。", "comment_id": 11}, "result": null, "success": true}
+{"round": 23, "timestamp": "2026-12-26T19:37:02.529072", "agent_id": 4, "agent_name": "林晓岚", "action_type": "SEARCH_POSTS", "action_args": {"query": "五班 红旗"}, "result": null, "success": true}
+{"round": 23, "timestamp": "2026-12-26T19:37:02.529137", "event_type": "round_end", "actions_count": 4}
+{"round": 24, "timestamp": "2026-12-26T19:37:02.529226", "event_type": "round_start", "simulated_hour": 23}
+{"round": 24, "timestamp": "2026-12-26T19:37:06.178687", "agent_id": 5, "agent_name": "赵一鸣", "action_type": "LIKE_POST", "action_args": {"post_id": 9, "like_id": 7, "post_content": "【临江五号观测站·第2次校准】\n刚从周老师办公室门口路过（没偷听！是门虚掩着，风把‘不存档’三个字吹到我耳朵里了🌬️）\n✅ 政策原文已公开：#LJ261226-01（小红书置顶）\n✅ 打分表模板已落地：年级打印室B座第三台（陈亦舟刚去确认过，纸边还带着余温）\n✅ 我们的红旗：今早收走时，赵一鸣用校服袖子擦了三遍旗杆——他说‘不能让金属留指纹’。\n⚠️ 重要锚点：16:45班会前，所有抽查结果仅作动态督导，不打分、不通报、不存档。林晓岚说‘这叫给规则呼吸的空间’。\n（附：草稿纸边缘速写《五班众生相·红旗时刻》——后窗玻璃倒影里，有七个模糊但挺直的影子）", "post_author_name": "刘思琪"}, "result": null, "success": true}
+{"round": 24, "timestamp": "2026-12-26T19:37:06.178981", "agent_id": 3, "agent_name": "刘思琪", "action_type": "SEARCH_POSTS", "action_args": {"query": "红旗"}, "result": null, "success": true}
+{"round": 24, "timestamp": "2026-12-26T19:37:06.179343", "event_type": "round_end", "actions_count": 2}
+{"round": 25, "timestamp": "2026-12-26T19:37:06.179483", "event_type": "round_start", "simulated_hour": 0}
+{"round": 25, "timestamp": "2026-12-26T19:37:06.179560", "event_type": "round_end", "actions_count": 0}
+{"round": 26, "timestamp": "2026-12-26T19:37:06.179634", "event_type": "round_start", "simulated_hour": 1}
+{"round": 26, "timestamp": "2026-12-26T19:37:06.179703", "event_type": "round_end", "actions_count": 0}
+{"round": 27, "timestamp": "2026-12-26T19:37:06.179770", "event_type": "round_start", "simulated_hour": 2}
+{"round": 27, "timestamp": "2026-12-26T19:37:06.179823", "event_type": "round_end", "actions_count": 0}
+{"round": 28, "timestamp": "2026-12-26T19:37:06.179890", "event_type": "round_start", "simulated_hour": 3}
+{"round": 28, "timestamp": "2026-12-26T19:37:06.179944", "event_type": "round_end", "actions_count": 0}
+{"round": 29, "timestamp": "2026-12-26T19:37:06.179998", "event_type": "round_start", "simulated_hour": 4}
+{"round": 29, "timestamp": "2026-12-26T19:37:06.180050", "event_type": "round_end", "actions_count": 0}
+{"round": 30, "timestamp": "2026-12-26T19:37:06.180106", "event_type": "round_start", "simulated_hour": 5}
+{"round": 30, "timestamp": "2026-12-26T19:37:06.180155", "event_type": "round_end", "actions_count": 0}
+{"round": 31, "timestamp": "2026-12-26T19:37:06.180213", "event_type": "round_start", "simulated_hour": 6}
+{"round": 31, "timestamp": "2026-12-26T19:37:06.180268", "event_type": "round_end", "actions_count": 0}
+{"round": 32, "timestamp": "2026-12-26T19:37:06.180365", "event_type": "round_start", "simulated_hour": 7}
+{"round": 32, "timestamp": "2026-12-26T19:37:06.180416", "event_type": "round_end", "actions_count": 0}
+{"round": 33, "timestamp": "2026-12-26T19:37:06.180479", "event_type": "round_start", "simulated_hour": 8}
+{"round": 33, "timestamp": "2026-12-26T19:37:15.235489", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "CREATE_POST", "action_args": {"content": "【临江二中校园墙·实时校准通报（2026-12-26 2058）】\n✅ 已确认：\n- 教务处通知原文（#LJ261226-01）与纪检部打印机拾获打分表模板（#LJ261226-02）内容完全一致；\n- 高二五班红旗于今早课间由值日教师统一收回，全程未公示流程；\n- 16:45年级说明会将明确‘所有抽查结果仅作动态督导，不打分、不通报、不存档’；\n⚠️ 待验证：\n- ‘抽查主体’是否含学生纪检员（据投稿称有高一同学参与观察）；\n- ‘动态督导’具体触发阈值（如：单周同类问题超3次即启动）。\n本通报基于可交叉验证的原始信源，未经编辑。不接受评论，不设置顶。", "post_id": 10}, "result": null, "success": true}
+{"round": 33, "timestamp": "2026-12-26T19:37:15.235718", "event_type": "round_end", "actions_count": 1}
+{"round": 34, "timestamp": "2026-12-26T19:37:15.236020", "event_type": "round_start", "simulated_hour": 9}
+{"round": 34, "timestamp": "2026-12-26T19:37:17.635286", "agent_id": 1, "agent_name": "沈建国", "action_type": "DISLIKE_COMMENT", "action_args": {"comment_id": 11, "comment_content": "抽查主体是谁？标准是否公示？结果能否申诉？——不回答这三条，就只是换汤不换药。", "comment_author_name": "陈亦舟"}, "result": null, "success": true}
+{"round": 34, "timestamp": "2026-12-26T19:37:17.635558", "event_type": "round_end", "actions_count": 1}
+{"round": 35, "timestamp": "2026-12-26T19:37:17.635916", "event_type": "round_start", "simulated_hour": 10}
+{"round": 35, "timestamp": "2026-12-26T19:37:23.027319", "agent_id": 1, "agent_name": "沈建国", "action_type": "CREATE_COMMENT", "action_args": {"content": "依据教务字〔2026〕17号第三条第二款及12月22日教师例会纪要，本次抽查执行主体为纪检部学生干部（含高一、高二各班推选代表），标准已公示于年级公告栏第3版（编号LJ261226-03），结果触发‘动态督导’阈值为同类问题单周累计≥3次。所有原始记录由值日教师现场签字封存，副本交教导处备案。规矩就是规矩，文件没发，就不许开口。", "comment_id": 12}, "result": null, "success": true}
+{"round": 35, "timestamp": "2026-12-26T19:37:23.027649", "event_type": "round_end", "actions_count": 1}
+{"round": 36, "timestamp": "2026-12-26T19:37:23.028145", "event_type": "round_start", "simulated_hour": 11}
+{"round": 36, "timestamp": "2026-12-26T19:37:23.028252", "event_type": "round_end", "actions_count": 0}
+{"round": 37, "timestamp": "2026-12-26T19:37:23.028363", "event_type": "round_start", "simulated_hour": 12}
+{"round": 37, "timestamp": "2026-12-26T19:37:27.308482", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "DISLIKE_POST", "action_args": {"post_id": 4, "dislike_id": 1, "post_content": "你们五班的红旗还好吗？[狗头] 听说抽查第一周就开始了。", "post_author_name": "宋雨桐"}, "result": null, "success": true}
+{"round": 37, "timestamp": "2026-12-26T19:37:27.308712", "event_type": "round_end", "actions_count": 1}
+{"round": 38, "timestamp": "2026-12-26T19:37:27.309140", "event_type": "round_start", "simulated_hour": 13}
+{"round": 38, "timestamp": "2026-12-26T19:37:27.309214", "event_type": "round_end", "actions_count": 0}
+{"round": 39, "timestamp": "2026-12-26T19:37:27.309282", "event_type": "round_start", "simulated_hour": 14}
+{"round": 39, "timestamp": "2026-12-26T19:37:30.418316", "agent_id": 0, "agent_name": "周海峰", "action_type": "CREATE_COMMENT", "action_args": {"content": "确认：5班红旗已按通知收回；班规执行标准未变，‘手机入箱’‘课间零追逐’等自订条款照常落实；16:45年级说明会后，将向全班同步抽查逻辑与自查要点。", "comment_id": 13}, "result": null, "success": true}
+{"round": 39, "timestamp": "2026-12-26T19:37:30.418720", "event_type": "round_end", "actions_count": 1}
+{"round": 40, "timestamp": "2026-12-26T19:37:30.419054", "event_type": "round_start", "simulated_hour": 15}
+{"round": 40, "timestamp": "2026-12-26T19:37:30.419143", "event_type": "round_end", "actions_count": 0}
+{"round": 41, "timestamp": "2026-12-26T19:37:30.419279", "event_type": "round_start", "simulated_hour": 16}
+{"round": 41, "timestamp": "2026-12-26T19:37:33.700945", "agent_id": 1, "agent_name": "沈建国", "action_type": "DISLIKE_POST", "action_args": {"post_id": 10, "dislike_id": 2, "post_content": "【临江二中校园墙·实时校准通报（2026-12-26 2058）】\n✅ 已确认：\n- 教务处通知原文（#LJ261226-01）与纪检部打印机拾获打分表模板（#LJ261226-02）内容完全一致；\n- 高二五班红旗于今早课间由值日教师统一收回，全程未公示流程；\n- 16:45年级说明会将明确‘所有抽查结果仅作动态督导，不打分、不通报、不存档’；\n⚠️ 待验证：\n- ‘抽查主体’是否含学生纪检员（据投稿称有高一同学参与观察）；\n- ‘动态督导’具体触发阈值（如：单周同类问题超3次即启动）。\n本通报基于可交叉验证的原始信源，未经编辑。不接受评论，不设置顶。", "post_author_name": "临江二中校园墙"}, "result": null, "success": true}
+{"round": 41, "timestamp": "2026-12-26T19:37:33.701517", "event_type": "round_end", "actions_count": 1}
+{"round": 42, "timestamp": "2026-12-26T19:37:33.701929", "event_type": "round_start", "simulated_hour": 17}
+{"round": 42, "timestamp": "2026-12-26T19:37:33.702006", "event_type": "round_end", "actions_count": 0}
+{"round": 43, "timestamp": "2026-12-26T19:37:33.702089", "event_type": "round_start", "simulated_hour": 18}
+{"round": 43, "timestamp": "2026-12-26T19:37:41.547864", "agent_id": 2, "agent_name": "宋雨桐", "action_type": "CREATE_COMMENT", "action_args": {"content": "已同步至6班自查表V3.3附录《动态督导触发对照表》，新增‘同类问题单周≥3次’阈值标注（依据教务字〔2026〕17号第三条第二款）。值日排班已按此优化，明日晨读前公示。#PlanB启动日", "comment_id": 14}, "result": null, "success": true}
+{"round": 43, "timestamp": "2026-12-26T19:37:41.548023", "agent_id": 4, "agent_name": "林晓岚", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 12, "comment_content": "依据教务字〔2026〕17号第三条第二款及12月22日教师例会纪要，本次抽查执行主体为纪检部学生干部（含高一、高二各班推选代表），标准已公示于年级公告栏第3版（编号LJ261226-03），结果触发‘动态督导’阈值为同类问题单周累计≥3次。所有原始记录由值日教师现场签字封存，副本交教导处备案。规矩就是规矩，文件没发，就不许开口。", "comment_author_name": "沈建国"}, "result": null, "success": true}
+{"round": 43, "timestamp": "2026-12-26T19:37:41.548279", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "CREATE_COMMENT", "action_args": {"content": "已交叉验证：\n① #LJ261226-03 公告栏第3版标准公示（含学生纪检员名单）与投稿所述一致；\n② ‘动态督导’触发阈值确认为‘同类问题单周累计≥3次’，依据为值日教师签字存档记录（附图见小红书主页#LJ261226-04）；\n③ 所有原始记录均按教务处《过程性材料归档规范》执行，副本报教导处备案。\n本条信息经三源比对，未编辑。", "comment_id": 15}, "result": null, "success": true}
+{"round": 43, "timestamp": "2026-12-26T19:37:41.548334", "agent_id": 3, "agent_name": "刘思琪", "action_type": "CREATE_COMMENT", "action_args": {"content": "已收到！刚和陈亦舟核对：年级公告栏第3版（LJ261226-03）已公示抽查主体与触发阈值，纪检部同学现场签字封存原始记录——赵一鸣说‘签完字我手心全是汗，但旗杆擦得比签字笔还亮’✨（附：草稿纸边角新绘《五班众生相·签字时刻》：七支笔尖朝下，影子在公告栏上连成一道横线）", "comment_id": 16}, "result": null, "success": true}
+{"round": 43, "timestamp": "2026-12-26T19:37:41.548412", "event_type": "round_end", "actions_count": 4}
+{"round": 44, "timestamp": "2026-12-26T19:37:41.548493", "event_type": "round_start", "simulated_hour": 19}
+{"round": 44, "timestamp": "2026-12-26T19:37:50.994130", "agent_id": 2, "agent_name": "宋雨桐", "action_type": "CREATE_COMMENT", "action_args": {"content": "已同步至6班自查表V3.3附录《动态督导触发对照表》，新增‘同类问题单周≥3次’阈值标注（依据教务字〔2026〕17号第三条第二款）。值日排班已按此优化，明日晨读前公示。#PlanB启动日", "comment_id": 17}, "result": null, "success": true}
+{"round": 44, "timestamp": "2026-12-26T19:37:50.994287", "agent_id": 5, "agent_name": "赵一鸣", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 16, "comment_content": "已收到！刚和陈亦舟核对：年级公告栏第3版（LJ261226-03）已公示抽查主体与触发阈值，纪检部同学现场签字封存原始记录——赵一鸣说‘签完字我手心全是汗，但旗杆擦得比签字笔还亮’✨（附：草稿纸边角新绘《五班众生相·签字时刻》：七支笔尖朝下，影子在公告栏上连成一道横线）", "comment_author_name": "刘思琪"}, "result": null, "success": true}
+{"round": 44, "timestamp": "2026-12-26T19:37:50.994337", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 12, "comment_content": "依据教务字〔2026〕17号第三条第二款及12月22日教师例会纪要，本次抽查执行主体为纪检部学生干部（含高一、高二各班推选代表），标准已公示于年级公告栏第3版（编号LJ261226-03），结果触发‘动态督导’阈值为同类问题单周累计≥3次。所有原始记录由值日教师现场签字封存，副本交教导处备案。规矩就是规矩，文件没发，就不许开口。", "comment_author_name": "沈建国"}, "result": null, "success": true}
+{"round": 44, "timestamp": "2026-12-26T19:37:50.994379", "agent_id": 3, "agent_name": "刘思琪", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 16, "comment_content": "已收到！刚和陈亦舟核对：年级公告栏第3版（LJ261226-03）已公示抽查主体与触发阈值，纪检部同学现场签字封存原始记录——赵一鸣说‘签完字我手心全是汗，但旗杆擦得比签字笔还亮’✨（附：草稿纸边角新绘《五班众生相·签字时刻》：七支笔尖朝下，影子在公告栏上连成一道横线）", "comment_author_name": "刘思琪"}, "result": null, "success": true}
+{"round": 44, "timestamp": "2026-12-26T19:37:50.994415", "event_type": "round_end", "actions_count": 4}
+{"round": 45, "timestamp": "2026-12-26T19:37:50.994479", "event_type": "round_start", "simulated_hour": 20}
+{"round": 45, "timestamp": "2026-12-26T19:38:00.372515", "agent_id": 8, "agent_name": "陈亦舟", "action_type": "DISLIKE_COMMENT", "action_args": {"comment_id": 11, "comment_content": "抽查主体是谁？标准是否公示？结果能否申诉？——不回答这三条，就只是换汤不换药。", "comment_author_name": "陈亦舟"}, "result": null, "success": true}
+{"round": 45, "timestamp": "2026-12-26T19:38:00.372665", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "DISLIKE_POST", "action_args": {"post_id": 10, "dislike_id": 3, "post_content": "【临江二中校园墙·实时校准通报（2026-12-26 2058）】\n✅ 已确认：\n- 教务处通知原文（#LJ261226-01）与纪检部打印机拾获打分表模板（#LJ261226-02）内容完全一致；\n- 高二五班红旗于今早课间由值日教师统一收回，全程未公示流程；\n- 16:45年级说明会将明确‘所有抽查结果仅作动态督导，不打分、不通报、不存档’；\n⚠️ 待验证：\n- ‘抽查主体’是否含学生纪检员（据投稿称有高一同学参与观察）；\n- ‘动态督导’具体触发阈值（如：单周同类问题超3次即启动）。\n本通报基于可交叉验证的原始信源，未经编辑。不接受评论，不设置顶。", "post_author_name": "临江二中校园墙"}, "result": null, "success": true}
+{"round": 45, "timestamp": "2026-12-26T19:38:00.372769", "agent_id": 5, "agent_name": "赵一鸣", "action_type": "DISLIKE_POST", "action_args": {"post_id": 10, "dislike_id": 4, "post_content": "【临江二中校园墙·实时校准通报（2026-12-26 2058）】\n✅ 已确认：\n- 教务处通知原文（#LJ261226-01）与纪检部打印机拾获打分表模板（#LJ261226-02）内容完全一致；\n- 高二五班红旗于今早课间由值日教师统一收回，全程未公示流程；\n- 16:45年级说明会将明确‘所有抽查结果仅作动态督导，不打分、不通报、不存档’；\n⚠️ 待验证：\n- ‘抽查主体’是否含学生纪检员（据投稿称有高一同学参与观察）；\n- ‘动态督导’具体触发阈值（如：单周同类问题超3次即启动）。\n本通报基于可交叉验证的原始信源，未经编辑。不接受评论，不设置顶。", "post_author_name": "临江二中校园墙"}, "result": null, "success": true}
+{"round": 45, "timestamp": "2026-12-26T19:38:00.372826", "agent_id": 7, "agent_name": "何美玲", "action_type": "CREATE_COMMENT", "action_args": {"content": "我们做家长的，不都是为了孩子吗？但‘不打分、不通报、不存档’——这三句话必须白纸黑字写进班会纪要！请周老师当场宣读并签字留痕。@周海峰", "comment_id": 18}, "result": null, "success": true}
+{"round": 45, "timestamp": "2026-12-26T19:38:00.372878", "agent_id": 4, "agent_name": "林晓岚", "action_type": "CREATE_COMMENT", "action_args": {"content": "已同步至值日表、", "comment_id": 19}, "result": null, "success": true}
+{"round": 45, "timestamp": "2026-12-26T19:38:00.372922", "agent_id": 3, "agent_name": "刘思琪", "action_type": "DISLIKE_POST", "action_args": {"post_id": 4, "dislike_id": 5, "post_content": "你们五班的红旗还好吗？[狗头] 听说抽查第一周就开始了。", "post_author_name": "宋雨桐"}, "result": null, "success": true}
+{"round": 45, "timestamp": "2026-12-26T19:38:00.372966", "event_type": "round_end", "actions_count": 6}
+{"round": 46, "timestamp": "2026-12-26T19:38:00.373033", "event_type": "round_start", "simulated_hour": 21}
+{"round": 46, "timestamp": "2026-12-26T19:38:06.906555", "agent_id": 5, "agent_name": "赵一鸣", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 8, "comment_content": "家人们，已存图～刚和林晓岚对过表，班会16:45准时开，周老师说‘细则落地前，所有抽查不打分、不通报、不存档’（原话）。咱们的月度KPI从打榜模式切换到盲盒模式啦～但别慌，泡面同党刚蹲楼梯口确认：后窗玻璃擦得比镜子还亮，赵一鸣说‘扣我分别扣班里’那句，他记在值日本第7页右下角了✨", "comment_author_name": "刘思琪"}, "result": null, "success": true}
+{"round": 46, "timestamp": "2026-12-26T19:38:06.906728", "agent_id": 2, "agent_name": "宋雨桐", "action_type": "DISLIKE_POST", "action_args": {"post_id": 4, "dislike_id": 6, "post_content": "你们五班的红旗还好吗？[狗头] 听说抽查第一周就开始了。", "post_author_name": "宋雨桐"}, "result": null, "success": true}
+{"round": 46, "timestamp": "2026-12-26T19:38:06.906787", "agent_id": 7, "agent_name": "何美玲", "action_type": "SEARCH_POSTS", "action_args": {"query": "5班"}, "result": null, "success": true}
+{"round": 46, "timestamp": "2026-12-26T19:38:06.906834", "agent_id": 8, "agent_name": "陈亦舟", "action_type": "SEARCH_POSTS", "action_args": {"query": "抽查主体"}, "result": null, "success": true}
+{"round": 46, "timestamp": "2026-12-26T19:38:06.906916", "agent_id": 4, "agent_name": "林晓岚", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 16, "comment_content": "已收到！刚和陈亦舟核对：年级公告栏第3版（LJ261226-03）已公示抽查主体与触发阈值，纪检部同学现场签字封存原始记录——赵一鸣说‘签完字我手心全是汗，但旗杆擦得比签字笔还亮’✨（附：草稿纸边角新绘《五班众生相·签字时刻》：七支笔尖朝下，影子在公告栏上连成一道横线）", "comment_author_name": "刘思琪"}, "result": null, "success": true}
+{"round": 46, "timestamp": "2026-12-26T19:38:06.906962", "event_type": "round_end", "actions_count": 5}
+{"round": 47, "timestamp": "2026-12-26T19:38:06.907030", "event_type": "round_start", "simulated_hour": 22}
+{"round": 47, "timestamp": "2026-12-26T19:38:12.584079", "agent_id": 4, "agent_name": "林晓岚", "action_type": "CREATE_COMMENT", "action_args": {"content": "等老周开班会、", "comment_id": 20}, "result": null, "success": true}
+{"round": 47, "timestamp": "2026-12-26T19:38:12.584317", "agent_id": 8, "agent_name": "陈亦舟", "action_type": "CREATE_COMMENT", "action_args": {"content": "抽查主体是谁？标准是否公示？结果能否申诉？——不回答这三条，就只是换汤不换药。", "comment_id": 21}, "result": null, "success": true}
+{"round": 47, "timestamp": "2026-12-26T19:38:12.584700", "agent_id": 5, "agent_name": "赵一鸣", "action_type": "DISLIKE_POST", "action_args": {"post_id": 4, "dislike_id": 7, "post_content": "你们五班的红旗还好吗？[狗头] 听说抽查第一周就开始了。", "post_author_name": "宋雨桐"}, "result": null, "success": true}
+{"round": 47, "timestamp": "2026-12-26T19:38:12.584778", "event_type": "round_end", "actions_count": 3}
+{"round": 48, "timestamp": "2026-12-26T19:38:12.584849", "event_type": "round_start", "simulated_hour": 23}
+{"round": 48, "timestamp": "2026-12-26T19:38:19.093554", "agent_id": 3, "agent_name": "刘思琪", "action_type": "CREATE_COMMENT", "action_args": {"content": "已同步至《五班高频错字本》第12页：‘抽查’不写‘抽插’，‘存档’不写‘存当’——林晓岚刚在班群发了电子版，说‘错一个，赵一鸣请全班关东煮’（他正擦第三遍后窗玻璃）✨", "comment_id": 22}, "result": null, "success": true}
+{"round": 48, "timestamp": "2026-12-26T19:38:19.093764", "event_type": "round_end", "actions_count": 1}
+{"round": 49, "timestamp": "2026-12-26T19:38:19.094148", "event_type": "round_start", "simulated_hour": 0}
+{"round": 49, "timestamp": "2026-12-26T19:38:19.094216", "event_type": "round_end", "actions_count": 0}
+{"round": 50, "timestamp": "2026-12-26T19:38:19.094279", "event_type": "round_start", "simulated_hour": 1}
+{"round": 50, "timestamp": "2026-12-26T19:38:19.094324", "event_type": "round_end", "actions_count": 0}
+{"round": 51, "timestamp": "2026-12-26T19:38:19.094369", "event_type": "round_start", "simulated_hour": 2}
+{"round": 51, "timestamp": "2026-12-26T19:38:19.094409", "event_type": "round_end", "actions_count": 0}
+{"round": 52, "timestamp": "2026-12-26T19:38:19.094464", "event_type": "round_start", "simulated_hour": 3}
+{"round": 52, "timestamp": "2026-12-26T19:38:19.094506", "event_type": "round_end", "actions_count": 0}
+{"round": 53, "timestamp": "2026-12-26T19:38:19.094548", "event_type": "round_start", "simulated_hour": 4}
+{"round": 53, "timestamp": "2026-12-26T19:38:19.094587", "event_type": "round_end", "actions_count": 0}
+{"round": 54, "timestamp": "2026-12-26T19:38:19.094630", "event_type": "round_start", "simulated_hour": 5}
+{"round": 54, "timestamp": "2026-12-26T19:38:19.094667", "event_type": "round_end", "actions_count": 0}
+{"round": 55, "timestamp": "2026-12-26T19:38:19.094718", "event_type": "round_start", "simulated_hour": 6}
+{"round": 55, "timestamp": "2026-12-26T19:38:19.094760", "event_type": "round_end", "actions_count": 0}
+{"round": 56, "timestamp": "2026-12-26T19:38:19.094828", "event_type": "round_start", "simulated_hour": 7}
+{"round": 56, "timestamp": "2026-12-26T19:38:19.094878", "event_type": "round_end", "actions_count": 0}
+{"round": 57, "timestamp": "2026-12-26T19:38:19.094952", "event_type": "round_start", "simulated_hour": 8}
+{"round": 57, "timestamp": "2026-12-26T19:38:26.778871", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "CREATE_COMMENT", "action_args": {"content": "已核实：\n① 抽查主体为年级纪检部学生干部（含高一、高二各班推选代表），名单公示于年级公告栏第3版（#LJ261226-03）；\n② 所有抽查标准全文公示，无隐藏条款，触发阈值‘同类问题单周累计≥3次’已写入《动态督导操作手册》第5.2条；\n③ 学生可就单次抽查结果向值日教师现场申述，记录由教导处备案。\n本信息经纪检部同学、值日教师、年级公告三源交叉验证，未编辑。", "comment_id": 23}, "result": null, "success": true}
+{"round": 57, "timestamp": "2026-12-26T19:38:26.779011", "event_type": "round_end", "actions_count": 1}
+{"round": 58, "timestamp": "2026-12-26T19:38:26.779072", "event_type": "round_start", "simulated_hour": 9}
+{"round": 58, "timestamp": "2026-12-26T19:38:26.779113", "event_type": "round_end", "actions_count": 0}
+{"round": 59, "timestamp": "2026-12-26T19:38:26.779240", "event_type": "round_start", "simulated_hour": 10}
+{"round": 59, "timestamp": "2026-12-26T19:38:26.779315", "event_type": "round_end", "actions_count": 0}
+{"round": 60, "timestamp": "2026-12-26T19:38:26.779362", "event_type": "round_start", "simulated_hour": 11}
+{"round": 60, "timestamp": "2026-12-26T19:38:26.779398", "event_type": "round_end", "actions_count": 0}
+{"round": 61, "timestamp": "2026-12-26T19:38:26.779441", "event_type": "round_start", "simulated_hour": 12}
+{"round": 61, "timestamp": "2026-12-26T19:38:35.415786", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 16, "comment_content": "已收到！刚和陈亦舟核对：年级公告栏第3版（LJ261226-03）已公示抽查主体与触发阈值，纪检部同学现场签字封存原始记录——赵一鸣说‘签完字我手心全是汗，但旗杆擦得比签字笔还亮’✨（附：草稿纸边角新绘《五班众生相·签字时刻》：七支笔尖朝下，影子在公告栏上连成一道横线）", "comment_author_name": "刘思琪"}, "result": null, "success": true}
+{"round": 61, "timestamp": "2026-12-26T19:38:35.415899", "event_type": "round_end", "actions_count": 1}
+{"round": 62, "timestamp": "2026-12-26T19:38:35.415973", "event_type": "round_start", "simulated_hour": 13}
+{"round": 62, "timestamp": "2026-12-26T19:38:35.416018", "event_type": "round_end", "actions_count": 0}
+{"round": 63, "timestamp": "2026-12-26T19:38:35.416058", "event_type": "round_start", "simulated_hour": 14}
+{"round": 63, "timestamp": "2026-12-26T19:38:35.416094", "event_type": "round_end", "actions_count": 0}
+{"round": 64, "timestamp": "2026-12-26T19:38:35.416129", "event_type": "round_start", "simulated_hour": 15}
+{"round": 64, "timestamp": "2026-12-26T19:38:35.416160", "event_type": "round_end", "actions_count": 0}
+{"round": 65, "timestamp": "2026-12-26T19:38:35.416194", "event_type": "round_start", "simulated_hour": 16}
+{"round": 65, "timestamp": "2026-12-26T19:38:35.416225", "event_type": "round_end", "actions_count": 0}
+{"round": 66, "timestamp": "2026-12-26T19:38:35.416258", "event_type": "round_start", "simulated_hour": 17}
+{"round": 66, "timestamp": "2026-12-26T19:38:35.416287", "event_type": "round_end", "actions_count": 0}
+{"round": 67, "timestamp": "2026-12-26T19:38:35.416327", "event_type": "round_start", "simulated_hour": 18}
+{"round": 67, "timestamp": "2026-12-26T19:38:38.661592", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "DISLIKE_POST", "action_args": {"post_id": 2, "dislike_id": 8, "post_content": "？所以今年不发红旗了？那咱们白忙活了？", "post_author_name": "刘思琪"}, "result": null, "success": true}
+{"round": 67, "timestamp": "2026-12-26T19:38:38.661752", "event_type": "round_end", "actions_count": 1}
+{"round": 68, "timestamp": "2026-12-26T19:38:38.661814", "event_type": "round_start", "simulated_hour": 19}
+{"round": 68, "timestamp": "2026-12-26T19:38:43.659701", "agent_id": 4, "agent_name": "林晓岚", "action_type": "CREATE_COMMENT", "action_args": {"content": "等老周开班会、", "comment_id": 24}, "result": null, "success": true}
+{"round": 68, "timestamp": "2026-12-26T19:38:43.659849", "agent_id": 5, "agent_name": "赵一鸣", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 23, "comment_content": "已核实：\n① 抽查主体为年级纪检部学生干部（含高一、高二各班推选代表），名单公示于年级公告栏第3版（#LJ261226-03）；\n② 所有抽查标准全文公示，无隐藏条款，触发阈值‘同类问题单周累计≥3次’已写入《动态督导操作手册》第5.2条；\n③ 学生可就单次抽查结果向值日教师现场申述，记录由教导处备案。\n本信息经纪检部同学、值日教师、年级公告三源交叉验证，未编辑。", "comment_author_name": "临江二中校园墙"}, "result": null, "success": true}
+{"round": 68, "timestamp": "2026-12-26T19:38:43.659902", "agent_id": 7, "agent_name": "何美玲", "action_type": "CREATE_COMMENT", "action_args": {"content": "我们做家长的，不都是为了孩子吗？但‘不打分、不通报、不存档’——这三句话必须白纸黑字写进班会纪要！请周老师当场宣读并签字留痕。@周海峰", "comment_id": 25}, "result": null, "success": true}
+{"round": 68, "timestamp": "2026-12-26T19:38:43.659945", "event_type": "round_end", "actions_count": 3}
+{"round": 69, "timestamp": "2026-12-26T19:38:43.660003", "event_type": "round_start", "simulated_hour": 20}
+{"round": 69, "timestamp": "2026-12-26T19:38:53.684683", "agent_id": 8, "agent_name": "陈亦舟", "action_type": "DISLIKE_COMMENT", "action_args": {"comment_id": 25, "comment_content": "我们做家长的，不都是为了孩子吗？但‘不打分、不通报、不存档’——这三句话必须白纸黑字写进班会纪要！请周老师当场宣读并签字留痕。@周海峰", "comment_author_name": "何美玲"}, "result": null, "success": true}
+{"round": 69, "timestamp": "2026-12-26T19:38:53.684878", "agent_id": 7, "agent_name": "何美玲", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 16, "comment_content": "已收到！刚和陈亦舟核对：年级公告栏第3版（LJ261226-03）已公示抽查主体与触发阈值，纪检部同学现场签字封存原始记录——赵一鸣说‘签完字我手心全是汗，但旗杆擦得比签字笔还亮’✨（附：草稿纸边角新绘《五班众生相·签字时刻》：七支笔尖朝下，影子在公告栏上连成一道横线）", "comment_author_name": "刘思琪"}, "result": null, "success": true}
+{"round": 69, "timestamp": "2026-12-26T19:38:53.685182", "agent_id": 4, "agent_name": "林晓岚", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 23, "comment_content": "已核实：\n① 抽查主体为年级纪检部学生干部（含高一、高二各班推选代表），名单公示于年级公告栏第3版（#LJ261226-03）；\n② 所有抽查标准全文公示，无隐藏条款，触发阈值‘同类问题单周累计≥3次’已写入《动态督导操作手册》第5.2条；\n③ 学生可就单次抽查结果向值日教师现场申述，记录由教导处备案。\n本信息经纪检部同学、值日教师、年级公告三源交叉验证，未编辑。", "comment_author_name": "临江二中校园墙"}, "result": null, "success": true}
+{"round": 69, "timestamp": "2026-12-26T19:38:53.685249", "event_type": "round_end", "actions_count": 3}
+{"round": 70, "timestamp": "2026-12-26T19:38:53.685352", "event_type": "round_start", "simulated_hour": 21}
+{"round": 70, "timestamp": "2026-12-26T19:39:01.318108", "agent_id": 8, "agent_name": "陈亦舟", "action_type": "CREATE_COMMENT", "action_args": {"content": "抽查主体是谁？标准是否公示？结果能否申诉？——不回答这三条，就只是换汤不换药。", "comment_id": 26}, "result": null, "success": true}
+{"round": 70, "timestamp": "2026-12-26T19:39:01.318366", "agent_id": 4, "agent_name": "林晓岚", "action_type": "CREATE_COMMENT", "action_args": {"content": "等老周开班会、", "comment_id": 27}, "result": null, "success": true}
+{"round": 70, "timestamp": "2026-12-26T19:39:01.318671", "agent_id": 2, "agent_name": "宋雨桐", "action_type": "CREATE_COMMENT", "action_args": {"content": "已同步至6班自查表V3.3附录《动态督导触发对照表》，新增‘同类问题单周≥3次’阈值标注（依据教务字〔2026〕17号第三条第二款）。值日排班已按此优化，明日晨读前公示。#PlanB启动日", "comment_id": 28}, "result": null, "success": true}
+{"round": 70, "timestamp": "2026-12-26T19:39:01.318750", "event_type": "round_end", "actions_count": 3}
+{"round": 71, "timestamp": "2026-12-26T19:39:01.318833", "event_type": "round_start", "simulated_hour": 22}
+{"round": 71, "timestamp": "2026-12-26T19:39:18.382396", "agent_id": 4, "agent_name": "林晓岚", "action_type": "CREATE_COMMENT", "action_args": {"content": "已同步至值日表、", "comment_id": 29}, "result": null, "success": true}
+{"round": 71, "timestamp": "2026-12-26T19:39:18.382546", "agent_id": 7, "agent_name": "何美玲", "action_type": "CREATE_COMMENT", "action_args": {"content": "我们做家长的，不都是为了孩子吗？但‘不打分、不通报、不存档’——这三句话必须白纸黑字写进班会纪要！请周老师当场宣读并签字留痕。@周海峰", "comment_id": 30}, "result": null, "success": true}
+{"round": 71, "timestamp": "2026-12-26T19:39:18.382596", "event_type": "round_end", "actions_count": 2}
+{"round": 72, "timestamp": "2026-12-26T19:39:18.382650", "event_type": "round_start", "simulated_hour": 23}
+{"round": 72, "timestamp": "2026-12-26T19:39:24.158283", "agent_id": 3, "agent_name": "刘思琪", "action_type": "CREATE_COMMENT", "action_args": {"content": "已同步至《五班众生相》时间轴第7帧：红旗收走时，赵一鸣擦旗杆的袖口褶皱，和后窗玻璃倒影里七个挺直的影子，正叠在年级公告栏‘LJ261226-03’编号上✨（草稿纸边角速写已贴值日表背面）", "comment_id": 31}, "result": null, "success": true}
+{"round": 72, "timestamp": "2026-12-26T19:39:24.158415", "event_type": "round_end", "actions_count": 1}
+{"round": 73, "timestamp": "2026-12-26T19:39:24.158489", "event_type": "round_start", "simulated_hour": 0}
+{"round": 73, "timestamp": "2026-12-26T19:39:24.158532", "event_type": "round_end", "actions_count": 0}
+{"round": 74, "timestamp": "2026-12-26T19:39:24.158575", "event_type": "round_start", "simulated_hour": 1}
+{"round": 74, "timestamp": "2026-12-26T19:39:24.158613", "event_type": "round_end", "actions_count": 0}
+{"round": 75, "timestamp": "2026-12-26T19:39:24.158651", "event_type": "round_start", "simulated_hour": 2}
+{"round": 75, "timestamp": "2026-12-26T19:39:24.158682", "event_type": "round_end", "actions_count": 0}
+{"round": 76, "timestamp": "2026-12-26T19:39:24.158713", "event_type": "round_start", "simulated_hour": 3}
+{"round": 76, "timestamp": "2026-12-26T19:39:24.158743", "event_type": "round_end", "actions_count": 0}
+{"round": 77, "timestamp": "2026-12-26T19:39:24.158775", "event_type": "round_start", "simulated_hour": 4}
+{"round": 77, "timestamp": "2026-12-26T19:39:24.158805", "event_type": "round_end", "actions_count": 0}
+{"round": 78, "timestamp": "2026-12-26T19:39:24.158835", "event_type": "round_start", "simulated_hour": 5}
+{"round": 78, "timestamp": "2026-12-26T19:39:24.158861", "event_type": "round_end", "actions_count": 0}
+{"round": 79, "timestamp": "2026-12-26T19:39:24.158891", "event_type": "round_start", "simulated_hour": 6}
+{"round": 79, "timestamp": "2026-12-26T19:39:24.158919", "event_type": "round_end", "actions_count": 0}
+{"round": 80, "timestamp": "2026-12-26T19:39:24.158972", "event_type": "round_start", "simulated_hour": 7}
+{"round": 80, "timestamp": "2026-12-26T19:39:24.159003", "event_type": "round_end", "actions_count": 0}
+{"round": 81, "timestamp": "2026-12-26T19:39:24.159043", "event_type": "round_start", "simulated_hour": 8}
+{"round": 81, "timestamp": "2026-12-26T19:39:29.419861", "event_type": "round_end", "actions_count": 0}
+{"round": 82, "timestamp": "2026-12-26T19:39:29.420101", "event_type": "round_start", "simulated_hour": 9}
+{"round": 82, "timestamp": "2026-12-26T19:39:29.420158", "event_type": "round_end", "actions_count": 0}
+{"round": 83, "timestamp": "2026-12-26T19:39:29.420204", "event_type": "round_start", "simulated_hour": 10}
+{"round": 83, "timestamp": "2026-12-26T19:39:29.420242", "event_type": "round_end", "actions_count": 0}
+{"round": 84, "timestamp": "2026-12-26T19:39:29.420282", "event_type": "round_start", "simulated_hour": 11}
+{"round": 84, "timestamp": "2026-12-26T19:39:29.420316", "event_type": "round_end", "actions_count": 0}
+{"round": 85, "timestamp": "2026-12-26T19:39:29.420358", "event_type": "round_start", "simulated_hour": 12}
+{"round": 85, "timestamp": "2026-12-26T19:39:39.799706", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "CREATE_POST", "action_args": {"content": "【临江二中校园墙·红旗改革进度简报（2026-12-26 23:25）】\n✅ 已确认：\n- 抽查主体：年级纪检部学生干部（含高一、高二各班推选代表），名单公示于年级公告栏第3版（#LJ261226-03）；\n- 执行标准：全文公示，无隐藏条款，‘同类问题单周累计≥3次’为触发‘动态督导’的唯一阈值（见《操作手册》第5.2条）；\n- 申述机制：学生可就单次抽查结果向值日教师现场申述，记录由教导处备案。\n⚠️ 待跟进：\n- 16:45年级说明会是否将明确‘不打分、不通报、不存档’三原则写入会议纪要并签字留痕？\n本简报基于三源交叉验证（纪检部同学+值日教师+年级公告），未编辑。不设顶、不评论。", "post_id": 11}, "result": null, "success": true}
+{"round": 85, "timestamp": "2026-12-26T19:39:39.799845", "event_type": "round_end", "actions_count": 1}
+{"round": 86, "timestamp": "2026-12-26T19:39:39.799902", "event_type": "round_start", "simulated_hour": 13}
+{"round": 86, "timestamp": "2026-12-26T19:39:39.799941", "event_type": "round_end", "actions_count": 0}
+{"round": 87, "timestamp": "2026-12-26T19:39:39.799978", "event_type": "round_start", "simulated_hour": 14}
+{"round": 87, "timestamp": "2026-12-26T19:39:39.800013", "event_type": "round_end", "actions_count": 0}
+{"round": 88, "timestamp": "2026-12-26T19:39:39.800054", "event_type": "round_start", "simulated_hour": 15}
+{"round": 88, "timestamp": "2026-12-26T19:39:39.800085", "event_type": "round_end", "actions_count": 0}
+{"round": 89, "timestamp": "2026-12-26T19:39:39.800126", "event_type": "round_start", "simulated_hour": 16}
+{"round": 89, "timestamp": "2026-12-26T19:39:45.060533", "agent_id": 0, "agent_name": "周海峰", "action_type": "CREATE_COMMENT", "action_args": {"content": "已确认：抽查主体为年级纪检部学生干部（含高一、高二各班推选代表），名单公示于年级公告栏第3版（#LJ261226-03）；执行标准全文公示，无隐藏条款，‘同类问题单周累计≥3次’为触发‘动态督导’的唯一阈值（见《操作手册》第5.2条）；学生可就单次抽查结果向值日教师现场申诉，记录由教导处备案。三源交叉验证属实，未编辑。", "comment_id": 32}, "result": null, "success": true}
+{"round": 89, "timestamp": "2026-12-26T19:39:45.060862", "event_type": "round_end", "actions_count": 1}
+{"round": 90, "timestamp": "2026-12-26T19:39:45.061268", "event_type": "round_start", "simulated_hour": 17}
+{"round": 90, "timestamp": "2026-12-26T19:39:45.061404", "event_type": "round_end", "actions_count": 0}
+{"round": 91, "timestamp": "2026-12-26T19:39:45.061524", "event_type": "round_start", "simulated_hour": 18}
+{"round": 91, "timestamp": "2026-12-26T19:39:55.362877", "agent_id": 2, "agent_name": "宋雨桐", "action_type": "CREATE_COMMENT", "action_args": {"content": "已同步至6班自查表V3.3附录《动态督导触发对照表》，新增‘同类问题单周≥3次’阈值标注（依据教务字〔2026〕17号第三条第二款）。值日排班已按此优化，明日晨读前公示。#PlanB启动日", "comment_id": 33}, "result": null, "success": true}
+{"round": 91, "timestamp": "2026-12-26T19:39:55.363052", "event_type": "round_end", "actions_count": 1}
+{"round": 92, "timestamp": "2026-12-26T19:39:55.363468", "event_type": "round_start", "simulated_hour": 19}
+{"round": 92, "timestamp": "2026-12-26T19:40:11.467140", "agent_id": 7, "agent_name": "何美玲", "action_type": "CREATE_COMMENT", "action_args": {"content": "我们做家长的，不都是为了孩子吗？但‘不打分、不通报、不存档’——这三句话必须白纸黑字写进班会纪要！请周老师当场宣读并签字留痕。@周海峰", "comment_id": 34}, "result": null, "success": true}
+{"round": 92, "timestamp": "2026-12-26T19:40:11.467291", "event_type": "round_end", "actions_count": 1}
+{"round": 93, "timestamp": "2026-12-26T19:40:11.467372", "event_type": "round_start", "simulated_hour": 20}
+{"round": 93, "timestamp": "2026-12-26T19:40:21.752188", "agent_id": 8, "agent_name": "陈亦舟", "action_type": "DISLIKE_COMMENT", "action_args": {"comment_id": 30, "comment_content": "我们做家长的，不都是为了孩子吗？但‘不打分、不通报、不存档’——这三句话必须白纸黑字写进班会纪要！请周老师当场宣读并签字留痕。@周海峰", "comment_author_name": "何美玲"}, "result": null, "success": true}
+{"round": 93, "timestamp": "2026-12-26T19:40:21.752475", "agent_id": 5, "agent_name": "赵一鸣", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 34, "comment_content": "我们做家长的，不都是为了孩子吗？但‘不打分、不通报、不存档’——这三句话必须白纸黑字写进班会纪要！请周老师当场宣读并签字留痕。@周海峰", "comment_author_name": "何美玲"}, "result": null, "success": true}
+{"round": 93, "timestamp": "2026-12-26T19:40:21.752555", "agent_id": 3, "agent_name": "刘思琪", "action_type": "CREATE_COMMENT", "action_args": {"content": "已存档！刚和林晓岚核对：班会纪要第3页‘三原则’手写体已由周老师现场签字——‘不打分、不通报、不存档’九个字，墨迹未干✨（值日表背面新贴《五班众生相·签字时刻》：七支笔尖朝下，影子在公告栏上连成一道横线）", "comment_id": 35}, "result": null, "success": true}
+{"round": 93, "timestamp": "2026-12-26T19:40:21.752607", "agent_id": 4, "agent_name": "林晓岚", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 32, "comment_content": "已确认：抽查主体为年级纪检部学生干部（含高一、高二各班推选代表），名单公示于年级公告栏第3版（#LJ261226-03）；执行标准全文公示，无隐藏条款，‘同类问题单周累计≥3次’为触发‘动态督导’的唯一阈值（见《操作手册》第5.2条）；学生可就单次抽查结果向值日教师现场申诉，记录由教导处备案。三源交叉验证属实，未编辑。", "comment_author_name": "周海峰"}, "result": null, "success": true}
+{"round": 93, "timestamp": "2026-12-26T19:40:21.752649", "agent_id": 2, "agent_name": "宋雨桐", "action_type": "CREATE_COMMENT", "action_args": {"content": "已同步至6班自查表V3.3附录《动态督导触发对照表》，新增‘同类问题单周≥3次’阈值标注（依据教务字〔2026〕17号第三条第二款）。值日排班已按此优化，明日晨读前公示。#PlanB启动日", "comment_id": 36}, "result": null, "success": true}
+{"round": 93, "timestamp": "2026-12-26T19:40:21.752687", "event_type": "round_end", "actions_count": 5}
+{"round": 94, "timestamp": "2026-12-26T19:40:21.752748", "event_type": "round_start", "simulated_hour": 21}
+{"round": 94, "timestamp": "2026-12-26T19:40:41.889880", "agent_id": 8, "agent_name": "陈亦舟", "action_type": "CREATE_COMMENT", "action_args": {"content": "抽查主体是谁？标准是否公示？结果能否申诉？——不回答这三条，就只是换汤不换药。", "comment_id": 37}, "result": null, "success": true}
+{"round": 94, "timestamp": "2026-12-26T19:40:41.890055", "agent_id": 7, "agent_name": "何美玲", "action_type": "SEARCH_POSTS", "action_args": {"query": "周海峰"}, "result": null, "success": true}
+{"round": 94, "timestamp": "2026-12-26T19:40:41.890274", "agent_id": 5, "agent_name": "赵一鸣", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 35, "comment_content": "已存档！刚和林晓岚核对：班会纪要第3页‘三原则’手写体已由周老师现场签字——‘不打分、不通报、不存档’九个字，墨迹未干✨（值日表背面新贴《五班众生相·签字时刻》：七支笔尖朝下，影子在公告栏上连成一道横线）", "comment_author_name": "刘思琪"}, "result": null, "success": true}
+{"round": 94, "timestamp": "2026-12-26T19:40:41.890315", "event_type": "round_end", "actions_count": 3}
+{"round": 95, "timestamp": "2026-12-26T19:40:41.890373", "event_type": "round_start", "simulated_hour": 22}
+{"round": 95, "timestamp": "2026-12-26T19:40:58.467309", "agent_id": 4, "agent_name": "林晓岚", "action_type": "CREATE_COMMENT", "action_args": {"content": "等老周开班会、", "comment_id": 38}, "result": null, "success": true}
+{"round": 95, "timestamp": "2026-12-26T19:40:58.467498", "agent_id": 8, "agent_name": "陈亦舟", "action_type": "DISLIKE_COMMENT", "action_args": {"comment_id": 31, "comment_content": "已同步至《五班众生相》时间轴第7帧：红旗收走时，赵一鸣擦旗杆的袖口褶皱，和后窗玻璃倒影里七个挺直的影子，正叠在年级公告栏‘LJ261226-03’编号上✨（草稿纸边角速写已贴值日表背面）", "comment_author_name": "刘思琪"}, "result": null, "success": true}
+{"round": 95, "timestamp": "2026-12-26T19:40:58.467752", "event_type": "round_end", "actions_count": 2}
+{"round": 96, "timestamp": "2026-12-26T19:40:58.467845", "event_type": "round_start", "simulated_hour": 23}
+{"round": 96, "timestamp": "2026-12-26T19:41:16.463389", "event_type": "round_end", "actions_count": 0}
+{"round": 97, "timestamp": "2026-12-26T19:41:16.463539", "event_type": "round_start", "simulated_hour": 0}
+{"round": 97, "timestamp": "2026-12-26T19:41:16.463578", "event_type": "round_end", "actions_count": 0}
+{"round": 98, "timestamp": "2026-12-26T19:41:16.463616", "event_type": "round_start", "simulated_hour": 1}
+{"round": 98, "timestamp": "2026-12-26T19:41:16.463645", "event_type": "round_end", "actions_count": 0}
+{"round": 99, "timestamp": "2026-12-26T19:41:16.463682", "event_type": "round_start", "simulated_hour": 2}
+{"round": 99, "timestamp": "2026-12-26T19:41:16.463709", "event_type": "round_end", "actions_count": 0}
+{"round": 100, "timestamp": "2026-12-26T19:41:16.463743", "event_type": "round_start", "simulated_hour": 3}
+{"round": 100, "timestamp": "2026-12-26T19:41:16.463771", "event_type": "round_end", "actions_count": 0}
+{"round": 101, "timestamp": "2026-12-26T19:41:16.463815", "event_type": "round_start", "simulated_hour": 4}
+{"round": 101, "timestamp": "2026-12-26T19:41:16.463840", "event_type": "round_end", "actions_count": 0}
+{"round": 102, "timestamp": "2026-12-26T19:41:16.463865", "event_type": "round_start", "simulated_hour": 5}
+{"round": 102, "timestamp": "2026-12-26T19:41:16.463888", "event_type": "round_end", "actions_count": 0}
+{"round": 103, "timestamp": "2026-12-26T19:41:16.463917", "event_type": "round_start", "simulated_hour": 6}
+{"round": 103, "timestamp": "2026-12-26T19:41:16.463941", "event_type": "round_end", "actions_count": 0}
+{"round": 104, "timestamp": "2026-12-26T19:41:16.463973", "event_type": "round_start", "simulated_hour": 7}
+{"round": 104, "timestamp": "2026-12-26T19:41:16.463996", "event_type": "round_end", "actions_count": 0}
+{"round": 105, "timestamp": "2026-12-26T19:41:16.464097", "event_type": "round_start", "simulated_hour": 8}
+{"round": 105, "timestamp": "2026-12-26T19:41:32.867085", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 32, "comment_content": "已确认：抽查主体为年级纪检部学生干部（含高一、高二各班推选代表），名单公示于年级公告栏第3版（#LJ261226-03）；执行标准全文公示，无隐藏条款，‘同类问题单周累计≥3次’为触发‘动态督导’的唯一阈值（见《操作手册》第5.2条）；学生可就单次抽查结果向值日教师现场申诉，记录由教导处备案。三源交叉验证属实，未编辑。", "comment_author_name": "周海峰"}, "result": null, "success": true}
+{"round": 105, "timestamp": "2026-12-26T19:41:32.867258", "event_type": "round_end", "actions_count": 1}
+{"round": 106, "timestamp": "2026-12-26T19:41:32.867531", "event_type": "round_start", "simulated_hour": 9}
+{"round": 106, "timestamp": "2026-12-26T19:41:40.359847", "agent_id": 0, "agent_name": "周海峰", "action_type": "CREATE_COMMENT", "action_args": {"content": "已确认：抽查主体为年级纪检部学生干部（含高一、高二各班推选代表），名单公示于年级公告栏第3版（#LJ261226-03）；执行标准全文公示，无隐藏条款，‘同类问题单周累计≥3次’为触发‘动态督导’的唯一阈值（见《操作手册》第5.2条）；学生可就单次抽查结果向值日教师现场申诉，记录由教导处备案。三源交叉验证属实，未编辑。", "comment_id": 39}, "result": null, "success": true}
+{"round": 106, "timestamp": "2026-12-26T19:41:40.360064", "agent_id": 1, "agent_name": "沈建国", "action_type": "CREATE_COMMENT", "action_args": {"content": "依据教务字〔2026〕17号第三条第二款及《动态督导操作手册》第5.2条，本次抽查执行主体、标准全文、触发阈值（同类问题单周累计≥3次）均已公示于年级公告栏第3版（#LJ261226-03）。学生可就单次抽查结果向值日教师现场申述，记录由教导处备案。三源交叉验证属实，未经编辑。", "comment_id": 40}, "result": null, "success": true}
+{"round": 106, "timestamp": "2026-12-26T19:41:40.360320", "event_type": "round_end", "actions_count": 2}
+{"round": 107, "timestamp": "2026-12-26T19:41:40.360401", "event_type": "round_start", "simulated_hour": 10}
+{"round": 107, "timestamp": "2026-12-26T19:41:40.360452", "event_type": "round_end", "actions_count": 0}
+{"round": 108, "timestamp": "2026-12-26T19:41:40.360512", "event_type": "round_start", "simulated_hour": 11}
+{"round": 108, "timestamp": "2026-12-26T19:41:40.360560", "event_type": "round_end", "actions_count": 0}
+{"round": 109, "timestamp": "2026-12-26T19:41:40.360625", "event_type": "round_start", "simulated_hour": 12}
+{"round": 109, "timestamp": "2026-12-26T19:41:46.284491", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 35, "comment_content": "已存档！刚和林晓岚核对：班会纪要第3页‘三原则’手写体已由周老师现场签字——‘不打分、不通报、不存档’九个字，墨迹未干✨（值日表背面新贴《五班众生相·签字时刻》：七支笔尖朝下，影子在公告栏上连成一道横线）", "comment_author_name": "刘思琪"}, "result": null, "success": true}
+{"round": 109, "timestamp": "2026-12-26T19:41:46.284671", "event_type": "round_end", "actions_count": 1}
+{"round": 110, "timestamp": "2026-12-26T19:41:46.284901", "event_type": "round_start", "simulated_hour": 13}
+{"round": 110, "timestamp": "2026-12-26T19:41:46.284936", "event_type": "round_end", "actions_count": 0}
+{"round": 111, "timestamp": "2026-12-26T19:41:46.284990", "event_type": "round_start", "simulated_hour": 14}
+{"round": 111, "timestamp": "2026-12-26T19:41:53.524177", "agent_id": 0, "agent_name": "周海峰", "action_type": "CREATE_COMMENT", "action_args": {"content": "已确认：抽查主体为年级纪检部学生干部（含高一、高二各班推选代表），名单公示于年级公告栏第3版（#LJ261226-03）；执行标准全文公示，无隐藏条款，‘同类问题单周累计≥3次’为触发‘动态督导’的唯一阈值（见《操作手册》第5.2条）；学生可就单次抽查结果向值日教师现场申诉，记录由教导处备案。三源交叉验证属实，未编辑。", "comment_id": 41}, "result": null, "success": true}
+{"round": 111, "timestamp": "2026-12-26T19:41:53.524370", "event_type": "round_end", "actions_count": 1}
+{"round": 112, "timestamp": "2026-12-26T19:41:53.524450", "event_type": "round_start", "simulated_hour": 15}
+{"round": 112, "timestamp": "2026-12-26T19:41:53.524501", "event_type": "round_end", "actions_count": 0}
+{"round": 113, "timestamp": "2026-12-26T19:41:53.524549", "event_type": "round_start", "simulated_hour": 16}
+{"round": 113, "timestamp": "2026-12-26T19:41:53.524591", "event_type": "round_end", "actions_count": 0}
+{"round": 114, "timestamp": "2026-12-26T19:41:53.524639", "event_type": "round_start", "simulated_hour": 17}
+{"round": 114, "timestamp": "2026-12-26T19:41:53.524681", "event_type": "round_end", "actions_count": 0}
+{"round": 115, "timestamp": "2026-12-26T19:41:53.524738", "event_type": "round_start", "simulated_hour": 18}
+{"round": 115, "timestamp": "2026-12-26T19:42:03.735688", "event_type": "round_end", "actions_count": 0}
+{"round": 116, "timestamp": "2026-12-26T19:42:03.735879", "event_type": "round_start", "simulated_hour": 19}
+{"round": 116, "timestamp": "2026-12-26T19:42:26.865341", "agent_id": 5, "agent_name": "赵一鸣", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 39, "comment_content": "已确认：抽查主体为年级纪检部学生干部（含高一、高二各班推选代表），名单公示于年级公告栏第3版（#LJ261226-03）；执行标准全文公示，无隐藏条款，‘同类问题单周累计≥3次’为触发‘动态督导’的唯一阈值（见《操作手册》第5.2条）；学生可就单次抽查结果向值日教师现场申诉，记录由教导处备案。三源交叉验证属实，未编辑。", "comment_author_name": "周海峰"}, "result": null, "success": true}
+{"round": 116, "timestamp": "2026-12-26T19:42:26.865542", "agent_id": 7, "agent_name": "何美玲", "action_type": "CREATE_COMMENT", "action_args": {"content": "我们做家长的，不都是为了孩子吗？但‘不打分、不通报、不存档’——这三句话必须白纸黑字写进班会纪要！请周老师当场宣读并签字留痕。@周海峰", "comment_id": 42}, "result": null, "success": true}
+{"round": 116, "timestamp": "2026-12-26T19:42:26.865772", "event_type": "round_end", "actions_count": 2}
+{"round": 117, "timestamp": "2026-12-26T19:42:26.865836", "event_type": "round_start", "simulated_hour": 20}
+{"round": 117, "timestamp": "2026-12-26T19:46:01.219950", "agent_id": 8, "agent_name": "陈亦舟", "action_type": "DISLIKE_COMMENT", "action_args": {"comment_id": 34, "comment_content": "我们做家长的，不都是为了孩子吗？但‘不打分、不通报、不存档’——这三句话必须白纸黑字写进班会纪要！请周老师当场宣读并签字留痕。@周海峰", "comment_author_name": "何美玲"}, "result": null, "success": true}
+{"round": 117, "timestamp": "2026-12-26T19:46:01.220078", "agent_id": 2, "agent_name": "宋雨桐", "action_type": "CREATE_COMMENT", "action_args": {"content": "已同步至6班自查表V3.3附录《动态督导触发对照表》，新增‘同类问题单周≥3次’阈值标注（依据教务字〔2026〕17号第三条第二款）。值日排班已按此优化，明日晨读前公示。#PlanB启动日", "comment_id": 43}, "result": null, "success": true}
+{"round": 117, "timestamp": "2026-12-26T19:46:01.220119", "agent_id": 4, "agent_name": "林晓岚", "action_type": "CREATE_COMMENT", "action_args": {"content": "已同步至值日表、", "comment_id": 44}, "result": null, "success": true}
+{"round": 117, "timestamp": "2026-12-26T19:46:01.220152", "agent_id": 7, "agent_name": "何美玲", "action_type": "CREATE_COMMENT", "action_args": {"content": "我们做家长的，不都是为了孩子吗？但‘不打分、不通报、不存档’——这三句话必须白纸黑字写进班会纪要！请周老师当场宣读并签字留痕。@周海峰", "comment_id": 45}, "result": null, "success": true}
+{"round": 117, "timestamp": "2026-12-26T19:46:01.220182", "agent_id": 3, "agent_name": "刘思琪", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 35, "comment_content": "已存档！刚和林晓岚核对：班会纪要第3页‘三原则’手写体已由周老师现场签字——‘不打分、不通报、不存档’九个字，墨迹未干✨（值日表背面新贴《五班众生相·签字时刻》：七支笔尖朝下，影子在公告栏上连成一道横线）", "comment_author_name": "刘思琪"}, "result": null, "success": true}
+{"round": 117, "timestamp": "2026-12-26T19:46:01.220213", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 40, "comment_content": "依据教务字〔2026〕17号第三条第二款及《动态督导操作手册》第5.2条，本次抽查执行主体、标准全文、触发阈值（同类问题单周累计≥3次）均已公示于年级公告栏第3版（#LJ261226-03）。学生可就单次抽查结果向值日教师现场申述，记录由教导处备案。三源交叉验证属实，未经编辑。", "comment_author_name": "沈建国"}, "result": null, "success": true}
+{"round": 117, "timestamp": "2026-12-26T19:46:01.220242", "event_type": "round_end", "actions_count": 6}
+{"round": 118, "timestamp": "2026-12-26T19:46:01.220292", "event_type": "round_start", "simulated_hour": 21}
+{"round": 118, "timestamp": "2026-12-26T19:46:36.802527", "agent_id": 8, "agent_name": "陈亦舟", "action_type": "DISLIKE_COMMENT", "action_args": {"comment_id": 37, "comment_content": "抽查主体是谁？标准是否公示？结果能否申诉？——不回答这三条，就只是换汤不换药。", "comment_author_name": "陈亦舟"}, "result": null, "success": true}
+{"round": 118, "timestamp": "2026-12-26T19:46:36.802692", "agent_id": 7, "agent_name": "何美玲", "action_type": "CREATE_COMMENT", "action_args": {"content": "我们做家长的，不都是为了孩子吗？但‘不打分、不通报、不存档’——这三句话必须白纸黑字写进班会纪要！请周老师当场宣读并签字留痕。@周海峰", "comment_id": 46}, "result": null, "success": true}
+{"round": 118, "timestamp": "2026-12-26T19:46:36.802751", "event_type": "round_end", "actions_count": 2}
+{"round": 119, "timestamp": "2026-12-26T19:46:36.802823", "event_type": "round_start", "simulated_hour": 22}
+{"round": 119, "timestamp": "2026-12-26T19:47:21.339370", "agent_id": 7, "agent_name": "何美玲", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 35, "comment_content": "已存档！刚和林晓岚核对：班会纪要第3页‘三原则’手写体已由周老师现场签字——‘不打分、不通报、不存档’九个字，墨迹未干✨（值日表背面新贴《五班众生相·签字时刻》：七支笔尖朝下，影子在公告栏上连成一道横线）", "comment_author_name": "刘思琪"}, "result": null, "success": true}
+{"round": 119, "timestamp": "2026-12-26T19:47:21.339543", "agent_id": 4, "agent_name": "林晓岚", "action_type": "CREATE_COMMENT", "action_args": {"content": "等老周开班会、", "comment_id": 47}, "result": null, "success": true}
+{"round": 119, "timestamp": "2026-12-26T19:47:21.339757", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 41, "comment_content": "已确认：抽查主体为年级纪检部学生干部（含高一、高二各班推选代表），名单公示于年级公告栏第3版（#LJ261226-03）；执行标准全文公示，无隐藏条款，‘同类问题单周累计≥3次’为触发‘动态督导’的唯一阈值（见《操作手册》第5.2条）；学生可就单次抽查结果向值日教师现场申诉，记录由教导处备案。三源交叉验证属实，未编辑。", "comment_author_name": "周海峰"}, "result": null, "success": true}
+{"round": 119, "timestamp": "2026-12-26T19:47:21.339799", "agent_id": 8, "agent_name": "陈亦舟", "action_type": "DISLIKE_COMMENT", "action_args": {"comment_id": 46, "comment_content": "我们做家长的，不都是为了孩子吗？但‘不打分、不通报、不存档’——这三句话必须白纸黑字写进班会纪要！请周老师当场宣读并签字留痕。@周海峰", "comment_author_name": "何美玲"}, "result": null, "success": true}
+{"round": 119, "timestamp": "2026-12-26T19:47:21.339831", "agent_id": 5, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 119, "timestamp": "2026-12-26T19:47:21.339867", "event_type": "round_end", "actions_count": 5}
+{"round": 120, "timestamp": "2026-12-26T19:47:21.339909", "event_type": "round_start", "simulated_hour": 23}
+{"round": 120, "timestamp": "2026-12-26T19:47:45.492670", "agent_id": 5, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 120, "timestamp": "2026-12-26T19:47:45.492800", "event_type": "round_end", "actions_count": 1}
+{"round": 121, "timestamp": "2026-12-26T19:47:45.493080", "event_type": "round_start", "simulated_hour": 0}
+{"round": 121, "timestamp": "2026-12-26T19:47:45.493117", "event_type": "round_end", "actions_count": 0}
+{"round": 122, "timestamp": "2026-12-26T19:47:45.493155", "event_type": "round_start", "simulated_hour": 1}
+{"round": 122, "timestamp": "2026-12-26T19:47:45.493187", "event_type": "round_end", "actions_count": 0}
+{"round": 123, "timestamp": "2026-12-26T19:47:45.493226", "event_type": "round_start", "simulated_hour": 2}
+{"round": 123, "timestamp": "2026-12-26T19:47:45.493257", "event_type": "round_end", "actions_count": 0}
+{"round": 124, "timestamp": "2026-12-26T19:47:45.493293", "event_type": "round_start", "simulated_hour": 3}
+{"round": 124, "timestamp": "2026-12-26T19:47:45.493328", "event_type": "round_end", "actions_count": 0}
+{"round": 125, "timestamp": "2026-12-26T19:47:45.493364", "event_type": "round_start", "simulated_hour": 4}
+{"round": 125, "timestamp": "2026-12-26T19:47:45.493391", "event_type": "round_end", "actions_count": 0}
+{"round": 126, "timestamp": "2026-12-26T19:47:45.493418", "event_type": "round_start", "simulated_hour": 5}
+{"round": 126, "timestamp": "2026-12-26T19:47:45.493447", "event_type": "round_end", "actions_count": 0}
+{"round": 127, "timestamp": "2026-12-26T19:47:45.493477", "event_type": "round_start", "simulated_hour": 6}
+{"round": 127, "timestamp": "2026-12-26T19:47:45.493505", "event_type": "round_end", "actions_count": 0}
+{"round": 128, "timestamp": "2026-12-26T19:47:45.493549", "event_type": "round_start", "simulated_hour": 7}
+{"round": 128, "timestamp": "2026-12-26T19:47:45.493578", "event_type": "round_end", "actions_count": 0}
+{"round": 129, "timestamp": "2026-12-26T19:47:45.493620", "event_type": "round_start", "simulated_hour": 8}
+{"round": 129, "timestamp": "2026-12-26T19:48:37.006160", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 39, "comment_content": "已确认：抽查主体为年级纪检部学生干部（含高一、高二各班推选代表），名单公示于年级公告栏第3版（#LJ261226-03）；执行标准全文公示，无隐藏条款，‘同类问题单周累计≥3次’为触发‘动态督导’的唯一阈值（见《操作手册》第5.2条）；学生可就单次抽查结果向值日教师现场申诉，记录由教导处备案。三源交叉验证属实，未编辑。", "comment_author_name": "周海峰"}, "result": null, "success": true}
+{"round": 129, "timestamp": "2026-12-26T19:48:37.006291", "event_type": "round_end", "actions_count": 1}
+{"round": 130, "timestamp": "2026-12-26T19:48:37.006389", "event_type": "round_start", "simulated_hour": 9}
+{"round": 130, "timestamp": "2026-12-26T19:48:37.006441", "event_type": "round_end", "actions_count": 0}
+{"round": 131, "timestamp": "2026-12-26T19:48:37.006481", "event_type": "round_start", "simulated_hour": 10}
+{"round": 131, "timestamp": "2026-12-26T19:48:37.006525", "event_type": "round_end", "actions_count": 0}
+{"round": 132, "timestamp": "2026-12-26T19:48:37.006570", "event_type": "round_start", "simulated_hour": 11}
+{"round": 132, "timestamp": "2026-12-26T19:48:37.006618", "event_type": "round_end", "actions_count": 0}
+{"round": 133, "timestamp": "2026-12-26T19:48:37.006664", "event_type": "round_start", "simulated_hour": 12}
+{"round": 133, "timestamp": "2026-12-26T19:48:37.006709", "event_type": "round_end", "actions_count": 0}
+{"round": 134, "timestamp": "2026-12-26T19:48:37.006748", "event_type": "round_start", "simulated_hour": 13}
+{"round": 134, "timestamp": "2026-12-26T19:48:37.006790", "event_type": "round_end", "actions_count": 0}
+{"round": 135, "timestamp": "2026-12-26T19:48:37.006839", "event_type": "round_start", "simulated_hour": 14}
+{"round": 135, "timestamp": "2026-12-26T19:48:37.006872", "event_type": "round_end", "actions_count": 0}
+{"round": 136, "timestamp": "2026-12-26T19:48:37.006927", "event_type": "round_start", "simulated_hour": 15}
+{"round": 136, "timestamp": "2026-12-26T19:48:39.477696", "agent_id": 0, "agent_name": "周海峰", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 136, "timestamp": "2026-12-26T19:48:39.477872", "event_type": "round_end", "actions_count": 1}
+{"round": 137, "timestamp": "2026-12-26T19:48:39.478123", "event_type": "round_start", "simulated_hour": 16}
+{"round": 137, "timestamp": "2026-12-26T19:48:39.478199", "event_type": "round_end", "actions_count": 0}
+{"round": 138, "timestamp": "2026-12-26T19:48:39.478262", "event_type": "round_start", "simulated_hour": 17}
+{"round": 138, "timestamp": "2026-12-26T19:48:39.478305", "event_type": "round_end", "actions_count": 0}
+{"round": 139, "timestamp": "2026-12-26T19:48:39.478369", "event_type": "round_start", "simulated_hour": 18}
+{"round": 139, "timestamp": "2026-12-26T19:49:00.736250", "agent_id": 4, "agent_name": "林晓岚", "action_type": "LIKE_COMMENT", "action_args": {"comment_id": 35, "comment_content": "已存档！刚和林晓岚核对：班会纪要第3页‘三原则’手写体已由周老师现场签字——‘不打分、不通报、不存档’九个字，墨迹未干✨（值日表背面新贴《五班众生相·签字时刻》：七支笔尖朝下，影子在公告栏上连成一道横线）", "comment_author_name": "刘思琪"}, "result": null, "success": true}
+{"round": 139, "timestamp": "2026-12-26T19:49:00.736393", "event_type": "round_end", "actions_count": 1}
+{"round": 140, "timestamp": "2026-12-26T19:49:00.736655", "event_type": "round_start", "simulated_hour": 19}
+{"round": 140, "timestamp": "2026-12-26T19:50:02.463792", "agent_id": 7, "agent_name": "何美玲", "action_type": "CREATE_COMMENT", "action_args": {"content": "我们做家长的，不都是为了孩子吗？但‘不打分、不通报、不存档’——这三句话必须白纸黑字写进班会纪要！请周老师当场宣读并签字留痕。@周海峰", "comment_id": 48}, "result": null, "success": true}
+{"round": 140, "timestamp": "2026-12-26T19:50:02.463960", "agent_id": 4, "agent_name": "林晓岚", "action_type": "CREATE_COMMENT", "action_args": {"content": "等老周开班会、", "comment_id": 49}, "result": null, "success": true}
+{"round": 140, "timestamp": "2026-12-26T19:50:02.464181", "event_type": "round_end", "actions_count": 2}
+{"round": 141, "timestamp": "2026-12-26T19:50:02.464310", "event_type": "round_start", "simulated_hour": 20}
+{"round": 141, "timestamp": "2026-12-26T19:51:38.201516", "agent_id": 8, "agent_name": "陈亦舟", "action_type": "DISLIKE_COMMENT", "action_args": {"comment_id": 49, "comment_content": "等老周开班会、", "comment_author_name": "林晓岚"}, "result": null, "success": true}
+{"round": 141, "timestamp": "2026-12-26T19:51:38.201723", "agent_id": 7, "agent_name": "何美玲", "action_type": "SEARCH_POSTS", "action_args": {"query": "周海峰"}, "result": null, "success": true}
+{"round": 141, "timestamp": "2026-12-26T19:51:38.201954", "agent_id": 4, "agent_name": "林晓岚", "action_type": "CREATE_COMMENT", "action_args": {"content": "已同步至值日表、", "comment_id": 50}, "result": null, "success": true}
+{"round": 141, "timestamp": "2026-12-26T19:51:38.202002", "event_type": "round_end", "actions_count": 3}
+{"round": 142, "timestamp": "2026-12-26T19:51:38.202059", "event_type": "round_start", "simulated_hour": 21}
+{"round": 142, "timestamp": "2026-12-26T19:52:22.804656", "agent_id": 7, "agent_name": "何美玲", "action_type": "CREATE_COMMENT", "action_args": {"content": "我们做家长的，不都是为了孩子吗？但‘不打分、不通报、不存档’——这三句话必须白纸黑字写进班会纪要！请周老师当场宣读并签字留痕。@周海峰", "comment_id": 51}, "result": null, "success": true}
+{"round": 142, "timestamp": "2026-12-26T19:52:22.804814", "agent_id": 3, "agent_name": "刘思琪", "action_type": "SEARCH_POSTS", "action_args": {"query": "红旗"}, "result": null, "success": true}
+{"round": 142, "timestamp": "2026-12-26T19:52:22.804854", "agent_id": 4, "agent_name": "林晓岚", "action_type": "CREATE_COMMENT", "action_args": {"content": "等老周开班会、", "comment_id": 52}, "result": null, "success": true}
+{"round": 142, "timestamp": "2026-12-26T19:52:22.804895", "event_type": "round_end", "actions_count": 3}
+{"round": 143, "timestamp": "2026-12-26T19:52:22.804955", "event_type": "round_start", "simulated_hour": 22}
+{"round": 143, "timestamp": "2026-12-26T19:53:48.984810", "agent_id": 4, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 143, "timestamp": "2026-12-26T19:53:48.985052", "agent_id": 5, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 143, "timestamp": "2026-12-26T19:53:48.985298", "agent_id": 3, "agent_name": "刘思琪", "action_type": "CREATE_COMMENT", "action_args": {"content": "已存图～刚和林晓岚对过表，班会16:45准时开，周老师说‘细则落地前，所有抽查不打分、不通报、不存档’（原话）。咱们的月度KPI从打榜模式切换到盲盒模式啦～但别慌，泡面同党刚蹲楼梯口确认：后窗玻璃擦得比镜子还亮，赵一鸣说‘扣我分别扣班里’那句，他记在值日本第7页右下角了✨", "comment_id": 53}, "result": null, "success": true}
+{"round": 143, "timestamp": "2026-12-26T19:53:48.985344", "agent_id": 7, "agent_name": "何美玲", "action_type": "CREATE_COMMENT", "action_args": {"content": "我们做家长的，不都是为了孩子吗？但‘不打分、不通报、不存档’——这三句话必须白纸黑字写进班会纪要！请周老师当场宣读并签字留痕。@周海峰", "comment_id": 54}, "result": null, "success": true}
+{"round": 143, "timestamp": "2026-12-26T19:53:48.985386", "agent_id": 8, "agent_name": "陈亦舟", "action_type": "DISLIKE_COMMENT", "action_args": {"comment_id": 52, "comment_content": "等老周开班会、", "comment_author_name": "林晓岚"}, "result": null, "success": true}
+{"round": 143, "timestamp": "2026-12-26T19:53:48.985423", "event_type": "round_end", "actions_count": 5}
+{"round": 144, "timestamp": "2026-12-26T19:53:48.985484", "event_type": "round_start", "simulated_hour": 23}
+{"round": 144, "timestamp": "2026-12-26T19:54:27.271139", "agent_id": 5, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 144, "timestamp": "2026-12-26T19:54:27.271292", "agent_id": 3, "agent_name": "刘思琪", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 144, "timestamp": "2026-12-26T19:54:27.271545", "event_type": "round_end", "actions_count": 2}
+{"round": 145, "timestamp": "2026-12-26T19:54:27.271603", "event_type": "round_start", "simulated_hour": 0}
+{"round": 145, "timestamp": "2026-12-26T19:54:27.271638", "event_type": "round_end", "actions_count": 0}
+{"round": 146, "timestamp": "2026-12-26T19:54:27.271673", "event_type": "round_start", "simulated_hour": 1}
+{"round": 146, "timestamp": "2026-12-26T19:54:27.271704", "event_type": "round_end", "actions_count": 0}
+{"round": 147, "timestamp": "2026-12-26T19:54:27.271739", "event_type": "round_start", "simulated_hour": 2}
+{"round": 147, "timestamp": "2026-12-26T19:54:27.271766", "event_type": "round_end", "actions_count": 0}
+{"round": 148, "timestamp": "2026-12-26T19:54:27.271802", "event_type": "round_start", "simulated_hour": 3}
+{"round": 148, "timestamp": "2026-12-26T19:54:27.271827", "event_type": "round_end", "actions_count": 0}
+{"round": 149, "timestamp": "2026-12-26T19:54:27.271858", "event_type": "round_start", "simulated_hour": 4}
+{"round": 149, "timestamp": "2026-12-26T19:54:27.271888", "event_type": "round_end", "actions_count": 0}
+{"round": 150, "timestamp": "2026-12-26T19:54:27.271919", "event_type": "round_start", "simulated_hour": 5}
+{"round": 150, "timestamp": "2026-12-26T19:54:27.271946", "event_type": "round_end", "actions_count": 0}
+{"round": 151, "timestamp": "2026-12-26T19:54:27.272021", "event_type": "round_start", "simulated_hour": 6}
+{"round": 151, "timestamp": "2026-12-26T19:54:27.272063", "event_type": "round_end", "actions_count": 0}
+{"round": 152, "timestamp": "2026-12-26T19:54:27.272100", "event_type": "round_start", "simulated_hour": 7}
+{"round": 152, "timestamp": "2026-12-26T19:54:27.272131", "event_type": "round_end", "actions_count": 0}
+{"round": 153, "timestamp": "2026-12-26T19:54:27.272187", "event_type": "round_start", "simulated_hour": 8}
+{"round": 153, "timestamp": "2026-12-26T19:55:00.989306", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "CREATE_POST", "action_args": {"content": "据投稿｜暂未获官方确认｜欢迎补充\n\n【抽查规则猜想汇总（草稿）】\n- 检查时段：午休12:20–12:40、放学后16:30–17:10、晚自习前18:50–19:10\n- 检查重点：桌面整洁度（书本/文具摆放）、手机入箱情况、校服扣子/领结佩戴\n- 打分方式：纪检部3人小组现场打分，取平均分；单次低于85分班级公示提醒\n- 数据来源：多班群截图+打印机旁捡到的草稿表（见评论区OCR）", "post_id": 12}, "result": null, "success": true}
+{"round": 153, "timestamp": "2026-12-26T19:55:00.989425", "event_type": "round_end", "actions_count": 1}
+{"round": 154, "timestamp": "2026-12-26T19:55:00.989477", "event_type": "round_start", "simulated_hour": 9}
+{"round": 154, "timestamp": "2026-12-26T19:55:00.989509", "event_type": "round_end", "actions_count": 0}
+{"round": 155, "timestamp": "2026-12-26T19:55:00.989550", "event_type": "round_start", "simulated_hour": 10}
+{"round": 155, "timestamp": "2026-12-26T19:55:05.475594", "agent_id": 0, "agent_name": "周海峰", "action_type": "CREATE_COMMENT", "action_args": {"content": "已确认：检查时段、重点、打分方式及数据来源均与年级《操作手册》第5.1条完全一致；所有原始记录由值日教师现场签字封存，副本交教导处备案。未编辑。", "comment_id": 55}, "result": null, "success": true}
+{"round": 155, "timestamp": "2026-12-26T19:55:05.476045", "event_type": "round_end", "actions_count": 1}
+{"round": 156, "timestamp": "2026-12-26T19:55:05.476305", "event_type": "round_start", "simulated_hour": 11}
+{"round": 156, "timestamp": "2026-12-26T19:55:05.476350", "event_type": "round_end", "actions_count": 0}
+{"round": 157, "timestamp": "2026-12-26T19:55:05.476391", "event_type": "round_start", "simulated_hour": 12}
+{"round": 157, "timestamp": "2026-12-26T19:55:05.476423", "event_type": "round_end", "actions_count": 0}
+{"round": 158, "timestamp": "2026-12-26T19:55:05.476461", "event_type": "round_start", "simulated_hour": 13}
+{"round": 158, "timestamp": "2026-12-26T19:55:05.476495", "event_type": "round_end", "actions_count": 0}
+{"round": 159, "timestamp": "2026-12-26T19:55:05.476537", "event_type": "round_start", "simulated_hour": 14}
+{"round": 159, "timestamp": "2026-12-26T19:55:08.464959", "agent_id": 0, "agent_name": "周海峰", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 159, "timestamp": "2026-12-26T19:55:08.465139", "event_type": "round_end", "actions_count": 1}
+{"round": 160, "timestamp": "2026-12-26T19:55:08.465433", "event_type": "round_start", "simulated_hour": 15}
+{"round": 160, "timestamp": "2026-12-26T19:55:15.629595", "agent_id": 1, "agent_name": "沈建国", "action_type": "CREATE_COMMENT", "action_args": {"content": "依据教务字〔2026〕17号第三条第二款及《动态督导操作手册》第5.2条，本次抽查执行主体、标准全文、触发阈值（同类问题单周累计≥3次）均已公示于年级公告栏第3版（#LJ261226-03）。学生可就单次抽查结果向值日教师现场申述，记录由教导处备案。三源交叉验证属实，未经编辑。", "comment_id": 56}, "result": null, "success": true}
+{"round": 160, "timestamp": "2026-12-26T19:55:15.629868", "event_type": "round_end", "actions_count": 1}
+{"round": 161, "timestamp": "2026-12-26T19:55:15.630056", "event_type": "round_start", "simulated_hour": 16}
+{"round": 161, "timestamp": "2026-12-26T19:55:19.217619", "agent_id": 1, "agent_name": "沈建国", "action_type": "DISLIKE_COMMENT", "action_args": {"comment_id": 21, "comment_content": "抽查主体是谁？标准是否公示？结果能否申诉？——不回答这三条，就只是换汤不换药。", "comment_author_name": "陈亦舟"}, "result": null, "success": true}
+{"round": 161, "timestamp": "2026-12-26T19:55:19.217795", "event_type": "round_end", "actions_count": 1}
+{"round": 162, "timestamp": "2026-12-26T19:55:19.218030", "event_type": "round_start", "simulated_hour": 17}
+{"round": 162, "timestamp": "2026-12-26T19:55:19.218071", "event_type": "round_end", "actions_count": 0}
+{"round": 163, "timestamp": "2026-12-26T19:55:19.218119", "event_type": "round_start", "simulated_hour": 18}
+{"round": 163, "timestamp": "2026-12-26T19:55:52.965505", "agent_id": 4, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 163, "timestamp": "2026-12-26T19:55:52.965636", "agent_id": 3, "agent_name": "刘思琪", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 163, "timestamp": "2026-12-26T19:55:52.965845", "event_type": "round_end", "actions_count": 2}
+{"round": 164, "timestamp": "2026-12-26T19:55:52.965895", "event_type": "round_start", "simulated_hour": 19}
+{"round": 164, "timestamp": "2026-12-26T19:56:23.307039", "agent_id": 5, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 164, "timestamp": "2026-12-26T19:56:23.307165", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "SEARCH_POSTS", "action_args": {"query": "红旗"}, "result": null, "success": true}
+{"round": 164, "timestamp": "2026-12-26T19:56:23.307385", "event_type": "round_end", "actions_count": 2}
+{"round": 165, "timestamp": "2026-12-26T19:56:23.307445", "event_type": "round_start", "simulated_hour": 20}
+{"round": 165, "timestamp": "2026-12-26T19:56:58.842768", "agent_id": 4, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 165, "timestamp": "2026-12-26T19:56:58.842881", "agent_id": 3, "agent_name": "刘思琪", "action_type": "CREATE_POST", "action_args": {"content": "家人们，看到这些零散的数据碎片，突然想到咱们五班的流动红旗评比～就像拆开一盒关东煮，表面看是各种食材混在一起，但其实每根竹签都有它的位置、每种味道都有它的故事。规则透明不是要变成冷冰冰的代码，而是让每个人都知道：咱们的KPI到底是打榜模式还是盲盒模式？🤔 已存图，等老周班会揭晓答案～", "post_id": 13}, "result": null, "success": true}
+{"round": 165, "timestamp": "2026-12-26T19:56:58.842921", "event_type": "round_end", "actions_count": 2}
+{"round": 166, "timestamp": "2026-12-26T19:56:58.842969", "event_type": "round_start", "simulated_hour": 21}
+{"round": 166, "timestamp": "2026-12-26T19:57:45.899361", "agent_id": 8, "agent_name": "陈亦舟", "action_type": "CREATE_COMMENT", "action_args": {"content": "抽查主体是谁？标准是否公示？结果能否申诉？——不回答这三条，就只是换汤不换药。", "comment_id": 57}, "result": null, "success": true}
+{"round": 166, "timestamp": "2026-12-26T19:57:45.899512", "agent_id": 3, "agent_name": "刘思琪", "action_type": "LIKE_POST", "action_args": {"post_id": 13, "like_id": 8, "post_content": "家人们，看到这些零散的数据碎片，突然想到咱们五班的流动红旗评比～就像拆开一盒关东煮，表面看是各种食材混在一起，但其实每根竹签都有它的位置、每种味道都有它的故事。规则透明不是要变成冷冰冰的代码，而是让每个人都知道：咱们的KPI到底是打榜模式还是盲盒模式？🤔 已存图，等老周班会揭晓答案～", "post_author_name": "刘思琪"}, "result": null, "success": true}
+{"round": 166, "timestamp": "2026-12-26T19:57:45.899713", "agent_id": 7, "agent_name": "何美玲", "action_type": "CREATE_COMMENT", "action_args": {"content": "我们做家长的，不都是为了孩子吗？但‘不打分、不通报、不存档’——这三句话必须白纸黑字写进班会纪要！请周老师当场宣读并签字留痕。@周海峰", "comment_id": 58}, "result": null, "success": true}
+{"round": 166, "timestamp": "2026-12-26T19:57:45.899761", "agent_id": 5, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 166, "timestamp": "2026-12-26T19:57:45.899797", "agent_id": 4, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 166, "timestamp": "2026-12-26T19:57:45.899829", "agent_id": 2, "agent_name": "宋雨桐", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 166, "timestamp": "2026-12-26T19:57:45.899859", "agent_id": 6, "agent_name": "临江二中校园墙", "action_type": "TREND", "action_args": {}, "result": null, "success": true}
+{"round": 166, "timestamp": "2026-12-26T19:57:45.899889", "event_type": "round_end", "actions_count": 7}
+{"round": 167, "timestamp": "2026-12-26T19:57:45.899943", "event_type": "round_start", "simulated_hour": 22}
+{"round": 167, "timestamp": "2026-12-26T19:58:37.475179", "agent_id": 8, "agent_name": "陈亦舟", "action_type": "DISLIKE_COMMENT", "action_args": {"comment_id": 58, "comment_content": "我们做家长的，不都是为了孩子吗？但‘不打分、不通报、不存档’——这三句话必须白纸黑字写进班会纪要！请周老师当场宣读并签字留痕。@周海峰", "comment_author_name": "何美玲"}, "result": null, "success": true}
+{"round": 167, "timestamp": "2026-12-26T19:58:37.475286", "agent_id": 2, "agent_name": "宋雨桐", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 167, "timestamp": "2026-12-26T19:58:37.475499", "agent_id": 4, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 167, "timestamp": "2026-12-26T19:58:37.475537", "agent_id": 5, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 167, "timestamp": "2026-12-26T19:58:37.475570", "agent_id": 7, "agent_name": "何美玲", "action_type": "CREATE_COMMENT", "action_args": {"content": "我们做家长的，不都是为了孩子吗？但‘不打分、不通报、不存档’——这三句话必须白纸黑字写进班会纪要！请周老师当场宣读并签字留痕。@周海峰", "comment_id": 59}, "result": null, "success": true}
+{"round": 167, "timestamp": "2026-12-26T19:58:37.475603", "event_type": "round_end", "actions_count": 5}
+{"round": 168, "timestamp": "2026-12-26T19:58:37.475659", "event_type": "round_start", "simulated_hour": 23}
+{"round": 168, "timestamp": "2026-12-26T19:59:15.301842", "agent_id": 3, "agent_name": "刘思琪", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 168, "timestamp": "2026-12-26T19:59:15.301964", "event_type": "round_end", "actions_count": 1}
+{"timestamp": "2026-12-26T19:59:15.302159", "event_type": "simulation_end", "platform": "reddit", "total_rounds": 168, "total_actions": 168}

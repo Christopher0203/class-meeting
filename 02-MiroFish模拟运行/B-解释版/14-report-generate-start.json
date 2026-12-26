@@ -1,0 +1,11 @@
+{
+  "data": {
+    "already_generated": false,
+    "message": "报告生成任务已启动，请通过 /api/report/generate/status 查询进度",
+    "report_id": "report_37716c652c29",
+    "simulation_id": "sim_4e921c21a473",
+    "status": "generating",
+    "task_id": "926e0ac7-e8c1-44a8-b074-19404dfc19e0"
+  },
+  "success": true
+}

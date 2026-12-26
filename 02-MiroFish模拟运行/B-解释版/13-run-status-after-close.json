@@ -1,0 +1,28 @@
+{
+  "data": {
+    "completed_at": "2026-12-26T19:59:22.739994",
+    "current_round": 168,
+    "error": null,
+    "process_pid": 13989,
+    "progress_percent": 100.0,
+    "reddit_actions_count": 168,
+    "reddit_completed": true,
+    "reddit_current_round": 168,
+    "reddit_running": false,
+    "reddit_simulated_hours": 0,
+    "runner_status": "completed",
+    "simulated_hours": 0,
+    "simulation_id": "sim_4e921c21a473",
+    "started_at": "2026-12-26T19:35:37.339741",
+    "total_actions_count": 385,
+    "total_rounds": 168,
+    "total_simulation_hours": 168,
+    "twitter_actions_count": 217,
+    "twitter_completed": true,
+    "twitter_current_round": 168,
+    "twitter_running": false,
+    "twitter_simulated_hours": 0,
+    "updated_at": "2026-12-26T19:59:16.712874"
+  },
+  "success": true
+}

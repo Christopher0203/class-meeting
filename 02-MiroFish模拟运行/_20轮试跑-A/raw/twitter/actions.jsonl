@@ -1,0 +1,65 @@
+{"timestamp": "2026-12-26T19:03:10.389886", "event_type": "simulation_start", "platform": "twitter", "total_rounds": 336, "agents_count": 9}
+{"round": 0, "timestamp": "2026-12-26T19:03:10.390120", "event_type": "round_start", "simulated_hour": 0}
+{"round": 0, "timestamp": "2026-12-26T19:03:10.390189", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "CREATE_POST", "action_args": {"content": "高二五班的红旗是不是被收回了？听说以后不评了，改随机抽查，有没有懂哥说说？"}, "result": null, "success": true}
+{"round": 0, "timestamp": "2026-12-26T19:03:10.390238", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "CREATE_POST", "action_args": {"content": "？所以今年不发红旗了？那咱们白忙活了？"}, "result": null, "success": true}
+{"round": 0, "timestamp": "2026-12-26T19:03:10.390281", "agent_id": 6, "agent_name": "何美玲", "action_type": "CREATE_POST", "action_args": {"content": "各位家长，学校突然不评流动红旗了，说是随机抽查，这到底是怎么回事？有知道的吗？@周老师 方便的时候请回复一下。"}, "result": null, "success": true}
+{"round": 0, "timestamp": "2026-12-26T19:03:10.390343", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "CREATE_POST", "action_args": {"content": "你们五班的红旗还好吗？[狗头] 听说抽查第一周就开始了。"}, "result": null, "success": true}
+{"round": 0, "timestamp": "2026-12-26T19:03:10.390382", "agent_id": 8, "agent_name": "林晓岚", "action_type": "CREATE_POST", "action_args": {"content": "【教务处通知】经校行政会研究，自本周起，本学期‘优秀班级’流动红旗月度评比不再开展，改为‘班级常规随机抽查’。抽查安排另行通知。请各班班长转达至本班同学。"}, "result": null, "success": true}
+{"round": 0, "timestamp": "2026-12-26T19:03:10.619527", "event_type": "round_end", "actions_count": 5}
+{"round": 1, "timestamp": "2026-12-26T19:03:10.619637", "event_type": "round_start", "simulated_hour": 0}
+{"round": 1, "timestamp": "2026-12-26T19:03:10.619671", "event_type": "round_end", "actions_count": 0}
+{"round": 2, "timestamp": "2026-12-26T19:03:10.619703", "event_type": "round_start", "simulated_hour": 1}
+{"round": 2, "timestamp": "2026-12-26T19:03:10.619729", "event_type": "round_end", "actions_count": 0}
+{"round": 3, "timestamp": "2026-12-26T19:03:10.619757", "event_type": "round_start", "simulated_hour": 2}
+{"round": 3, "timestamp": "2026-12-26T19:03:10.619780", "event_type": "round_end", "actions_count": 0}
+{"round": 4, "timestamp": "2026-12-26T19:03:10.619809", "event_type": "round_start", "simulated_hour": 3}
+{"round": 4, "timestamp": "2026-12-26T19:03:10.619832", "event_type": "round_end", "actions_count": 0}
+{"round": 5, "timestamp": "2026-12-26T19:03:10.619858", "event_type": "round_start", "simulated_hour": 4}
+{"round": 5, "timestamp": "2026-12-26T19:03:10.619881", "event_type": "round_end", "actions_count": 0}
+{"round": 6, "timestamp": "2026-12-26T19:03:10.619906", "event_type": "round_start", "simulated_hour": 5}
+{"round": 6, "timestamp": "2026-12-26T19:03:10.619928", "event_type": "round_end", "actions_count": 0}
+{"round": 7, "timestamp": "2026-12-26T19:03:10.619952", "event_type": "round_start", "simulated_hour": 6}
+{"round": 7, "timestamp": "2026-12-26T19:03:10.619974", "event_type": "round_end", "actions_count": 0}
+{"round": 8, "timestamp": "2026-12-26T19:03:10.620000", "event_type": "round_start", "simulated_hour": 7}
+{"round": 8, "timestamp": "2026-12-26T19:03:10.620023", "event_type": "round_end", "actions_count": 0}
+{"round": 9, "timestamp": "2026-12-26T19:03:10.620047", "event_type": "round_start", "simulated_hour": 8}
+{"round": 9, "timestamp": "2026-12-26T19:03:10.620068", "event_type": "round_end", "actions_count": 0}
+{"round": 10, "timestamp": "2026-12-26T19:03:10.620098", "event_type": "round_start", "simulated_hour": 9}
+{"round": 10, "timestamp": "2026-12-26T19:03:10.620120", "event_type": "round_end", "actions_count": 0}
+{"round": 11, "timestamp": "2026-12-26T19:03:10.620156", "event_type": "round_start", "simulated_hour": 10}
+{"round": 11, "timestamp": "2026-12-26T19:03:13.882682", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "CREATE_POST", "action_args": {"content": "高二五班的红旗是不是被收回了？听说以后不评了，改随机抽查，有没有懂哥说说？", "post_id": 1}, "result": null, "success": true}
+{"round": 11, "timestamp": "2026-12-26T19:03:13.883246", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "CREATE_POST", "action_args": {"content": "？所以今年不发红旗了？那咱们白忙活了？", "post_id": 2}, "result": null, "success": true}
+{"round": 11, "timestamp": "2026-12-26T19:03:13.883724", "agent_id": 6, "agent_name": "何美玲", "action_type": "CREATE_POST", "action_args": {"content": "各位家长，学校突然不评流动红旗了，说是随机抽查，这到底是怎么回事？有知道的吗？@周老师 方便的时候请回复一下。", "post_id": 3}, "result": null, "success": true}
+{"round": 11, "timestamp": "2026-12-26T19:03:13.883999", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "CREATE_POST", "action_args": {"content": "你们五班的红旗还好吗？[狗头] 听说抽查第一周就开始了。", "post_id": 4}, "result": null, "success": true}
+{"round": 11, "timestamp": "2026-12-26T19:03:13.884129", "agent_id": 8, "agent_name": "林晓岚", "action_type": "CREATE_POST", "action_args": {"content": "【教务处通知】经校行政会研究，自本周起，本学期‘优秀班级’流动红旗月度评比不再开展，改为‘班级常规随机抽查’。抽查安排另行通知。请各班班长转达至本班同学。", "post_id": 5}, "result": null, "success": true}
+{"round": 11, "timestamp": "2026-12-26T19:03:13.884240", "agent_id": 4, "agent_name": "沈建国", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 11, "timestamp": "2026-12-26T19:03:13.884357", "event_type": "round_end", "actions_count": 6}
+{"round": 12, "timestamp": "2026-12-26T19:03:13.884574", "event_type": "round_start", "simulated_hour": 11}
+{"round": 12, "timestamp": "2026-12-26T19:03:15.525620", "agent_id": 2, "agent_name": "周海峰", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 12, "timestamp": "2026-12-26T19:03:15.526135", "event_type": "round_end", "actions_count": 1}
+{"round": 13, "timestamp": "2026-12-26T19:03:15.526603", "event_type": "round_start", "simulated_hour": 12}
+{"round": 13, "timestamp": "2026-12-26T19:03:15.526734", "event_type": "round_end", "actions_count": 0}
+{"round": 14, "timestamp": "2026-12-26T19:03:15.526818", "event_type": "round_start", "simulated_hour": 13}
+{"round": 14, "timestamp": "2026-12-26T19:03:15.526900", "event_type": "round_end", "actions_count": 0}
+{"round": 15, "timestamp": "2026-12-26T19:03:15.526976", "event_type": "round_start", "simulated_hour": 14}
+{"round": 15, "timestamp": "2026-12-26T19:03:15.527045", "event_type": "round_end", "actions_count": 0}
+{"round": 16, "timestamp": "2026-12-26T19:03:15.527119", "event_type": "round_start", "simulated_hour": 15}
+{"round": 16, "timestamp": "2026-12-26T19:03:15.527181", "event_type": "round_end", "actions_count": 0}
+{"round": 17, "timestamp": "2026-12-26T19:03:15.527263", "event_type": "round_start", "simulated_hour": 16}
+{"round": 17, "timestamp": "2026-12-26T19:03:17.160721", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 17, "timestamp": "2026-12-26T19:03:17.161017", "event_type": "round_end", "actions_count": 1}
+{"round": 18, "timestamp": "2026-12-26T19:03:17.161352", "event_type": "round_start", "simulated_hour": 17}
+{"round": 18, "timestamp": "2026-12-26T19:03:18.784018", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 18, "timestamp": "2026-12-26T19:03:18.784634", "event_type": "round_end", "actions_count": 1}
+{"round": 19, "timestamp": "2026-12-26T19:03:18.785008", "event_type": "round_start", "simulated_hour": 18}
+{"round": 19, "timestamp": "2026-12-26T19:03:20.691584", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 19, "timestamp": "2026-12-26T19:03:20.691917", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 19, "timestamp": "2026-12-26T19:03:20.692069", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 19, "timestamp": "2026-12-26T19:03:20.692181", "event_type": "round_end", "actions_count": 3}
+{"round": 20, "timestamp": "2026-12-26T19:03:20.692361", "event_type": "round_start", "simulated_hour": 19}
+{"round": 20, "timestamp": "2026-12-26T19:03:22.605660", "agent_id": 3, "agent_name": "陈亦舟", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 20, "timestamp": "2026-12-26T19:03:22.605991", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 20, "timestamp": "2026-12-26T19:03:22.606176", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 20, "timestamp": "2026-12-26T19:03:22.606350", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 20, "timestamp": "2026-12-26T19:03:22.606494", "event_type": "round_end", "actions_count": 4}
+{"timestamp": "2026-12-26T19:03:22.607046", "event_type": "simulation_end", "platform": "twitter", "total_rounds": 20, "total_actions": 21}

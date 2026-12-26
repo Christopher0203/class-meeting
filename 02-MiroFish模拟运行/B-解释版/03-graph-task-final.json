@@ -1,0 +1,23 @@
+{
+  "data": {
+    "created_at": "2026-12-26T19:28:32.720858",
+    "error": null,
+    "message": "图谱构建完成",
+    "metadata": {},
+    "progress": 100,
+    "progress_detail": {},
+    "result": {
+      "chunk_count": 21,
+      "edge_count": 202,
+      "graph_id": "mirofish_900f0a0ae0574e45",
+      "node_count": 82,
+      "project_id": "proj_49cb5ec3630f",
+      "zep_batch_id": "faf4cb08-c200-4358-8d9c-38d0073583a4"
+    },
+    "status": "completed",
+    "task_id": "04322bf9-a429-49c7-8c65-6a61c38f332f",
+    "task_type": "构建图谱: 班会-B-解释版-第1次",
+    "updated_at": "2026-12-26T19:32:29.998465"
+  },
+  "success": true
+}

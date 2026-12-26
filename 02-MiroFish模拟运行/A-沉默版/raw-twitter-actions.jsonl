@@ -1,0 +1,530 @@
+{"timestamp": "2026-12-26T19:11:55.327306", "event_type": "simulation_start", "platform": "twitter", "total_rounds": 336, "agents_count": 9}
+{"round": 0, "timestamp": "2026-12-26T19:11:55.327382", "event_type": "round_start", "simulated_hour": 0}
+{"round": 0, "timestamp": "2026-12-26T19:11:55.327412", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "CREATE_POST", "action_args": {"content": "高二五班的红旗是不是被收回了？听说以后不评了，改随机抽查，有没有懂哥说说？"}, "result": null, "success": true}
+{"round": 0, "timestamp": "2026-12-26T19:11:55.327439", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "CREATE_POST", "action_args": {"content": "？所以今年不发红旗了？那咱们白忙活了？"}, "result": null, "success": true}
+{"round": 0, "timestamp": "2026-12-26T19:11:55.327463", "agent_id": 6, "agent_name": "何美玲", "action_type": "CREATE_POST", "action_args": {"content": "各位家长，学校突然不评流动红旗了，说是随机抽查，这到底是怎么回事？有知道的吗？@周老师 方便的时候请回复一下。"}, "result": null, "success": true}
+{"round": 0, "timestamp": "2026-12-26T19:11:55.327485", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "CREATE_POST", "action_args": {"content": "你们五班的红旗还好吗？[狗头] 听说抽查第一周就开始了。"}, "result": null, "success": true}
+{"round": 0, "timestamp": "2026-12-26T19:11:55.327507", "agent_id": 8, "agent_name": "林晓岚", "action_type": "CREATE_POST", "action_args": {"content": "【教务处通知】经校行政会研究，自本周起，本学期‘优秀班级’流动红旗月度评比不再开展，改为‘班级常规随机抽查’。抽查安排另行通知。请各班班长转达至本班同学。"}, "result": null, "success": true}
+{"round": 0, "timestamp": "2026-12-26T19:11:55.468211", "event_type": "round_end", "actions_count": 5}
+{"round": 1, "timestamp": "2026-12-26T19:11:55.468272", "event_type": "round_start", "simulated_hour": 0}
+{"round": 1, "timestamp": "2026-12-26T19:11:55.468299", "event_type": "round_end", "actions_count": 0}
+{"round": 2, "timestamp": "2026-12-26T19:11:55.468329", "event_type": "round_start", "simulated_hour": 1}
+{"round": 2, "timestamp": "2026-12-26T19:11:55.468352", "event_type": "round_end", "actions_count": 0}
+{"round": 3, "timestamp": "2026-12-26T19:11:55.468378", "event_type": "round_start", "simulated_hour": 2}
+{"round": 3, "timestamp": "2026-12-26T19:11:55.468400", "event_type": "round_end", "actions_count": 0}
+{"round": 4, "timestamp": "2026-12-26T19:11:55.468424", "event_type": "round_start", "simulated_hour": 3}
+{"round": 4, "timestamp": "2026-12-26T19:11:55.468445", "event_type": "round_end", "actions_count": 0}
+{"round": 5, "timestamp": "2026-12-26T19:11:55.468469", "event_type": "round_start", "simulated_hour": 4}
+{"round": 5, "timestamp": "2026-12-26T19:11:55.468490", "event_type": "round_end", "actions_count": 0}
+{"round": 6, "timestamp": "2026-12-26T19:11:55.468514", "event_type": "round_start", "simulated_hour": 5}
+{"round": 6, "timestamp": "2026-12-26T19:11:55.468535", "event_type": "round_end", "actions_count": 0}
+{"round": 7, "timestamp": "2026-12-26T19:11:55.468559", "event_type": "round_start", "simulated_hour": 6}
+{"round": 7, "timestamp": "2026-12-26T19:11:55.468580", "event_type": "round_end", "actions_count": 0}
+{"round": 8, "timestamp": "2026-12-26T19:11:55.468603", "event_type": "round_start", "simulated_hour": 7}
+{"round": 8, "timestamp": "2026-12-26T19:11:55.468624", "event_type": "round_end", "actions_count": 0}
+{"round": 9, "timestamp": "2026-12-26T19:11:55.468647", "event_type": "round_start", "simulated_hour": 8}
+{"round": 9, "timestamp": "2026-12-26T19:11:55.468668", "event_type": "round_end", "actions_count": 0}
+{"round": 10, "timestamp": "2026-12-26T19:11:55.468692", "event_type": "round_start", "simulated_hour": 9}
+{"round": 10, "timestamp": "2026-12-26T19:11:55.468713", "event_type": "round_end", "actions_count": 0}
+{"round": 11, "timestamp": "2026-12-26T19:11:55.468743", "event_type": "round_start", "simulated_hour": 10}
+{"round": 11, "timestamp": "2026-12-26T19:11:58.403387", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "CREATE_POST", "action_args": {"content": "高二五班的红旗是不是被收回了？听说以后不评了，改随机抽查，有没有懂哥说说？", "post_id": 1}, "result": null, "success": true}
+{"round": 11, "timestamp": "2026-12-26T19:11:58.403645", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "CREATE_POST", "action_args": {"content": "？所以今年不发红旗了？那咱们白忙活了？", "post_id": 2}, "result": null, "success": true}
+{"round": 11, "timestamp": "2026-12-26T19:11:58.403750", "agent_id": 6, "agent_name": "何美玲", "action_type": "CREATE_POST", "action_args": {"content": "各位家长，学校突然不评流动红旗了，说是随机抽查，这到底是怎么回事？有知道的吗？@周老师 方便的时候请回复一下。", "post_id": 3}, "result": null, "success": true}
+{"round": 11, "timestamp": "2026-12-26T19:11:58.403841", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "CREATE_POST", "action_args": {"content": "你们五班的红旗还好吗？[狗头] 听说抽查第一周就开始了。", "post_id": 4}, "result": null, "success": true}
+{"round": 11, "timestamp": "2026-12-26T19:11:58.403924", "agent_id": 8, "agent_name": "林晓岚", "action_type": "CREATE_POST", "action_args": {"content": "【教务处通知】经校行政会研究，自本周起，本学期‘优秀班级’流动红旗月度评比不再开展，改为‘班级常规随机抽查’。抽查安排另行通知。请各班班长转达至本班同学。", "post_id": 5}, "result": null, "success": true}
+{"round": 11, "timestamp": "2026-12-26T19:11:58.404010", "agent_id": 2, "agent_name": "周海峰", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 11, "timestamp": "2026-12-26T19:11:58.404095", "event_type": "round_end", "actions_count": 6}
+{"round": 12, "timestamp": "2026-12-26T19:11:58.404195", "event_type": "round_start", "simulated_hour": 11}
+{"round": 12, "timestamp": "2026-12-26T19:11:58.404275", "event_type": "round_end", "actions_count": 0}
+{"round": 13, "timestamp": "2026-12-26T19:11:58.404362", "event_type": "round_start", "simulated_hour": 12}
+{"round": 13, "timestamp": "2026-12-26T19:11:58.404437", "event_type": "round_end", "actions_count": 0}
+{"round": 14, "timestamp": "2026-12-26T19:11:58.404522", "event_type": "round_start", "simulated_hour": 13}
+{"round": 14, "timestamp": "2026-12-26T19:11:58.404600", "event_type": "round_end", "actions_count": 0}
+{"round": 15, "timestamp": "2026-12-26T19:11:58.404684", "event_type": "round_start", "simulated_hour": 14}
+{"round": 15, "timestamp": "2026-12-26T19:11:58.404761", "event_type": "round_end", "actions_count": 0}
+{"round": 16, "timestamp": "2026-12-26T19:11:58.404851", "event_type": "round_start", "simulated_hour": 15}
+{"round": 16, "timestamp": "2026-12-26T19:12:00.187537", "agent_id": 4, "agent_name": "沈建国", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 16, "timestamp": "2026-12-26T19:12:00.188046", "event_type": "round_end", "actions_count": 1}
+{"round": 17, "timestamp": "2026-12-26T19:12:00.188345", "event_type": "round_start", "simulated_hour": 16}
+{"round": 17, "timestamp": "2026-12-26T19:12:03.765632", "agent_id": 2, "agent_name": "周海峰", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 17, "timestamp": "2026-12-26T19:12:03.765847", "event_type": "round_end", "actions_count": 1}
+{"round": 18, "timestamp": "2026-12-26T19:12:03.765989", "event_type": "round_start", "simulated_hour": 17}
+{"round": 18, "timestamp": "2026-12-26T19:12:05.552196", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 18, "timestamp": "2026-12-26T19:12:05.552638", "event_type": "round_end", "actions_count": 1}
+{"round": 19, "timestamp": "2026-12-26T19:12:05.553057", "event_type": "round_start", "simulated_hour": 18}
+{"round": 19, "timestamp": "2026-12-26T19:12:08.088066", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 19, "timestamp": "2026-12-26T19:12:08.088281", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 19, "timestamp": "2026-12-26T19:12:08.088674", "event_type": "round_end", "actions_count": 2}
+{"round": 20, "timestamp": "2026-12-26T19:12:08.088823", "event_type": "round_start", "simulated_hour": 19}
+{"round": 20, "timestamp": "2026-12-26T19:12:11.293680", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 20, "timestamp": "2026-12-26T19:12:11.294097", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 20, "timestamp": "2026-12-26T19:12:11.294243", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 20, "timestamp": "2026-12-26T19:12:11.294336", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 20, "timestamp": "2026-12-26T19:12:11.294430", "agent_id": 7, "agent_name": "刘思琪", "action_type": "CREATE_POST", "action_args": {"content": "家人们速看！刚扒到小道消息：下周一开始，流动红旗真要改‘随机抽查’了！！！老周说细则还在拟，但学生会打分占比50%…懂的都懂，六班和学生会那点事儿（狗头）我先挂个钩，蹲后续～", "post_id": 6}, "result": null, "success": true}
+{"round": 20, "timestamp": "2026-12-26T19:12:11.294523", "event_type": "round_end", "actions_count": 5}
+{"round": 21, "timestamp": "2026-12-26T19:12:11.294866", "event_type": "round_start", "simulated_hour": 20}
+{"round": 21, "timestamp": "2026-12-26T19:12:13.375777", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 21, "timestamp": "2026-12-26T19:12:13.375940", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 21, "timestamp": "2026-12-26T19:12:13.376041", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 21, "timestamp": "2026-12-26T19:12:13.376132", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 21, "timestamp": "2026-12-26T19:12:13.376206", "agent_id": 7, "agent_name": "刘思琪", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 21, "timestamp": "2026-12-26T19:12:13.376288", "event_type": "round_end", "actions_count": 5}
+{"round": 22, "timestamp": "2026-12-26T19:12:13.376398", "event_type": "round_start", "simulated_hour": 21}
+{"round": 22, "timestamp": "2026-12-26T19:12:15.681692", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 22, "timestamp": "2026-12-26T19:12:15.682050", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 22, "timestamp": "2026-12-26T19:12:15.682333", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 22, "timestamp": "2026-12-26T19:12:15.682524", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 22, "timestamp": "2026-12-26T19:12:15.682663", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 22, "timestamp": "2026-12-26T19:12:15.682791", "event_type": "round_end", "actions_count": 5}
+{"round": 23, "timestamp": "2026-12-26T19:12:15.683055", "event_type": "round_start", "simulated_hour": 22}
+{"round": 23, "timestamp": "2026-12-26T19:12:19.614481", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 23, "timestamp": "2026-12-26T19:12:19.614953", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 23, "timestamp": "2026-12-26T19:12:19.615363", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 23, "timestamp": "2026-12-26T19:12:19.615694", "agent_id": 7, "agent_name": "刘思琪", "action_type": "CREATE_POST", "action_args": {"content": "【五班人形WiFi·紧急插播】刚截到林晓岚手抄版细则草稿（局部）：抽查含‘课堂抬头率’‘自习无声时长’‘值日完成度’三项，但——‘抬头率’由后排同学匿名扫码打分？？？这谁顶得住…（已存档，不外传）#临江二中 #高二五班 #箱规新解", "post_id": 7}, "result": null, "success": true}
+{"round": 23, "timestamp": "2026-12-26T19:12:19.616002", "event_type": "round_end", "actions_count": 4}
+{"round": 24, "timestamp": "2026-12-26T19:12:19.616336", "event_type": "round_start", "simulated_hour": 23}
+{"round": 24, "timestamp": "2026-12-26T19:12:19.616521", "event_type": "round_end", "actions_count": 0}
+{"round": 25, "timestamp": "2026-12-26T19:12:19.616672", "event_type": "round_start", "simulated_hour": 0}
+{"round": 25, "timestamp": "2026-12-26T19:12:19.616781", "event_type": "round_end", "actions_count": 0}
+{"round": 26, "timestamp": "2026-12-26T19:12:19.616895", "event_type": "round_start", "simulated_hour": 1}
+{"round": 26, "timestamp": "2026-12-26T19:12:19.617009", "event_type": "round_end", "actions_count": 0}
+{"round": 27, "timestamp": "2026-12-26T19:12:19.617134", "event_type": "round_start", "simulated_hour": 2}
+{"round": 27, "timestamp": "2026-12-26T19:12:19.617241", "event_type": "round_end", "actions_count": 0}
+{"round": 28, "timestamp": "2026-12-26T19:12:19.617349", "event_type": "round_start", "simulated_hour": 3}
+{"round": 28, "timestamp": "2026-12-26T19:12:19.617453", "event_type": "round_end", "actions_count": 0}
+{"round": 29, "timestamp": "2026-12-26T19:12:19.617559", "event_type": "round_start", "simulated_hour": 4}
+{"round": 29, "timestamp": "2026-12-26T19:12:19.617671", "event_type": "round_end", "actions_count": 0}
+{"round": 30, "timestamp": "2026-12-26T19:12:19.617795", "event_type": "round_start", "simulated_hour": 5}
+{"round": 30, "timestamp": "2026-12-26T19:12:19.617889", "event_type": "round_end", "actions_count": 0}
+{"round": 31, "timestamp": "2026-12-26T19:12:19.617999", "event_type": "round_start", "simulated_hour": 6}
+{"round": 31, "timestamp": "2026-12-26T19:12:19.618098", "event_type": "round_end", "actions_count": 0}
+{"round": 32, "timestamp": "2026-12-26T19:12:19.618204", "event_type": "round_start", "simulated_hour": 7}
+{"round": 32, "timestamp": "2026-12-26T19:12:19.618296", "event_type": "round_end", "actions_count": 0}
+{"round": 33, "timestamp": "2026-12-26T19:12:19.618396", "event_type": "round_start", "simulated_hour": 8}
+{"round": 33, "timestamp": "2026-12-26T19:12:19.618489", "event_type": "round_end", "actions_count": 0}
+{"round": 34, "timestamp": "2026-12-26T19:12:19.618592", "event_type": "round_start", "simulated_hour": 9}
+{"round": 34, "timestamp": "2026-12-26T19:12:19.618684", "event_type": "round_end", "actions_count": 0}
+{"round": 35, "timestamp": "2026-12-26T19:12:19.618784", "event_type": "round_start", "simulated_hour": 10}
+{"round": 35, "timestamp": "2026-12-26T19:12:19.618867", "event_type": "round_end", "actions_count": 0}
+{"round": 36, "timestamp": "2026-12-26T19:12:19.618971", "event_type": "round_start", "simulated_hour": 11}
+{"round": 36, "timestamp": "2026-12-26T19:12:19.619061", "event_type": "round_end", "actions_count": 0}
+{"round": 37, "timestamp": "2026-12-26T19:12:19.619244", "event_type": "round_start", "simulated_hour": 12}
+{"round": 37, "timestamp": "2026-12-26T19:12:19.619324", "event_type": "round_end", "actions_count": 0}
+{"round": 38, "timestamp": "2026-12-26T19:12:19.619406", "event_type": "round_start", "simulated_hour": 13}
+{"round": 38, "timestamp": "2026-12-26T19:12:19.619484", "event_type": "round_end", "actions_count": 0}
+{"round": 39, "timestamp": "2026-12-26T19:12:19.619601", "event_type": "round_start", "simulated_hour": 14}
+{"round": 39, "timestamp": "2026-12-26T19:12:21.414729", "agent_id": 4, "agent_name": "沈建国", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 39, "timestamp": "2026-12-26T19:12:21.415147", "event_type": "round_end", "actions_count": 1}
+{"round": 40, "timestamp": "2026-12-26T19:12:21.415549", "event_type": "round_start", "simulated_hour": 15}
+{"round": 40, "timestamp": "2026-12-26T19:12:21.415751", "event_type": "round_end", "actions_count": 0}
+{"round": 41, "timestamp": "2026-12-26T19:12:21.415901", "event_type": "round_start", "simulated_hour": 16}
+{"round": 41, "timestamp": "2026-12-26T19:12:23.340986", "agent_id": 2, "agent_name": "周海峰", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 41, "timestamp": "2026-12-26T19:12:23.341197", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 41, "timestamp": "2026-12-26T19:12:23.341512", "event_type": "round_end", "actions_count": 2}
+{"round": 42, "timestamp": "2026-12-26T19:12:23.341653", "event_type": "round_start", "simulated_hour": 17}
+{"round": 42, "timestamp": "2026-12-26T19:12:23.341734", "event_type": "round_end", "actions_count": 0}
+{"round": 43, "timestamp": "2026-12-26T19:12:23.341827", "event_type": "round_start", "simulated_hour": 18}
+{"round": 43, "timestamp": "2026-12-26T19:12:25.162017", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 43, "timestamp": "2026-12-26T19:12:25.162309", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 43, "timestamp": "2026-12-26T19:12:25.162433", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 43, "timestamp": "2026-12-26T19:12:25.162532", "event_type": "round_end", "actions_count": 3}
+{"round": 44, "timestamp": "2026-12-26T19:12:25.162733", "event_type": "round_start", "simulated_hour": 19}
+{"round": 44, "timestamp": "2026-12-26T19:12:27.181786", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 44, "timestamp": "2026-12-26T19:12:27.182197", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 44, "timestamp": "2026-12-26T19:12:27.182403", "agent_id": 7, "agent_name": "刘思琪", "action_type": "REPOST", "action_args": {"new_post_id": 8, "original_content": "【五班人形WiFi·紧急插播】刚截到林晓岚手抄版细则草稿（局部）：抽查含‘课堂抬头率’‘自习无声时长’‘值日完成度’三项，但——‘抬头率’由后排同学匿名扫码打分？？？这谁顶得住…（已存档，不外传）#临江二中 #高二五班 #箱规新解", "original_author_name": "刘思琪"}, "result": null, "success": true}
+{"round": 44, "timestamp": "2026-12-26T19:12:27.182584", "event_type": "round_end", "actions_count": 3}
+{"round": 45, "timestamp": "2026-12-26T19:12:27.182834", "event_type": "round_start", "simulated_hour": 20}
+{"round": 45, "timestamp": "2026-12-26T19:12:30.131977", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 45, "timestamp": "2026-12-26T19:12:30.132408", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 45, "timestamp": "2026-12-26T19:12:30.132681", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 45, "timestamp": "2026-12-26T19:12:30.132816", "agent_id": 7, "agent_name": "刘思琪", "action_type": "QUOTE_POST", "action_args": {"quoted_id": 7, "new_post_id": 9, "original_content": "【五班人形WiFi·紧急插播】刚截到林晓岚手抄版细则草稿（局部）：抽查含‘课堂抬头率’‘自习无声时长’‘值日完成度’三项，但——‘抬头率’由后排同学匿名扫码打分？？？这谁顶得住…（已存档，不外传）#临江二中 #高二五班 #箱规新解", "original_author_name": "刘思琪", "quote_content": "补充一句：扫码打分表末尾有行小字——‘本评分将同步计入德育学分’……家人们，这瓜我熟，但这次真不敢多说（狗头保命）"}, "result": null, "success": true}
+{"round": 45, "timestamp": "2026-12-26T19:12:30.132947", "event_type": "round_end", "actions_count": 4}
+{"round": 46, "timestamp": "2026-12-26T19:12:30.133110", "event_type": "round_start", "simulated_hour": 21}
+{"round": 46, "timestamp": "2026-12-26T19:12:33.828701", "agent_id": 3, "agent_name": "陈亦舟", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 46, "timestamp": "2026-12-26T19:12:33.829139", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 46, "timestamp": "2026-12-26T19:12:33.829493", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 46, "timestamp": "2026-12-26T19:12:33.829654", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 46, "timestamp": "2026-12-26T19:12:33.829771", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 46, "timestamp": "2026-12-26T19:12:33.829875", "agent_id": 7, "agent_name": "刘思琪", "action_type": "CREATE_POST", "action_args": {"content": "刚和赵一鸣蹲操场边喝酸梅汤，他盯着新贴的《抽查细则预告》看了三分钟，最后说：‘要是抬头率真靠扫码，我下节物理课把眼镜摘了——反正也看不清黑板。’（面汤凉了以后·续）#泡面哥语录 #五班人形WiFi实时播报", "post_id": 10}, "result": null, "success": true}
+{"round": 46, "timestamp": "2026-12-26T19:12:33.829979", "event_type": "round_end", "actions_count": 6}
+{"round": 47, "timestamp": "2026-12-26T19:12:33.830148", "event_type": "round_start", "simulated_hour": 22}
+{"round": 47, "timestamp": "2026-12-26T19:12:36.631083", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 47, "timestamp": "2026-12-26T19:12:36.631218", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 47, "timestamp": "2026-12-26T19:12:36.631307", "agent_id": 3, "agent_name": "陈亦舟", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 47, "timestamp": "2026-12-26T19:12:36.631395", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 47, "timestamp": "2026-12-26T19:12:36.631475", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 47, "timestamp": "2026-12-26T19:12:36.631558", "event_type": "round_end", "actions_count": 5}
+{"round": 48, "timestamp": "2026-12-26T19:12:36.631653", "event_type": "round_start", "simulated_hour": 23}
+{"round": 48, "timestamp": "2026-12-26T19:12:36.631743", "event_type": "round_end", "actions_count": 0}
+{"round": 49, "timestamp": "2026-12-26T19:12:36.631889", "event_type": "round_start", "simulated_hour": 0}
+{"round": 49, "timestamp": "2026-12-26T19:12:36.631978", "event_type": "round_end", "actions_count": 0}
+{"round": 50, "timestamp": "2026-12-26T19:12:36.632068", "event_type": "round_start", "simulated_hour": 1}
+{"round": 50, "timestamp": "2026-12-26T19:12:36.632149", "event_type": "round_end", "actions_count": 0}
+{"round": 51, "timestamp": "2026-12-26T19:12:36.632233", "event_type": "round_start", "simulated_hour": 2}
+{"round": 51, "timestamp": "2026-12-26T19:12:36.632318", "event_type": "round_end", "actions_count": 0}
+{"round": 52, "timestamp": "2026-12-26T19:12:36.632403", "event_type": "round_start", "simulated_hour": 3}
+{"round": 52, "timestamp": "2026-12-26T19:12:36.632482", "event_type": "round_end", "actions_count": 0}
+{"round": 53, "timestamp": "2026-12-26T19:12:36.632571", "event_type": "round_start", "simulated_hour": 4}
+{"round": 53, "timestamp": "2026-12-26T19:12:36.632662", "event_type": "round_end", "actions_count": 0}
+{"round": 54, "timestamp": "2026-12-26T19:12:36.632762", "event_type": "round_start", "simulated_hour": 5}
+{"round": 54, "timestamp": "2026-12-26T19:12:36.632835", "event_type": "round_end", "actions_count": 0}
+{"round": 55, "timestamp": "2026-12-26T19:12:36.632910", "event_type": "round_start", "simulated_hour": 6}
+{"round": 55, "timestamp": "2026-12-26T19:12:36.632980", "event_type": "round_end", "actions_count": 0}
+{"round": 56, "timestamp": "2026-12-26T19:12:36.633054", "event_type": "round_start", "simulated_hour": 7}
+{"round": 56, "timestamp": "2026-12-26T19:12:36.633121", "event_type": "round_end", "actions_count": 0}
+{"round": 57, "timestamp": "2026-12-26T19:12:36.633195", "event_type": "round_start", "simulated_hour": 8}
+{"round": 57, "timestamp": "2026-12-26T19:12:36.633263", "event_type": "round_end", "actions_count": 0}
+{"round": 58, "timestamp": "2026-12-26T19:12:36.633337", "event_type": "round_start", "simulated_hour": 9}
+{"round": 58, "timestamp": "2026-12-26T19:12:36.633404", "event_type": "round_end", "actions_count": 0}
+{"round": 59, "timestamp": "2026-12-26T19:12:36.633477", "event_type": "round_start", "simulated_hour": 10}
+{"round": 59, "timestamp": "2026-12-26T19:12:36.633546", "event_type": "round_end", "actions_count": 0}
+{"round": 60, "timestamp": "2026-12-26T19:12:36.633627", "event_type": "round_start", "simulated_hour": 11}
+{"round": 60, "timestamp": "2026-12-26T19:12:38.450920", "agent_id": 2, "agent_name": "周海峰", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 60, "timestamp": "2026-12-26T19:12:38.451380", "event_type": "round_end", "actions_count": 1}
+{"round": 61, "timestamp": "2026-12-26T19:12:38.452073", "event_type": "round_start", "simulated_hour": 12}
+{"round": 61, "timestamp": "2026-12-26T19:12:38.452270", "event_type": "round_end", "actions_count": 0}
+{"round": 62, "timestamp": "2026-12-26T19:12:38.452418", "event_type": "round_start", "simulated_hour": 13}
+{"round": 62, "timestamp": "2026-12-26T19:12:38.452537", "event_type": "round_end", "actions_count": 0}
+{"round": 63, "timestamp": "2026-12-26T19:12:38.452654", "event_type": "round_start", "simulated_hour": 14}
+{"round": 63, "timestamp": "2026-12-26T19:12:38.452768", "event_type": "round_end", "actions_count": 0}
+{"round": 64, "timestamp": "2026-12-26T19:12:38.452886", "event_type": "round_start", "simulated_hour": 15}
+{"round": 64, "timestamp": "2026-12-26T19:12:38.452993", "event_type": "round_end", "actions_count": 0}
+{"round": 65, "timestamp": "2026-12-26T19:12:38.453126", "event_type": "round_start", "simulated_hour": 16}
+{"round": 65, "timestamp": "2026-12-26T19:12:40.753196", "agent_id": 4, "agent_name": "沈建国", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 65, "timestamp": "2026-12-26T19:12:40.753336", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 65, "timestamp": "2026-12-26T19:12:40.753687", "event_type": "round_end", "actions_count": 2}
+{"round": 66, "timestamp": "2026-12-26T19:12:40.753779", "event_type": "round_start", "simulated_hour": 17}
+{"round": 66, "timestamp": "2026-12-26T19:12:40.753850", "event_type": "round_end", "actions_count": 0}
+{"round": 67, "timestamp": "2026-12-26T19:12:40.753939", "event_type": "round_start", "simulated_hour": 18}
+{"round": 67, "timestamp": "2026-12-26T19:12:43.029171", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 67, "timestamp": "2026-12-26T19:12:43.029657", "event_type": "round_end", "actions_count": 1}
+{"round": 68, "timestamp": "2026-12-26T19:12:43.030084", "event_type": "round_start", "simulated_hour": 19}
+{"round": 68, "timestamp": "2026-12-26T19:12:46.694253", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 68, "timestamp": "2026-12-26T19:12:46.694509", "agent_id": 7, "agent_name": "刘思琪", "action_type": "REPOST", "action_args": {"new_post_id": 11, "original_content": "刚和赵一鸣蹲操场边喝酸梅汤，他盯着新贴的《抽查细则预告》看了三分钟，最后说：‘要是抬头率真靠扫码，我下节物理课把眼镜摘了——反正也看不清黑板。’（面汤凉了以后·续）#泡面哥语录 #五班人形WiFi实时播报", "original_author_name": "刘思琪"}, "result": null, "success": true}
+{"round": 68, "timestamp": "2026-12-26T19:12:46.694846", "agent_id": 3, "agent_name": "陈亦舟", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 68, "timestamp": "2026-12-26T19:12:46.694956", "event_type": "round_end", "actions_count": 3}
+{"round": 69, "timestamp": "2026-12-26T19:12:46.695089", "event_type": "round_start", "simulated_hour": 20}
+{"round": 69, "timestamp": "2026-12-26T19:12:52.587920", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 69, "timestamp": "2026-12-26T19:12:52.588080", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 69, "timestamp": "2026-12-26T19:12:52.588471", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 69, "timestamp": "2026-12-26T19:12:52.588535", "agent_id": 7, "agent_name": "刘思琪", "action_type": "QUOTE_POST", "action_args": {"quoted_id": 10, "new_post_id": 12, "original_content": "刚和赵一鸣蹲操场边喝酸梅汤，他盯着新贴的《抽查细则预告》看了三分钟，最后说：‘要是抬头率真靠扫码，我下节物理课把眼镜摘了——反正也看不清黑板。’（面汤凉了以后·续）#泡面哥语录 #五班人形WiFi实时播报", "original_author_name": "刘思琪", "quote_content": "……这谁顶得住（截图存图+转发班群，林晓岚已回‘已锁死’）#面汤凉了以后 #五班默契值拉满"}, "result": null, "success": true}
+{"round": 69, "timestamp": "2026-12-26T19:12:52.588600", "event_type": "round_end", "actions_count": 4}
+{"round": 70, "timestamp": "2026-12-26T19:12:52.588687", "event_type": "round_start", "simulated_hour": 21}
+{"round": 70, "timestamp": "2026-12-26T19:12:55.317491", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 70, "timestamp": "2026-12-26T19:12:55.317551", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 70, "timestamp": "2026-12-26T19:12:55.317629", "agent_id": 3, "agent_name": "陈亦舟", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 70, "timestamp": "2026-12-26T19:12:55.317692", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 70, "timestamp": "2026-12-26T19:12:55.317761", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 70, "timestamp": "2026-12-26T19:12:55.317811", "event_type": "round_end", "actions_count": 5}
+{"round": 71, "timestamp": "2026-12-26T19:12:55.317866", "event_type": "round_start", "simulated_hour": 22}
+{"round": 71, "timestamp": "2026-12-26T19:12:58.007940", "agent_id": 3, "agent_name": "陈亦舟", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 71, "timestamp": "2026-12-26T19:12:58.008065", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 71, "timestamp": "2026-12-26T19:12:58.008385", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 71, "timestamp": "2026-12-26T19:12:58.008450", "event_type": "round_end", "actions_count": 3}
+{"round": 72, "timestamp": "2026-12-26T19:12:58.008526", "event_type": "round_start", "simulated_hour": 23}
+{"round": 72, "timestamp": "2026-12-26T19:12:58.008576", "event_type": "round_end", "actions_count": 0}
+{"round": 73, "timestamp": "2026-12-26T19:12:58.008635", "event_type": "round_start", "simulated_hour": 0}
+{"round": 73, "timestamp": "2026-12-26T19:12:58.008682", "event_type": "round_end", "actions_count": 0}
+{"round": 74, "timestamp": "2026-12-26T19:12:58.008734", "event_type": "round_start", "simulated_hour": 1}
+{"round": 74, "timestamp": "2026-12-26T19:12:58.008782", "event_type": "round_end", "actions_count": 0}
+{"round": 75, "timestamp": "2026-12-26T19:12:58.008833", "event_type": "round_start", "simulated_hour": 2}
+{"round": 75, "timestamp": "2026-12-26T19:12:58.008879", "event_type": "round_end", "actions_count": 0}
+{"round": 76, "timestamp": "2026-12-26T19:12:58.008930", "event_type": "round_start", "simulated_hour": 3}
+{"round": 76, "timestamp": "2026-12-26T19:12:58.008976", "event_type": "round_end", "actions_count": 0}
+{"round": 77, "timestamp": "2026-12-26T19:12:58.009026", "event_type": "round_start", "simulated_hour": 4}
+{"round": 77, "timestamp": "2026-12-26T19:12:58.009072", "event_type": "round_end", "actions_count": 0}
+{"round": 78, "timestamp": "2026-12-26T19:12:58.009122", "event_type": "round_start", "simulated_hour": 5}
+{"round": 78, "timestamp": "2026-12-26T19:12:58.009167", "event_type": "round_end", "actions_count": 0}
+{"round": 79, "timestamp": "2026-12-26T19:12:58.009216", "event_type": "round_start", "simulated_hour": 6}
+{"round": 79, "timestamp": "2026-12-26T19:12:58.009261", "event_type": "round_end", "actions_count": 0}
+{"round": 80, "timestamp": "2026-12-26T19:12:58.009311", "event_type": "round_start", "simulated_hour": 7}
+{"round": 80, "timestamp": "2026-12-26T19:12:58.009356", "event_type": "round_end", "actions_count": 0}
+{"round": 81, "timestamp": "2026-12-26T19:12:58.009417", "event_type": "round_start", "simulated_hour": 8}
+{"round": 81, "timestamp": "2026-12-26T19:12:58.009461", "event_type": "round_end", "actions_count": 0}
+{"round": 82, "timestamp": "2026-12-26T19:12:58.009519", "event_type": "round_start", "simulated_hour": 9}
+{"round": 82, "timestamp": "2026-12-26T19:12:58.009564", "event_type": "round_end", "actions_count": 0}
+{"round": 83, "timestamp": "2026-12-26T19:12:58.009622", "event_type": "round_start", "simulated_hour": 10}
+{"round": 83, "timestamp": "2026-12-26T19:12:58.009669", "event_type": "round_end", "actions_count": 0}
+{"round": 84, "timestamp": "2026-12-26T19:12:58.009726", "event_type": "round_start", "simulated_hour": 11}
+{"round": 84, "timestamp": "2026-12-26T19:12:58.009771", "event_type": "round_end", "actions_count": 0}
+{"round": 85, "timestamp": "2026-12-26T19:12:58.009829", "event_type": "round_start", "simulated_hour": 12}
+{"round": 85, "timestamp": "2026-12-26T19:12:58.009874", "event_type": "round_end", "actions_count": 0}
+{"round": 86, "timestamp": "2026-12-26T19:12:58.009932", "event_type": "round_start", "simulated_hour": 13}
+{"round": 86, "timestamp": "2026-12-26T19:12:58.010027", "event_type": "round_end", "actions_count": 0}
+{"round": 87, "timestamp": "2026-12-26T19:12:58.010095", "event_type": "round_start", "simulated_hour": 14}
+{"round": 87, "timestamp": "2026-12-26T19:13:00.073535", "agent_id": 2, "agent_name": "周海峰", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 87, "timestamp": "2026-12-26T19:13:00.074003", "agent_id": 4, "agent_name": "沈建国", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 87, "timestamp": "2026-12-26T19:13:00.074394", "event_type": "round_end", "actions_count": 2}
+{"round": 88, "timestamp": "2026-12-26T19:13:00.074649", "event_type": "round_start", "simulated_hour": 15}
+{"round": 88, "timestamp": "2026-12-26T19:13:00.074793", "event_type": "round_end", "actions_count": 0}
+{"round": 89, "timestamp": "2026-12-26T19:13:00.074959", "event_type": "round_start", "simulated_hour": 16}
+{"round": 89, "timestamp": "2026-12-26T19:13:02.390336", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 89, "timestamp": "2026-12-26T19:13:02.390446", "agent_id": 2, "agent_name": "周海峰", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 89, "timestamp": "2026-12-26T19:13:02.390757", "event_type": "round_end", "actions_count": 2}
+{"round": 90, "timestamp": "2026-12-26T19:13:02.390909", "event_type": "round_start", "simulated_hour": 17}
+{"round": 90, "timestamp": "2026-12-26T19:13:04.068233", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 90, "timestamp": "2026-12-26T19:13:04.068676", "event_type": "round_end", "actions_count": 1}
+{"round": 91, "timestamp": "2026-12-26T19:13:04.068939", "event_type": "round_start", "simulated_hour": 18}
+{"round": 91, "timestamp": "2026-12-26T19:13:07.228343", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 91, "timestamp": "2026-12-26T19:13:07.228561", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 91, "timestamp": "2026-12-26T19:13:07.228831", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 91, "timestamp": "2026-12-26T19:13:07.228913", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 91, "timestamp": "2026-12-26T19:13:07.228986", "event_type": "round_end", "actions_count": 4}
+{"round": 92, "timestamp": "2026-12-26T19:13:07.229091", "event_type": "round_start", "simulated_hour": 19}
+{"round": 92, "timestamp": "2026-12-26T19:13:09.972899", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 92, "timestamp": "2026-12-26T19:13:09.973325", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 92, "timestamp": "2026-12-26T19:13:09.973687", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 92, "timestamp": "2026-12-26T19:13:09.973813", "agent_id": 7, "agent_name": "刘思琪", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 92, "timestamp": "2026-12-26T19:13:09.973910", "event_type": "round_end", "actions_count": 4}
+{"round": 93, "timestamp": "2026-12-26T19:13:09.974063", "event_type": "round_start", "simulated_hour": 20}
+{"round": 93, "timestamp": "2026-12-26T19:13:14.740695", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 93, "timestamp": "2026-12-26T19:13:14.741203", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 93, "timestamp": "2026-12-26T19:13:14.741495", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 93, "timestamp": "2026-12-26T19:13:14.741631", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 93, "timestamp": "2026-12-26T19:13:14.741724", "agent_id": 7, "agent_name": "刘思琪", "action_type": "CREATE_POST", "action_args": {"content": "【临江二中·五班专属】刚整理完‘红旗制度变迁时间线’v1.3：从2022.9‘每周一评’→2023.3‘双周流动’→2024.1‘红旗+锦旗’→今天‘随机抽查’…变的是形式，不变的是——我们依然在认真扫地、擦窗、记笔记。P.S. 赵一鸣今早值日，拖把拧得比泡面汤还干（狗头）#五班人形WiFi #校园谣言考古", "post_id": 13}, "result": null, "success": true}
+{"round": 93, "timestamp": "2026-12-26T19:13:14.741814", "event_type": "round_end", "actions_count": 5}
+{"round": 94, "timestamp": "2026-12-26T19:13:14.741928", "event_type": "round_start", "simulated_hour": 21}
+{"round": 94, "timestamp": "2026-12-26T19:13:17.022964", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 94, "timestamp": "2026-12-26T19:13:17.023148", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 94, "timestamp": "2026-12-26T19:13:17.023565", "agent_id": 7, "agent_name": "刘思琪", "action_type": "REPOST", "action_args": {"new_post_id": 14, "original_content": "【临江二中·五班专属】刚整理完‘红旗制度变迁时间线’v1.3：从2022.9‘每周一评’→2023.3‘双周流动’→2024.1‘红旗+锦旗’→今天‘随机抽查’…变的是形式，不变的是——我们依然在认真扫地、擦窗、记笔记。P.S. 赵一鸣今早值日，拖把拧得比泡面汤还干（狗头）#五班人形WiFi #校园谣言考古", "original_author_name": "刘思琪"}, "result": null, "success": true}
+{"round": 94, "timestamp": "2026-12-26T19:13:17.023680", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 94, "timestamp": "2026-12-26T19:13:17.023768", "event_type": "round_end", "actions_count": 4}
+{"round": 95, "timestamp": "2026-12-26T19:13:17.023894", "event_type": "round_start", "simulated_hour": 22}
+{"round": 95, "timestamp": "2026-12-26T19:13:22.251746", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 95, "timestamp": "2026-12-26T19:13:22.251944", "agent_id": 3, "agent_name": "陈亦舟", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 95, "timestamp": "2026-12-26T19:13:22.252291", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 95, "timestamp": "2026-12-26T19:13:22.252414", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 95, "timestamp": "2026-12-26T19:13:22.252506", "agent_id": 7, "agent_name": "刘思琪", "action_type": "QUOTE_POST", "action_args": {"quoted_id": 13, "new_post_id": 15, "original_content": "【临江二中·五班专属】刚整理完‘红旗制度变迁时间线’v1.3：从2022.9‘每周一评’→2023.3‘双周流动’→2024.1‘红旗+锦旗’→今天‘随机抽查’…变的是形式，不变的是——我们依然在认真扫地、擦窗、记笔记。P.S. 赵一鸣今早值日，拖把拧得比泡面汤还干（狗头）#五班人形WiFi #校园谣言考古", "original_author_name": "刘思琪", "quote_content": "附赠彩蛋：时间线末尾我悄悄加了一行——‘2024.10.x 某日，五班人形WiFi在梧桐苑小区阳台写完这篇，楼下共享单车铃响，是赵一鸣来送他抄漏的《赤壁赋》笔记。’（这瓜我熟，但不发原文）#窗台上的绿萝 #未提交随笔"}, "result": null, "success": true}
+{"round": 95, "timestamp": "2026-12-26T19:13:22.252659", "event_type": "round_end", "actions_count": 5}
+{"round": 96, "timestamp": "2026-12-26T19:13:22.252751", "event_type": "round_start", "simulated_hour": 23}
+{"round": 96, "timestamp": "2026-12-26T19:13:22.252813", "event_type": "round_end", "actions_count": 0}
+{"round": 97, "timestamp": "2026-12-26T19:13:22.252877", "event_type": "round_start", "simulated_hour": 0}
+{"round": 97, "timestamp": "2026-12-26T19:13:22.252932", "event_type": "round_end", "actions_count": 0}
+{"round": 98, "timestamp": "2026-12-26T19:13:22.252991", "event_type": "round_start", "simulated_hour": 1}
+{"round": 98, "timestamp": "2026-12-26T19:13:22.253043", "event_type": "round_end", "actions_count": 0}
+{"round": 99, "timestamp": "2026-12-26T19:13:22.253103", "event_type": "round_start", "simulated_hour": 2}
+{"round": 99, "timestamp": "2026-12-26T19:13:22.253159", "event_type": "round_end", "actions_count": 0}
+{"round": 100, "timestamp": "2026-12-26T19:13:22.253217", "event_type": "round_start", "simulated_hour": 3}
+{"round": 100, "timestamp": "2026-12-26T19:13:22.253268", "event_type": "round_end", "actions_count": 0}
+{"round": 101, "timestamp": "2026-12-26T19:13:22.253323", "event_type": "round_start", "simulated_hour": 4}
+{"round": 101, "timestamp": "2026-12-26T19:13:22.253373", "event_type": "round_end", "actions_count": 0}
+{"round": 102, "timestamp": "2026-12-26T19:13:22.253426", "event_type": "round_start", "simulated_hour": 5}
+{"round": 102, "timestamp": "2026-12-26T19:13:22.253474", "event_type": "round_end", "actions_count": 0}
+{"round": 103, "timestamp": "2026-12-26T19:13:22.253527", "event_type": "round_start", "simulated_hour": 6}
+{"round": 103, "timestamp": "2026-12-26T19:13:22.253575", "event_type": "round_end", "actions_count": 0}
+{"round": 104, "timestamp": "2026-12-26T19:13:22.253628", "event_type": "round_start", "simulated_hour": 7}
+{"round": 104, "timestamp": "2026-12-26T19:13:22.253678", "event_type": "round_end", "actions_count": 0}
+{"round": 105, "timestamp": "2026-12-26T19:13:22.253733", "event_type": "round_start", "simulated_hour": 8}
+{"round": 105, "timestamp": "2026-12-26T19:13:22.253784", "event_type": "round_end", "actions_count": 0}
+{"round": 106, "timestamp": "2026-12-26T19:13:22.253852", "event_type": "round_start", "simulated_hour": 9}
+{"round": 106, "timestamp": "2026-12-26T19:13:25.543205", "agent_id": 2, "agent_name": "周海峰", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 106, "timestamp": "2026-12-26T19:13:25.543779", "event_type": "round_end", "actions_count": 1}
+{"round": 107, "timestamp": "2026-12-26T19:13:25.544015", "event_type": "round_start", "simulated_hour": 10}
+{"round": 107, "timestamp": "2026-12-26T19:13:25.544150", "event_type": "round_end", "actions_count": 0}
+{"round": 108, "timestamp": "2026-12-26T19:13:25.544289", "event_type": "round_start", "simulated_hour": 11}
+{"round": 108, "timestamp": "2026-12-26T19:13:25.544395", "event_type": "round_end", "actions_count": 0}
+{"round": 109, "timestamp": "2026-12-26T19:13:25.544548", "event_type": "round_start", "simulated_hour": 12}
+{"round": 109, "timestamp": "2026-12-26T19:13:25.544699", "event_type": "round_end", "actions_count": 0}
+{"round": 110, "timestamp": "2026-12-26T19:13:25.544851", "event_type": "round_start", "simulated_hour": 13}
+{"round": 110, "timestamp": "2026-12-26T19:13:25.544988", "event_type": "round_end", "actions_count": 0}
+{"round": 111, "timestamp": "2026-12-26T19:13:25.545094", "event_type": "round_start", "simulated_hour": 14}
+{"round": 111, "timestamp": "2026-12-26T19:13:25.545194", "event_type": "round_end", "actions_count": 0}
+{"round": 112, "timestamp": "2026-12-26T19:13:25.545366", "event_type": "round_start", "simulated_hour": 15}
+{"round": 112, "timestamp": "2026-12-26T19:13:28.094038", "agent_id": 2, "agent_name": "周海峰", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 112, "timestamp": "2026-12-26T19:13:28.094485", "event_type": "round_end", "actions_count": 1}
+{"round": 113, "timestamp": "2026-12-26T19:13:28.094915", "event_type": "round_start", "simulated_hour": 16}
+{"round": 113, "timestamp": "2026-12-26T19:13:30.217273", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 113, "timestamp": "2026-12-26T19:13:30.217402", "event_type": "round_end", "actions_count": 1}
+{"round": 114, "timestamp": "2026-12-26T19:13:30.217496", "event_type": "round_start", "simulated_hour": 17}
+{"round": 114, "timestamp": "2026-12-26T19:13:32.821598", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 114, "timestamp": "2026-12-26T19:13:32.821922", "event_type": "round_end", "actions_count": 1}
+{"round": 115, "timestamp": "2026-12-26T19:13:32.822307", "event_type": "round_start", "simulated_hour": 18}
+{"round": 115, "timestamp": "2026-12-26T19:13:35.592382", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 115, "timestamp": "2026-12-26T19:13:35.592537", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 115, "timestamp": "2026-12-26T19:13:35.592847", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 115, "timestamp": "2026-12-26T19:13:35.592911", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 115, "timestamp": "2026-12-26T19:13:35.592968", "event_type": "round_end", "actions_count": 4}
+{"round": 116, "timestamp": "2026-12-26T19:13:35.593050", "event_type": "round_start", "simulated_hour": 19}
+{"round": 116, "timestamp": "2026-12-26T19:13:39.122150", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 116, "timestamp": "2026-12-26T19:13:39.122311", "agent_id": 3, "agent_name": "陈亦舟", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 116, "timestamp": "2026-12-26T19:13:39.122627", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 116, "timestamp": "2026-12-26T19:13:39.122722", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 116, "timestamp": "2026-12-26T19:13:39.122803", "agent_id": 7, "agent_name": "刘思琪", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 116, "timestamp": "2026-12-26T19:13:39.122876", "event_type": "round_end", "actions_count": 5}
+{"round": 117, "timestamp": "2026-12-26T19:13:39.122989", "event_type": "round_start", "simulated_hour": 20}
+{"round": 117, "timestamp": "2026-12-26T19:13:43.959374", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 117, "timestamp": "2026-12-26T19:13:43.959537", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 117, "timestamp": "2026-12-26T19:13:43.959775", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 117, "timestamp": "2026-12-26T19:13:43.959858", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 117, "timestamp": "2026-12-26T19:13:43.959964", "agent_id": 7, "agent_name": "刘思琪", "action_type": "CREATE_POST", "action_args": {"content": "家人们，刚收到线报：老周下午四点开完会，说‘细则终稿明天晨会宣读’。我已截图存档三版草稿，备忘录里《面汤凉了以后》更新至v4.2——赵一鸣今早把泡面盒压扁塞进书包夹层时，顺手帮我扶正了歪掉的语文课本。这谁顶得住…（狗头）#五班人形WiFi #等老周开完会咱再续", "post_id": 16}, "result": null, "success": true}
+{"round": 117, "timestamp": "2026-12-26T19:13:43.960046", "event_type": "round_end", "actions_count": 5}
+{"round": 118, "timestamp": "2026-12-26T19:13:43.960150", "event_type": "round_start", "simulated_hour": 21}
+{"round": 118, "timestamp": "2026-12-26T19:13:46.142681", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 118, "timestamp": "2026-12-26T19:13:46.142799", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 118, "timestamp": "2026-12-26T19:13:46.142906", "agent_id": 3, "agent_name": "陈亦舟", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 118, "timestamp": "2026-12-26T19:13:46.142965", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 118, "timestamp": "2026-12-26T19:13:46.143021", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 118, "timestamp": "2026-12-26T19:13:46.143075", "event_type": "round_end", "actions_count": 5}
+{"round": 119, "timestamp": "2026-12-26T19:13:46.143154", "event_type": "round_start", "simulated_hour": 22}
+{"round": 119, "timestamp": "2026-12-26T19:13:48.338733", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 119, "timestamp": "2026-12-26T19:13:48.338945", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 119, "timestamp": "2026-12-26T19:13:48.339048", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 119, "timestamp": "2026-12-26T19:13:48.339150", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 119, "timestamp": "2026-12-26T19:13:48.339240", "agent_id": 7, "agent_name": "刘思琪", "action_type": "REPOST", "action_args": {"new_post_id": 17, "original_content": "家人们，刚收到线报：老周下午四点开完会，说‘细则终稿明天晨会宣读’。我已截图存档三版草稿，备忘录里《面汤凉了以后》更新至v4.2——赵一鸣今早把泡面盒压扁塞进书包夹层时，顺手帮我扶正了歪掉的语文课本。这谁顶得住…（狗头）#五班人形WiFi #等老周开完会咱再续", "original_author_name": "刘思琪"}, "result": null, "success": true}
+{"round": 119, "timestamp": "2026-12-26T19:13:48.339333", "event_type": "round_end", "actions_count": 5}
+{"round": 120, "timestamp": "2026-12-26T19:13:48.339444", "event_type": "round_start", "simulated_hour": 23}
+{"round": 120, "timestamp": "2026-12-26T19:13:48.339528", "event_type": "round_end", "actions_count": 0}
+{"round": 121, "timestamp": "2026-12-26T19:13:48.339610", "event_type": "round_start", "simulated_hour": 0}
+{"round": 121, "timestamp": "2026-12-26T19:13:48.339684", "event_type": "round_end", "actions_count": 0}
+{"round": 122, "timestamp": "2026-12-26T19:13:48.339757", "event_type": "round_start", "simulated_hour": 1}
+{"round": 122, "timestamp": "2026-12-26T19:13:48.339831", "event_type": "round_end", "actions_count": 0}
+{"round": 123, "timestamp": "2026-12-26T19:13:48.339908", "event_type": "round_start", "simulated_hour": 2}
+{"round": 123, "timestamp": "2026-12-26T19:13:48.340025", "event_type": "round_end", "actions_count": 0}
+{"round": 124, "timestamp": "2026-12-26T19:13:48.340113", "event_type": "round_start", "simulated_hour": 3}
+{"round": 124, "timestamp": "2026-12-26T19:13:48.340189", "event_type": "round_end", "actions_count": 0}
+{"round": 125, "timestamp": "2026-12-26T19:13:48.340266", "event_type": "round_start", "simulated_hour": 4}
+{"round": 125, "timestamp": "2026-12-26T19:13:48.340339", "event_type": "round_end", "actions_count": 0}
+{"round": 126, "timestamp": "2026-12-26T19:13:48.340427", "event_type": "round_start", "simulated_hour": 5}
+{"round": 126, "timestamp": "2026-12-26T19:13:48.340509", "event_type": "round_end", "actions_count": 0}
+{"round": 127, "timestamp": "2026-12-26T19:13:48.340582", "event_type": "round_start", "simulated_hour": 6}
+{"round": 127, "timestamp": "2026-12-26T19:13:48.340651", "event_type": "round_end", "actions_count": 0}
+{"round": 128, "timestamp": "2026-12-26T19:13:48.340731", "event_type": "round_start", "simulated_hour": 7}
+{"round": 128, "timestamp": "2026-12-26T19:13:48.340810", "event_type": "round_end", "actions_count": 0}
+{"round": 129, "timestamp": "2026-12-26T19:13:48.340888", "event_type": "round_start", "simulated_hour": 8}
+{"round": 129, "timestamp": "2026-12-26T19:13:48.340952", "event_type": "round_end", "actions_count": 0}
+{"round": 130, "timestamp": "2026-12-26T19:13:48.341034", "event_type": "round_start", "simulated_hour": 9}
+{"round": 130, "timestamp": "2026-12-26T19:13:50.334019", "agent_id": 4, "agent_name": "沈建国", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 130, "timestamp": "2026-12-26T19:13:50.334496", "event_type": "round_end", "actions_count": 1}
+{"round": 131, "timestamp": "2026-12-26T19:13:50.334793", "event_type": "round_start", "simulated_hour": 10}
+{"round": 131, "timestamp": "2026-12-26T19:13:50.335001", "event_type": "round_end", "actions_count": 0}
+{"round": 132, "timestamp": "2026-12-26T19:13:50.335179", "event_type": "round_start", "simulated_hour": 11}
+{"round": 132, "timestamp": "2026-12-26T19:13:50.335330", "event_type": "round_end", "actions_count": 0}
+{"round": 133, "timestamp": "2026-12-26T19:13:50.335469", "event_type": "round_start", "simulated_hour": 12}
+{"round": 133, "timestamp": "2026-12-26T19:13:50.335609", "event_type": "round_end", "actions_count": 0}
+{"round": 134, "timestamp": "2026-12-26T19:13:50.335743", "event_type": "round_start", "simulated_hour": 13}
+{"round": 134, "timestamp": "2026-12-26T19:13:50.335847", "event_type": "round_end", "actions_count": 0}
+{"round": 135, "timestamp": "2026-12-26T19:13:50.335970", "event_type": "round_start", "simulated_hour": 14}
+{"round": 135, "timestamp": "2026-12-26T19:13:50.336074", "event_type": "round_end", "actions_count": 0}
+{"round": 136, "timestamp": "2026-12-26T19:13:50.336227", "event_type": "round_start", "simulated_hour": 15}
+{"round": 136, "timestamp": "2026-12-26T19:13:52.331021", "agent_id": 4, "agent_name": "沈建国", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 136, "timestamp": "2026-12-26T19:13:52.331466", "event_type": "round_end", "actions_count": 1}
+{"round": 137, "timestamp": "2026-12-26T19:13:52.331897", "event_type": "round_start", "simulated_hour": 16}
+{"round": 137, "timestamp": "2026-12-26T19:13:54.526035", "agent_id": 4, "agent_name": "沈建国", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 137, "timestamp": "2026-12-26T19:13:54.526250", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 137, "timestamp": "2026-12-26T19:13:54.526545", "event_type": "round_end", "actions_count": 2}
+{"round": 138, "timestamp": "2026-12-26T19:13:54.526654", "event_type": "round_start", "simulated_hour": 17}
+{"round": 138, "timestamp": "2026-12-26T19:13:56.765071", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 138, "timestamp": "2026-12-26T19:13:56.765288", "event_type": "round_end", "actions_count": 1}
+{"round": 139, "timestamp": "2026-12-26T19:13:56.765592", "event_type": "round_start", "simulated_hour": 18}
+{"round": 139, "timestamp": "2026-12-26T19:13:59.749000", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 139, "timestamp": "2026-12-26T19:13:59.749259", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 139, "timestamp": "2026-12-26T19:13:59.749659", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 139, "timestamp": "2026-12-26T19:13:59.749776", "event_type": "round_end", "actions_count": 3}
+{"round": 140, "timestamp": "2026-12-26T19:13:59.749930", "event_type": "round_start", "simulated_hour": 19}
+{"round": 140, "timestamp": "2026-12-26T19:14:04.594793", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 140, "timestamp": "2026-12-26T19:14:04.594854", "agent_id": 3, "agent_name": "陈亦舟", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 140, "timestamp": "2026-12-26T19:14:04.594896", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 140, "timestamp": "2026-12-26T19:14:04.594936", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 140, "timestamp": "2026-12-26T19:14:04.594980", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 140, "timestamp": "2026-12-26T19:14:04.595023", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 140, "timestamp": "2026-12-26T19:14:04.595064", "agent_id": 7, "agent_name": "刘思琪", "action_type": "QUOTE_POST", "action_args": {"quoted_id": 16, "new_post_id": 18, "original_content": "家人们，刚收到线报：老周下午四点开完会，说‘细则终稿明天晨会宣读’。我已截图存档三版草稿，备忘录里《面汤凉了以后》更新至v4.2——赵一鸣今早把泡面盒压扁塞进书包夹层时，顺手帮我扶正了歪掉的语文课本。这谁顶得住…（狗头）#五班人形WiFi #等老周开完会咱再续", "original_author_name": "刘思琪", "quote_content": "林晓岚刚发来微信：‘已把三版草稿对比标红，重点圈出‘扫码打分’和‘德育学分’两处——等晨会，咱五班一起抬头。’（这瓜我熟，但这次我们不蹲了，我们站着看）#五班默契值拉满 #抬头率"}, "result": null, "success": true}
+{"round": 140, "timestamp": "2026-12-26T19:14:04.595106", "event_type": "round_end", "actions_count": 7}
+{"round": 141, "timestamp": "2026-12-26T19:14:04.595222", "event_type": "round_start", "simulated_hour": 20}
+{"round": 141, "timestamp": "2026-12-26T19:14:07.250493", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 141, "timestamp": "2026-12-26T19:14:07.250679", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 141, "timestamp": "2026-12-26T19:14:07.251067", "agent_id": 3, "agent_name": "陈亦舟", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 141, "timestamp": "2026-12-26T19:14:07.251145", "agent_id": 7, "agent_name": "刘思琪", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 141, "timestamp": "2026-12-26T19:14:07.251218", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 141, "timestamp": "2026-12-26T19:14:07.251313", "event_type": "round_end", "actions_count": 5}
+{"round": 142, "timestamp": "2026-12-26T19:14:07.251406", "event_type": "round_start", "simulated_hour": 21}
+{"round": 142, "timestamp": "2026-12-26T19:14:11.910359", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 142, "timestamp": "2026-12-26T19:14:11.910499", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 142, "timestamp": "2026-12-26T19:14:11.910828", "agent_id": 3, "agent_name": "陈亦舟", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 142, "timestamp": "2026-12-26T19:14:11.910902", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 142, "timestamp": "2026-12-26T19:14:11.910965", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 142, "timestamp": "2026-12-26T19:14:11.911028", "agent_id": 7, "agent_name": "刘思琪", "action_type": "CREATE_POST", "action_args": {"content": "【五班人形WiFi·终稿预告】刚路过教务处，听见老周对德育处老师说：‘…抽查不是筛人，是筛掉形式主义。’ 我没录音，但记住了——这句话，我打算抄进下周作文《窗台上的绿萝》结尾。家人们，蹲住，咱五班的红旗，从来不在墙上，而在我们抬起来的眼睛里。（狗头）#临江二中 #高二五班 #这谁顶得住", "post_id": 19}, "result": null, "success": true}
+{"round": 142, "timestamp": "2026-12-26T19:14:11.911095", "event_type": "round_end", "actions_count": 6}
+{"round": 143, "timestamp": "2026-12-26T19:14:11.911191", "event_type": "round_start", "simulated_hour": 22}
+{"round": 143, "timestamp": "2026-12-26T19:14:14.384114", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 143, "timestamp": "2026-12-26T19:14:14.384260", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 143, "timestamp": "2026-12-26T19:14:14.384623", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 143, "timestamp": "2026-12-26T19:14:14.384693", "agent_id": 7, "agent_name": "刘思琪", "action_type": "REPOST", "action_args": {"new_post_id": 20, "original_content": "【五班人形WiFi·终稿预告】刚路过教务处，听见老周对德育处老师说：‘…抽查不是筛人，是筛掉形式主义。’ 我没录音，但记住了——这句话，我打算抄进下周作文《窗台上的绿萝》结尾。家人们，蹲住，咱五班的红旗，从来不在墙上，而在我们抬起来的眼睛里。（狗头）#临江二中 #高二五班 #这谁顶得住", "original_author_name": "刘思琪"}, "result": null, "success": true}
+{"round": 143, "timestamp": "2026-12-26T19:14:14.384764", "agent_id": 3, "agent_name": "陈亦舟", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 143, "timestamp": "2026-12-26T19:14:14.384827", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 143, "timestamp": "2026-12-26T19:14:14.384889", "event_type": "round_end", "actions_count": 6}
+{"round": 144, "timestamp": "2026-12-26T19:14:14.384974", "event_type": "round_start", "simulated_hour": 23}
+{"round": 144, "timestamp": "2026-12-26T19:14:14.385034", "event_type": "round_end", "actions_count": 0}
+{"round": 145, "timestamp": "2026-12-26T19:14:14.385109", "event_type": "round_start", "simulated_hour": 0}
+{"round": 145, "timestamp": "2026-12-26T19:14:14.385168", "event_type": "round_end", "actions_count": 0}
+{"round": 146, "timestamp": "2026-12-26T19:14:14.385286", "event_type": "round_start", "simulated_hour": 1}
+{"round": 146, "timestamp": "2026-12-26T19:14:14.385342", "event_type": "round_end", "actions_count": 0}
+{"round": 147, "timestamp": "2026-12-26T19:14:14.385407", "event_type": "round_start", "simulated_hour": 2}
+{"round": 147, "timestamp": "2026-12-26T19:14:14.385465", "event_type": "round_end", "actions_count": 0}
+{"round": 148, "timestamp": "2026-12-26T19:14:14.385534", "event_type": "round_start", "simulated_hour": 3}
+{"round": 148, "timestamp": "2026-12-26T19:14:14.385590", "event_type": "round_end", "actions_count": 0}
+{"round": 149, "timestamp": "2026-12-26T19:14:14.385659", "event_type": "round_start", "simulated_hour": 4}
+{"round": 149, "timestamp": "2026-12-26T19:14:14.385713", "event_type": "round_end", "actions_count": 0}
+{"round": 150, "timestamp": "2026-12-26T19:14:14.385778", "event_type": "round_start", "simulated_hour": 5}
+{"round": 150, "timestamp": "2026-12-26T19:14:14.385834", "event_type": "round_end", "actions_count": 0}
+{"round": 151, "timestamp": "2026-12-26T19:14:14.385893", "event_type": "round_start", "simulated_hour": 6}
+{"round": 151, "timestamp": "2026-12-26T19:14:14.385946", "event_type": "round_end", "actions_count": 0}
+{"round": 152, "timestamp": "2026-12-26T19:14:14.386008", "event_type": "round_start", "simulated_hour": 7}
+{"round": 152, "timestamp": "2026-12-26T19:14:14.386064", "event_type": "round_end", "actions_count": 0}
+{"round": 153, "timestamp": "2026-12-26T19:14:14.386130", "event_type": "round_start", "simulated_hour": 8}
+{"round": 153, "timestamp": "2026-12-26T19:14:14.386184", "event_type": "round_end", "actions_count": 0}
+{"round": 154, "timestamp": "2026-12-26T19:14:14.386258", "event_type": "round_start", "simulated_hour": 9}
+{"round": 154, "timestamp": "2026-12-26T19:14:16.840421", "agent_id": 2, "agent_name": "周海峰", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 154, "timestamp": "2026-12-26T19:14:16.840857", "event_type": "round_end", "actions_count": 1}
+{"round": 155, "timestamp": "2026-12-26T19:14:16.841084", "event_type": "round_start", "simulated_hour": 10}
+{"round": 155, "timestamp": "2026-12-26T19:14:16.841224", "event_type": "round_end", "actions_count": 0}
+{"round": 156, "timestamp": "2026-12-26T19:14:16.841357", "event_type": "round_start", "simulated_hour": 11}
+{"round": 156, "timestamp": "2026-12-26T19:14:16.841471", "event_type": "round_end", "actions_count": 0}
+{"round": 157, "timestamp": "2026-12-26T19:14:16.841585", "event_type": "round_start", "simulated_hour": 12}
+{"round": 157, "timestamp": "2026-12-26T19:14:16.841688", "event_type": "round_end", "actions_count": 0}
+{"round": 158, "timestamp": "2026-12-26T19:14:16.841790", "event_type": "round_start", "simulated_hour": 13}
+{"round": 158, "timestamp": "2026-12-26T19:14:16.841880", "event_type": "round_end", "actions_count": 0}
+{"round": 159, "timestamp": "2026-12-26T19:14:16.841983", "event_type": "round_start", "simulated_hour": 14}
+{"round": 159, "timestamp": "2026-12-26T19:14:16.842074", "event_type": "round_end", "actions_count": 0}
+{"round": 160, "timestamp": "2026-12-26T19:14:16.842212", "event_type": "round_start", "simulated_hour": 15}
+{"round": 160, "timestamp": "2026-12-26T19:14:19.745565", "agent_id": 2, "agent_name": "周海峰", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 160, "timestamp": "2026-12-26T19:14:19.745885", "event_type": "round_end", "actions_count": 1}
+{"round": 161, "timestamp": "2026-12-26T19:14:19.746360", "event_type": "round_start", "simulated_hour": 16}
+{"round": 161, "timestamp": "2026-12-26T19:14:21.816038", "agent_id": 2, "agent_name": "周海峰", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 161, "timestamp": "2026-12-26T19:14:21.816476", "event_type": "round_end", "actions_count": 1}
+{"round": 162, "timestamp": "2026-12-26T19:14:21.816864", "event_type": "round_start", "simulated_hour": 17}
+{"round": 162, "timestamp": "2026-12-26T19:14:21.817031", "event_type": "round_end", "actions_count": 0}
+{"round": 163, "timestamp": "2026-12-26T19:14:21.817164", "event_type": "round_start", "simulated_hour": 18}
+{"round": 163, "timestamp": "2026-12-26T19:14:24.117416", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 163, "timestamp": "2026-12-26T19:14:24.117583", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 163, "timestamp": "2026-12-26T19:14:24.117673", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 163, "timestamp": "2026-12-26T19:14:24.117750", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 163, "timestamp": "2026-12-26T19:14:24.117824", "event_type": "round_end", "actions_count": 4}
+{"round": 164, "timestamp": "2026-12-26T19:14:24.117923", "event_type": "round_start", "simulated_hour": 19}
+{"round": 164, "timestamp": "2026-12-26T19:14:28.586066", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 164, "timestamp": "2026-12-26T19:14:28.586218", "agent_id": 3, "agent_name": "陈亦舟", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 164, "timestamp": "2026-12-26T19:14:28.586547", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 164, "timestamp": "2026-12-26T19:14:28.586618", "agent_id": 7, "agent_name": "刘思琪", "action_type": "QUOTE_POST", "action_args": {"quoted_id": 19, "new_post_id": 21, "original_content": "【五班人形WiFi·终稿预告】刚路过教务处，听见老周对德育处老师说：‘…抽查不是筛人，是筛掉形式主义。’ 我没录音，但记住了——这句话，我打算抄进下周作文《窗台上的绿萝》结尾。家人们，蹲住，咱五班的红旗，从来不在墙上，而在我们抬起来的眼睛里。（狗头）#临江二中 #高二五班 #这谁顶得住", "original_author_name": "刘思琪", "quote_content": "赵一鸣刚发来一张图：他新买的透明眼镜盒里，静静躺着一副没镜片的黑框眼镜，底下压着张纸条——‘抬头率？我早把天花板纹路数清了。’（面汤凉了以后·终章草稿）#五班人形WiFi #这谁顶得住 #窗台上的绿萝"}, "result": null, "success": true}
+{"round": 164, "timestamp": "2026-12-26T19:14:28.586687", "event_type": "round_end", "actions_count": 4}
+{"round": 165, "timestamp": "2026-12-26T19:14:28.586782", "event_type": "round_start", "simulated_hour": 20}
+{"round": 165, "timestamp": "2026-12-26T19:14:33.235656", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 165, "timestamp": "2026-12-26T19:14:33.236119", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 165, "timestamp": "2026-12-26T19:14:33.236319", "agent_id": 7, "agent_name": "刘思琪", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 165, "timestamp": "2026-12-26T19:14:33.236455", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 165, "timestamp": "2026-12-26T19:14:33.236571", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 165, "timestamp": "2026-12-26T19:14:33.236677", "agent_id": 3, "agent_name": "陈亦舟", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 165, "timestamp": "2026-12-26T19:14:33.236780", "event_type": "round_end", "actions_count": 6}
+{"round": 166, "timestamp": "2026-12-26T19:14:33.236940", "event_type": "round_start", "simulated_hour": 21}
+{"round": 166, "timestamp": "2026-12-26T19:14:35.771252", "agent_id": 5, "agent_name": "宋雨桐", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 166, "timestamp": "2026-12-26T19:14:35.771340", "agent_id": 6, "agent_name": "何美玲", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 166, "timestamp": "2026-12-26T19:14:35.771578", "agent_id": 1, "agent_name": "赵一鸣", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 166, "timestamp": "2026-12-26T19:14:35.771618", "agent_id": 3, "agent_name": "陈亦舟", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 166, "timestamp": "2026-12-26T19:14:35.771657", "agent_id": 8, "agent_name": "林晓岚", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 166, "timestamp": "2026-12-26T19:14:35.771690", "event_type": "round_end", "actions_count": 5}
+{"round": 167, "timestamp": "2026-12-26T19:14:35.771753", "event_type": "round_start", "simulated_hour": 22}
+{"round": 167, "timestamp": "2026-12-26T19:14:40.495927", "agent_id": 3, "agent_name": "陈亦舟", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 167, "timestamp": "2026-12-26T19:14:40.496096", "agent_id": 0, "agent_name": "临江二中校园墙", "action_type": "DO_NOTHING", "action_args": {}, "result": null, "success": true}
+{"round": 167, "timestamp": "2026-12-26T19:14:40.496468", "agent_id": 7, "agent_name": "刘思琪", "action_type": "CREATE_POST", "action_args": {"content": "家人们，晨会刚结束——老周宣读终稿，‘随机抽查’保留，但删掉‘扫码打分’，新增‘班级自评+互评’环节；‘德育学分’不与红旗挂钩。我坐在第三排，看见林晓岚悄悄把攥皱的细则草稿撕成小条，赵一鸣转着塑料叉子笑了三秒。这谁顶得住…（已存档，全文手写进《窗台上的绿萝》终稿）#五班人形WiFi #抬头率是天花板纹路 #面汤凉了以后·完", "post_id": 22}, "result": null, "success": true}
+{"round": 167, "timestamp": "2026-12-26T19:14:40.496551", "event_type": "round_end", "actions_count": 3}
+{"round": 168, "timestamp": "2026-12-26T19:14:40.496636", "event_type": "round_start", "simulated_hour": 23}
+{"round": 168, "timestamp": "2026-12-26T19:14:40.496705", "event_type": "round_end", "actions_count": 0}
+{"timestamp": "2026-12-26T19:14:40.496765", "event_type": "simulation_end", "platform": "twitter", "total_rounds": 168, "total_actions": 190}

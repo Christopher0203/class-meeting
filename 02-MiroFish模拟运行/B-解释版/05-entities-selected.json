@@ -1,0 +1,67 @@
+{
+  "chosen": [
+    {
+      "uuid": "cc8471b6-0286-48b9-b5da-a3ed4c7ea4d7",
+      "name": "周海峰",
+      "labels": [
+        "Teacher"
+      ]
+    },
+    {
+      "uuid": "bc356689-0eda-4d5c-a745-51e16dac2d69",
+      "name": "沈建国",
+      "labels": [
+        "SchoolAdministrator"
+      ]
+    },
+    {
+      "uuid": "9b8c7054-3d33-4fa3-83e1-33f398211e7b",
+      "name": "宋雨桐",
+      "labels": [
+        "StudentLeader"
+      ]
+    },
+    {
+      "uuid": "98179650-cbee-4632-a956-75c03f1f6b01",
+      "name": "刘思琪",
+      "labels": [
+        "Student"
+      ]
+    },
+    {
+      "uuid": "84097d8a-9a0c-41c7-ac86-6f4d71f54652",
+      "name": "林晓岚",
+      "labels": [
+        "StudentLeader"
+      ]
+    },
+    {
+      "uuid": "66b5a11e-74ea-4367-9980-42c5faeab91f",
+      "name": "赵一鸣",
+      "labels": [
+        "Student"
+      ]
+    },
+    {
+      "uuid": "546fdfaf-3591-4afe-80f2-8a94233eff8c",
+      "name": "临江二中校园墙",
+      "labels": [
+        "MediaOperator"
+      ]
+    },
+    {
+      "uuid": "34f6132d-27b8-4385-ad33-100c1c20cf28",
+      "name": "何美玲",
+      "labels": [
+        "Parent"
+      ]
+    },
+    {
+      "uuid": "2307804b-12b3-4e68-a146-e4ef6a2603cb",
+      "name": "陈亦舟",
+      "labels": [
+        "Student"
+      ]
+    }
+  ]
+}

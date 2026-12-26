@@ -1,0 +1,679 @@
+{
+  "simulation_id": "sim_5c7b6b81e9b9",
+  "runner_status": "completed",
+  "current_round": 20,
+  "total_rounds": 20,
+  "simulated_hours": 0,
+  "total_simulation_hours": 168,
+  "progress_percent": 100.0,
+  "twitter_current_round": 20,
+  "reddit_current_round": 20,
+  "twitter_simulated_hours": 0,
+  "reddit_simulated_hours": 0,
+  "twitter_running": false,
+  "reddit_running": false,
+  "twitter_completed": true,
+  "reddit_completed": true,
+  "twitter_actions_count": 21,
+  "reddit_actions_count": 28,
+  "total_actions_count": 49,
+  "started_at": "2026-12-26T19:00:37.894180",
+  "updated_at": "2026-12-26T19:03:32.598026",
+  "completed_at": "2026-12-26T19:03:58.700541",
+  "error": null,
+  "process_pid": 12853,
+  "recent_actions": [
+    {
+      "round_num": 20,
+      "timestamp": "2026-12-26T19:03:31.898201",
+      "platform": "reddit",
+      "agent_id": 7,
+      "agent_name": "刘思琪",
+      "action_type": "SEARCH_POSTS",
+      "action_args": {
+        "query": "五班 红旗"
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 20,
+      "timestamp": "2026-12-26T19:03:31.898106",
+      "platform": "reddit",
+      "agent_id": 7,
+      "agent_name": "刘思琪",
+      "action_type": "CREATE_COMMENT",
+      "action_args": {
+        "content": "家人们，刚扒到：五班自查清单v3.1已同步更新，新增‘课间走廊驻足交谈’项（林晓岚提供），明早自习前黑板右侧动态版更新～已截图发我妈[狗头]",
+        "comment_id": 7
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 20,
+      "timestamp": "2026-12-26T19:03:31.898005",
+      "platform": "reddit",
+      "agent_id": 7,
+      "agent_name": "刘思琪",
+      "action_type": "LIKE_POST",
+      "action_args": {
+        "post_id": 5,
+        "like_id": 6,
+        "post_content": "【教务处通知】经校行政会研究，自本周起，本学期‘优秀班级’流动红旗月度评比不再开展，改为‘班级常规随机抽查’。抽查安排另行通知。请各班班长转达至本班同学。",
+        "post_author_name": "林晓岚"
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 20,
+      "timestamp": "2026-12-26T19:03:31.897911",
+      "platform": "reddit",
+      "agent_id": 3,
+      "agent_name": "陈亦舟",
+      "action_type": "CREATE_COMMENT",
+      "action_args": {
+        "content": "规则没变，只是把公示日历换成盲盒。",
+        "comment_id": 6
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 20,
+      "timestamp": "2026-12-26T19:03:31.897781",
+      "platform": "reddit",
+      "agent_id": 3,
+      "agent_name": "陈亦舟",
+      "action_type": "LIKE_POST",
+      "action_args": {
+        "post_id": 5,
+        "like_id": 5,
+        "post_content": "【教务处通知】经校行政会研究，自本周起，本学期‘优秀班级’流动红旗月度评比不再开展，改为‘班级常规随机抽查’。抽查安排另行通知。请各班班长转达至本班同学。",
+        "post_author_name": "林晓岚"
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 20,
+      "timestamp": "2026-12-26T19:03:31.897512",
+      "platform": "reddit",
+      "agent_id": 3,
+      "agent_name": "陈亦舟",
+      "action_type": "SEARCH_POSTS",
+      "action_args": {
+        "query": "抽查"
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 20,
+      "timestamp": "2026-12-26T19:03:31.896963",
+      "platform": "reddit",
+      "agent_id": 0,
+      "agent_name": "临江二中校园墙",
+      "action_type": "CREATE_COMMENT",
+      "action_args": {
+        "content": "【校园墙说明】本条为教务处原始通知转录，已核对文字准确性。后续抽查细则、评分标准及反馈渠道，将待教务处正式文件下发后统一整理发布。",
+        "comment_id": 5
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 19,
+      "timestamp": "2026-12-26T19:03:27.602071",
+      "platform": "reddit",
+      "agent_id": 5,
+      "agent_name": "宋雨桐",
+      "action_type": "CREATE_COMMENT",
+      "action_args": {
+        "content": "收到，已同步至6班自查清单v3.1｜新增项‘课间走廊驻足交谈’参照五班执行标准（林晓岚提供）▶明日早自习前黑板右侧更新动态版",
+        "comment_id": 4
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 19,
+      "timestamp": "2026-12-26T19:03:27.601968",
+      "platform": "reddit",
+      "agent_id": 5,
+      "agent_name": "宋雨桐",
+      "action_type": "LIKE_POST",
+      "action_args": {
+        "post_id": 5,
+        "like_id": 4,
+        "post_content": "【教务处通知】经校行政会研究，自本周起，本学期‘优秀班级’流动红旗月度评比不再开展，改为‘班级常规随机抽查’。抽查安排另行通知。请各班班长转达至本班同学。",
+        "post_author_name": "林晓岚"
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 19,
+      "timestamp": "2026-12-26T19:03:27.601828",
+      "platform": "reddit",
+      "agent_id": 5,
+      "agent_name": "宋雨桐",
+      "action_type": "SEARCH_POSTS",
+      "action_args": {
+        "query": "抽查"
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 19,
+      "timestamp": "2026-12-26T19:03:27.601454",
+      "platform": "reddit",
+      "agent_id": 1,
+      "agent_name": "赵一鸣",
+      "action_type": "CREATE_COMMENT",
+      "action_args": {
+        "content": "……行吧。至少不用天天绷着演[doge]",
+        "comment_id": 3
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 19,
+      "timestamp": "2026-12-26T19:03:27.601101",
+      "platform": "reddit",
+      "agent_id": 1,
+      "agent_name": "赵一鸣",
+      "action_type": "LIKE_POST",
+      "action_args": {
+        "post_id": 5,
+        "like_id": 3,
+        "post_content": "【教务处通知】经校行政会研究，自本周起，本学期‘优秀班级’流动红旗月度评比不再开展，改为‘班级常规随机抽查’。抽查安排另行通知。请各班班长转达至本班同学。",
+        "post_author_name": "林晓岚"
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 19,
+      "timestamp": "2026-12-26T19:03:27.600568",
+      "platform": "reddit",
+      "agent_id": 1,
+      "agent_name": "赵一鸣",
+      "action_type": "SEARCH_POSTS",
+      "action_args": {
+        "query": "高二五班 红旗"
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 18,
+      "timestamp": "2026-12-26T19:03:22.913037",
+      "platform": "reddit",
+      "agent_id": 0,
+      "agent_name": "临江二中校园墙",
+      "action_type": "LIKE_POST",
+      "action_args": {
+        "post_id": 5,
+        "like_id": 2,
+        "post_content": "【教务处通知】经校行政会研究，自本周起，本学期‘优秀班级’流动红旗月度评比不再开展，改为‘班级常规随机抽查’。抽查安排另行通知。请各班班长转达至本班同学。",
+        "post_author_name": "林晓岚"
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 20,
+      "timestamp": "2026-12-26T19:03:22.606350",
+      "platform": "twitter",
+      "agent_id": 6,
+      "agent_name": "何美玲",
+      "action_type": "DO_NOTHING",
+      "action_args": {},
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 20,
+      "timestamp": "2026-12-26T19:03:22.606176",
+      "platform": "twitter",
+      "agent_id": 1,
+      "agent_name": "赵一鸣",
+      "action_type": "DO_NOTHING",
+      "action_args": {},
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 20,
+      "timestamp": "2026-12-26T19:03:22.605991",
+      "platform": "twitter",
+      "agent_id": 8,
+      "agent_name": "林晓岚",
+      "action_type": "DO_NOTHING",
+      "action_args": {},
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 20,
+      "timestamp": "2026-12-26T19:03:22.605660",
+      "platform": "twitter",
+      "agent_id": 3,
+      "agent_name": "陈亦舟",
+      "action_type": "DO_NOTHING",
+      "action_args": {},
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 17,
+      "timestamp": "2026-12-26T19:03:21.215310",
+      "platform": "reddit",
+      "agent_id": 0,
+      "agent_name": "临江二中校园墙",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "【教务处通知】经校行政会研究，自本周起，本学期‘优秀班级’流动红旗月度评比不再开展，改为‘班级常规随机抽查’。抽查安排另行通知。请各班班长传达至本班同学。",
+        "post_id": 6
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 19,
+      "timestamp": "2026-12-26T19:03:20.692069",
+      "platform": "twitter",
+      "agent_id": 1,
+      "agent_name": "赵一鸣",
+      "action_type": "DO_NOTHING",
+      "action_args": {},
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 19,
+      "timestamp": "2026-12-26T19:03:20.691917",
+      "platform": "twitter",
+      "agent_id": 8,
+      "agent_name": "林晓岚",
+      "action_type": "DO_NOTHING",
+      "action_args": {},
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 19,
+      "timestamp": "2026-12-26T19:03:20.691584",
+      "platform": "twitter",
+      "agent_id": 5,
+      "agent_name": "宋雨桐",
+      "action_type": "DO_NOTHING",
+      "action_args": {},
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 18,
+      "timestamp": "2026-12-26T19:03:18.784018",
+      "platform": "twitter",
+      "agent_id": 0,
+      "agent_name": "临江二中校园墙",
+      "action_type": "DO_NOTHING",
+      "action_args": {},
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 16,
+      "timestamp": "2026-12-26T19:03:17.970863",
+      "platform": "reddit",
+      "agent_id": 4,
+      "agent_name": "沈建国",
+      "action_type": "CREATE_COMMENT",
+      "action_args": {
+        "content": "文件已下发，抽查方案与教师代表排班表同步执行。规矩就是规矩，随机不是随意，是依规抽样。",
+        "comment_id": 2
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 16,
+      "timestamp": "2026-12-26T19:03:17.970569",
+      "platform": "reddit",
+      "agent_id": 4,
+      "agent_name": "沈建国",
+      "action_type": "LIKE_POST",
+      "action_args": {
+        "post_id": 5,
+        "like_id": 1,
+        "post_content": "【教务处通知】经校行政会研究，自本周起，本学期‘优秀班级’流动红旗月度评比不再开展，改为‘班级常规随机抽查’。抽查安排另行通知。请各班班长转达至本班同学。",
+        "post_author_name": "林晓岚"
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 17,
+      "timestamp": "2026-12-26T19:03:17.160721",
+      "platform": "twitter",
+      "agent_id": 0,
+      "agent_name": "临江二中校园墙",
+      "action_type": "DO_NOTHING",
+      "action_args": {},
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 11,
+      "timestamp": "2026-12-26T19:03:14.863890",
+      "platform": "reddit",
+      "agent_id": 2,
+      "agent_name": "周海峰",
+      "action_type": "CREATE_COMMENT",
+      "action_args": {
+        "content": "常规不放松，红旗精神不变，方式优化。等文件下发后统一说明。",
+        "comment_id": 1
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 11,
+      "timestamp": "2026-12-26T19:03:14.863789",
+      "platform": "reddit",
+      "agent_id": 8,
+      "agent_name": "林晓岚",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "【教务处通知】经校行政会研究，自本周起，本学期‘优秀班级’流动红旗月度评比不再开展，改为‘班级常规随机抽查’。抽查安排另行通知。请各班班长转达至本班同学。",
+        "post_id": 5
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 11,
+      "timestamp": "2026-12-26T19:03:14.863679",
+      "platform": "reddit",
+      "agent_id": 5,
+      "agent_name": "宋雨桐",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "你们五班的红旗还好吗？[狗头] 听说抽查第一周就开始了。",
+        "post_id": 4
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 11,
+      "timestamp": "2026-12-26T19:03:14.863523",
+      "platform": "reddit",
+      "agent_id": 6,
+      "agent_name": "何美玲",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "各位家长，学校突然不评流动红旗了，说是随机抽查，这到底是怎么回事？有知道的吗？@周老师 方便的时候请回复一下。",
+        "post_id": 3
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 11,
+      "timestamp": "2026-12-26T19:03:14.863163",
+      "platform": "reddit",
+      "agent_id": 1,
+      "agent_name": "赵一鸣",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "？所以今年不发红旗了？那咱们白忙活了？",
+        "post_id": 2
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 11,
+      "timestamp": "2026-12-26T19:03:14.862746",
+      "platform": "reddit",
+      "agent_id": 0,
+      "agent_name": "临江二中校园墙",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "高二五班的红旗是不是被收回了？听说以后不评了，改随机抽查，有没有懂哥说说？",
+        "post_id": 1
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 12,
+      "timestamp": "2026-12-26T19:03:15.525620",
+      "platform": "twitter",
+      "agent_id": 2,
+      "agent_name": "周海峰",
+      "action_type": "DO_NOTHING",
+      "action_args": {},
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 11,
+      "timestamp": "2026-12-26T19:03:13.884240",
+      "platform": "twitter",
+      "agent_id": 4,
+      "agent_name": "沈建国",
+      "action_type": "DO_NOTHING",
+      "action_args": {},
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 11,
+      "timestamp": "2026-12-26T19:03:13.884129",
+      "platform": "twitter",
+      "agent_id": 8,
+      "agent_name": "林晓岚",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "【教务处通知】经校行政会研究，自本周起，本学期‘优秀班级’流动红旗月度评比不再开展，改为‘班级常规随机抽查’。抽查安排另行通知。请各班班长转达至本班同学。",
+        "post_id": 5
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 11,
+      "timestamp": "2026-12-26T19:03:13.883999",
+      "platform": "twitter",
+      "agent_id": 5,
+      "agent_name": "宋雨桐",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "你们五班的红旗还好吗？[狗头] 听说抽查第一周就开始了。",
+        "post_id": 4
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 11,
+      "timestamp": "2026-12-26T19:03:13.883724",
+      "platform": "twitter",
+      "agent_id": 6,
+      "agent_name": "何美玲",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "各位家长，学校突然不评流动红旗了，说是随机抽查，这到底是怎么回事？有知道的吗？@周老师 方便的时候请回复一下。",
+        "post_id": 3
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 11,
+      "timestamp": "2026-12-26T19:03:13.883246",
+      "platform": "twitter",
+      "agent_id": 1,
+      "agent_name": "赵一鸣",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "？所以今年不发红旗了？那咱们白忙活了？",
+        "post_id": 2
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 11,
+      "timestamp": "2026-12-26T19:03:13.882682",
+      "platform": "twitter",
+      "agent_id": 0,
+      "agent_name": "临江二中校园墙",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "高二五班的红旗是不是被收回了？听说以后不评了，改随机抽查，有没有懂哥说说？",
+        "post_id": 1
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 0,
+      "timestamp": "2026-12-26T19:03:10.488732",
+      "platform": "reddit",
+      "agent_id": 8,
+      "agent_name": "林晓岚",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "【教务处通知】经校行政会研究，自本周起，本学期‘优秀班级’流动红旗月度评比不再开展，改为‘班级常规随机抽查’。抽查安排另行通知。请各班班长转达至本班同学。"
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 0,
+      "timestamp": "2026-12-26T19:03:10.488693",
+      "platform": "reddit",
+      "agent_id": 5,
+      "agent_name": "宋雨桐",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "你们五班的红旗还好吗？[狗头] 听说抽查第一周就开始了。"
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 0,
+      "timestamp": "2026-12-26T19:03:10.488651",
+      "platform": "reddit",
+      "agent_id": 6,
+      "agent_name": "何美玲",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "各位家长，学校突然不评流动红旗了，说是随机抽查，这到底是怎么回事？有知道的吗？@周老师 方便的时候请回复一下。"
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 0,
+      "timestamp": "2026-12-26T19:03:10.488598",
+      "platform": "reddit",
+      "agent_id": 1,
+      "agent_name": "赵一鸣",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "？所以今年不发红旗了？那咱们白忙活了？"
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 0,
+      "timestamp": "2026-12-26T19:03:10.488519",
+      "platform": "reddit",
+      "agent_id": 0,
+      "agent_name": "临江二中校园墙",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "高二五班的红旗是不是被收回了？听说以后不评了，改随机抽查，有没有懂哥说说？"
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 0,
+      "timestamp": "2026-12-26T19:03:10.390382",
+      "platform": "twitter",
+      "agent_id": 8,
+      "agent_name": "林晓岚",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "【教务处通知】经校行政会研究，自本周起，本学期‘优秀班级’流动红旗月度评比不再开展，改为‘班级常规随机抽查’。抽查安排另行通知。请各班班长转达至本班同学。"
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 0,
+      "timestamp": "2026-12-26T19:03:10.390343",
+      "platform": "twitter",
+      "agent_id": 5,
+      "agent_name": "宋雨桐",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "你们五班的红旗还好吗？[狗头] 听说抽查第一周就开始了。"
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 0,
+      "timestamp": "2026-12-26T19:03:10.390281",
+      "platform": "twitter",
+      "agent_id": 6,
+      "agent_name": "何美玲",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "各位家长，学校突然不评流动红旗了，说是随机抽查，这到底是怎么回事？有知道的吗？@周老师 方便的时候请回复一下。"
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 0,
+      "timestamp": "2026-12-26T19:03:10.390238",
+      "platform": "twitter",
+      "agent_id": 1,
+      "agent_name": "赵一鸣",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "？所以今年不发红旗了？那咱们白忙活了？"
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 0,
+      "timestamp": "2026-12-26T19:03:10.390189",
+      "platform": "twitter",
+      "agent_id": 0,
+      "agent_name": "临江二中校园墙",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "高二五班的红旗是不是被收回了？听说以后不评了，改随机抽查，有没有懂哥说说？"
+      },
+      "result": null,
+      "success": true
+    }
+  ],
+  "rounds_count": 0
+}

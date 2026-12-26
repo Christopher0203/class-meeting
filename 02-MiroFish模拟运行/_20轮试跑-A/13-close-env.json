@@ -1,0 +1,11 @@
+{
+  "data": {
+    "message": "环境关闭命令已发送",
+    "result": {
+      "message": "环境即将关闭"
+    },
+    "success": true,
+    "timestamp": "2026-12-26T19:03:58.021738"
+  },
+  "success": true
+}

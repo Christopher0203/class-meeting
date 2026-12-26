@@ -1,0 +1,430 @@
+{
+  "data": {
+    "analysis_summary": "The scenario centers on a school policy shift (from monthly Red Flag评比 to random inspections) that triggers multi-layered social dynamics across students, teachers, parents, and student-led institutions. Entities must reflect real-world actors capable of public speech and influence: students (with roles like class president), teachers (as advisors), parents (in organized groups), student leaders (in councils), administrators (with policy authority), campus media operators (anonymous but influential), and formal groups (classes, parent groups). Two generic types—Person and Organization—serve as necessary fallbacks for unnamed individuals or unclassified institutions, ensuring coverage without over-specialization. All designed types avoid abstractions (e.g., no 'Rumor' or 'Opinion') and align with observable, agentive behavior in the described ecosystem.",
+    "files": [
+      {
+        "filename": "种子材料-一场没有标准答案的班会-v1.0.md",
+        "size": 22712
+      }
+    ],
+    "ontology": {
+      "edge_types": [
+        {
+          "attributes": [
+            {
+              "description": "Additional details about this ontology type.",
+              "name": "details",
+              "type": "text"
+            }
+          ],
+          "description": "Employment or official assignment relationship",
+          "name": "WORKS_FOR",
+          "source_targets": [
+            {
+              "source": "Teacher",
+              "target": "Organization"
+            },
+            {
+              "source": "SchoolAdministrator",
+              "target": "Organization"
+            }
+          ]
+        },
+        {
+          "attributes": [
+            {
+              "description": "Additional details about this ontology type.",
+              "name": "details",
+              "type": "text"
+            }
+          ],
+          "description": "Enrollment in a specific class group",
+          "name": "STUDIES_IN",
+          "source_targets": [
+            {
+              "source": "Student",
+              "target": "ClassGroup"
+            }
+          ]
+        },
+        {
+          "attributes": [
+            {
+              "description": "Additional details about this ontology type.",
+              "name": "details",
+              "type": "text"
+            }
+          ],
+          "description": "Holds formal leadership role over a group",
+          "name": "LEADS",
+          "source_targets": [
+            {
+              "source": "StudentLeader",
+              "target": "ClassGroup"
+            },
+            {
+              "source": "StudentLeader",
+              "target": "Organization"
+            }
+          ]
+        },
+        {
+          "attributes": [
+            {
+              "description": "Additional details about this ontology type.",
+              "name": "details",
+              "type": "text"
+            }
+          ],
+          "description": "Biological or legal guardianship of a student",
+          "name": "PARENT_OF",
+          "source_targets": [
+            {
+              "source": "Parent",
+              "target": "Student"
+            }
+          ]
+        },
+        {
+          "attributes": [
+            {
+              "description": "Additional details about this ontology type.",
+              "name": "details",
+              "type": "text"
+            }
+          ],
+          "description": "Operates or administers a media platform",
+          "name": "MANAGES",
+          "source_targets": [
+            {
+              "source": "Student",
+              "target": "MediaOperator"
+            },
+            {
+              "source": "StudentLeader",
+              "target": "MediaOperator"
+            }
+          ]
+        },
+        {
+          "attributes": [
+            {
+              "description": "Additional details about this ontology type.",
+              "name": "details",
+              "type": "text"
+            }
+          ],
+          "description": "Participates actively in a parent group",
+          "name": "COMMUNICATES_IN",
+          "source_targets": [
+            {
+              "source": "Parent",
+              "target": "ParentGroup"
+            }
+          ]
+        },
+        {
+          "attributes": [
+            {
+              "description": "Additional details about this ontology type.",
+              "name": "details",
+              "type": "text"
+            }
+          ],
+          "description": "Belongs to or collaborates with an organization",
+          "name": "AFFILIATED_WITH",
+          "source_targets": [
+            {
+              "source": "StudentLeader",
+              "target": "Organization"
+            },
+            {
+              "source": "Teacher",
+              "target": "Organization"
+            }
+          ]
+        },
+        {
+          "attributes": [
+            {
+              "description": "Additional details about this ontology type.",
+              "name": "details",
+              "type": "text"
+            }
+          ],
+          "description": "Reacts publicly to a statement or event initiated by another entity",
+          "name": "RESPONDS_TO",
+          "source_targets": [
+            {
+              "source": "Student",
+              "target": "ClassGroup"
+            },
+            {
+              "source": "Parent",
+              "target": "ClassGroup"
+            },
+            {
+              "source": "StudentLeader",
+              "target": "ClassGroup"
+            }
+          ]
+        }
+      ],
+      "entity_types": [
+        {
+          "attributes": [
+            {
+              "description": "Academic grade, e.g., 'Grade 11' or 'Grade 12'",
+              "name": "grade_level",
+              "type": "text"
+            },
+            {
+              "description": "Formal or informal role, e.g., 'class president', 'study committee member'",
+              "name": "role_in_class",
+              "type": "text"
+            },
+            {
+              "description": "Whether the student is a day student or boarding student",
+              "name": "residency_status",
+              "type": "text"
+            }
+          ],
+          "description": "Enrolled high school student with active voice in class/online discussions",
+          "examples": [
+            "Lin Xiaolan",
+            "Zhao Yiming",
+            "Chen Yizhou"
+          ],
+          "name": "Student"
+        },
+        {
+          "attributes": [
+            {
+              "description": "Primary teaching subject, e.g., 'Chinese', 'Mathematics'",
+              "name": "subject_taught",
+              "type": "text"
+            },
+            {
+              "description": "Years of teaching experience at this school",
+              "name": "teaching_years",
+              "type": "text"
+            },
+            {
+              "description": "Additional responsibilities, e.g., 'homeroom teacher', 'grade coordinator'",
+              "name": "administrative_role",
+              "type": "text"
+            }
+          ],
+          "description": "School faculty member who teaches and/or serves as homeroom advisor",
+          "examples": [
+            "Zhou Haifeng",
+            "Shen Jianguo"
+          ],
+          "name": "Teacher"
+        },
+        {
+          "attributes": [
+            {
+              "description": "Child's grade and class, e.g., 'Grade 12, Class 5'",
+              "name": "child_grade_class",
+              "type": "text"
+            },
+            {
+              "description": "Role in parent community, e.g., 'PTA deputy director', 'active group contributor'",
+              "name": "parent_group_role",
+              "type": "text"
+            },
+            {
+              "description": "Professional background",
+              "name": "occupation",
+              "type": "text"
+            }
+          ],
+          "description": "Guardian of a student, active in parent-teacher communication channels",
+          "examples": [
+            "He Meiling"
+          ],
+          "name": "Parent"
+        },
+        {
+          "attributes": [
+            {
+              "description": "Affiliated body, e.g., 'Student Council', 'Disciplinary Inspection Department'",
+              "name": "organization",
+              "type": "text"
+            },
+            {
+              "description": "Official title, e.g., 'Class President', 'Disciplinary Inspector'",
+              "name": "leadership_title",
+              "type": "text"
+            },
+            {
+              "description": "Their own class affiliation",
+              "name": "grade_and_class",
+              "type": "text"
+            }
+          ],
+          "description": "Student holding formal leadership position in student self-governance bodies",
+          "examples": [
+            "Song Yutong",
+            "Lin Xiaolan"
+          ],
+          "name": "StudentLeader"
+        },
+        {
+          "attributes": [
+            {
+              "description": "Administrative unit, e.g., 'Academic Affairs Office', 'Disciplinary Affairs Office'",
+              "name": "department",
+              "type": "text"
+            },
+            {
+              "description": "Rank, e.g., 'Deputy Director', 'Director'",
+              "name": "seniority_level",
+              "type": "text"
+            },
+            {
+              "description": "Area of oversight, e.g., 'class evaluation reform', 'student discipline'",
+              "name": "policy_responsibility",
+              "type": "text"
+            }
+          ],
+          "description": "Staff member with formal administrative authority over academic or disciplinary policy",
+          "examples": [
+            "Shen Jianguo"
+          ],
+          "name": "SchoolAdministrator"
+        },
+        {
+          "attributes": [
+            {
+              "description": "Name of the platform, e.g., 'Lingjiang No.2 Campus Wall'",
+              "name": "platform_name",
+              "type": "text"
+            },
+            {
+              "description": "Function, e.g., 'anonymous submission manager', 'moderator'",
+              "name": "operating_role",
+              "type": "text"
+            },
+            {
+              "description": "Operator's academic level, e.g., 'Grade 12'",
+              "name": "grade_level",
+              "type": "text"
+            }
+          ],
+          "description": "Student-run anonymous campus media account operator",
+          "examples": [
+            "Lingjiang No.2 Campus Wall"
+          ],
+          "name": "MediaOperator"
+        },
+        {
+          "attributes": [
+            {
+              "description": "e.g., 'Grade 12, Class 5'",
+              "name": "grade_and_section",
+              "type": "text"
+            },
+            {
+              "description": "Current standing, e.g., 'Red Flag Class', 'under random inspection'",
+              "name": "status",
+              "type": "text"
+            },
+            {
+              "description": "Recent achievements or incidents, e.g., 'won Red Flag in Nov', '0.5-point lead over Class 6'",
+              "name": "notable_history",
+              "type": "text"
+            }
+          ],
+          "description": "Formal classroom unit with shared identity and internal communication channels",
+          "examples": [
+            "Class 5, Grade 12",
+            "Class 6, Grade 12"
+          ],
+          "name": "ClassGroup"
+        },
+        {
+          "attributes": [
+            {
+              "description": "Target class, e.g., 'Grade 12, Class 5'",
+              "name": "affiliated_class",
+              "type": "text"
+            },
+            {
+              "description": "Approximate number of members",
+              "name": "size",
+              "type": "text"
+            },
+            {
+              "description": "e.g., 'highly active', 'mostly silent except during crises'",
+              "name": "activity_level",
+              "type": "text"
+            }
+          ],
+          "description": "Organized online community of parents for a specific class or grade",
+          "examples": [
+            "Class 5 Parent Group"
+          ],
+          "name": "ParentGroup"
+        },
+        {
+          "attributes": [
+            {
+              "description": "Given name and family name",
+              "name": "full_name",
+              "type": "text"
+            },
+            {
+              "description": "Self-identified gender",
+              "name": "gender",
+              "type": "text"
+            },
+            {
+              "description": "Approximate age in years",
+              "name": "age",
+              "type": "text"
+            }
+          ],
+          "description": "Any individual not covered by more specific entity types above",
+          "examples": [
+            "Anonymous student poster",
+            "Substitute teacher",
+            "Cafeteria staff member"
+          ],
+          "name": "Person"
+        },
+        {
+          "attributes": [
+            {
+              "description": "Official or commonly used name",
+              "name": "org_name",
+              "type": "text"
+            },
+            {
+              "description": "Category, e.g., 'school department', 'external vendor', 'local NGO'",
+              "name": "org_type",
+              "type": "text"
+            },
+            {
+              "description": "Higher-level organization, if applicable",
+              "name": "affiliation",
+              "type": "text"
+            }
+          ],
+          "description": "Formal institutional entity not covered by more specific types",
+          "examples": [
+            "Local supermarket chain",
+            "City Education Bureau office",
+            "Third-party inspection service"
+          ],
+          "name": "Organization"
+        }
+      ]
+    },
+    "project_id": "proj_ae10f494da57",
+    "project_name": "班会-A-沉默版-第1次",
+    "total_text_length": 8361
+  },
+  "success": true
+}

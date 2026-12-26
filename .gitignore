@@ -1,0 +1,27 @@
+# 本地环境 / 大文件（不进 GitHub）
+_tools/
+.DS_Store
+**/.DS_Store
+.ptc-repl-*.js
+
+# 绝不提交密钥 / 本地环境
+.env
+*.env
+**/.env
+**/*.env
+
+# Python / Node
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# MiroFish 运行时数据（不入库）
+**/uploads/
+**/logs/
+*.log
+!02-MiroFish模拟运行/**/simulation.log

@@ -1,0 +1,459 @@
+{
+  "data": {
+    "analysis_summary": "The scenario centers on a school policy shift—replacing visible, monthly class评比 with opaque, random inspections—triggering multi-layered social dynamics among students, teachers, parents, and student-led institutions. Entities must reflect real-world actors capable of speaking, posting, representing, or competing: students (by role/class), teachers (by subject/role), parents (by child/group role), student leaders (with formal positions), administrators (with policy authority), campus media operators (as informal info channels), and bounded groups (classes, parent groups). Two essential generic types—Person and Organization—serve as necessary fallbacks for unnamed individuals or emergent collectives. All relationships model observable social actions: affiliation, representation, communication, influence, and rivalry—critical for simulating rumor spread, opinion formation, and cross-group contagion in a closed school ecosystem.",
+    "files": [
+      {
+        "filename": "种子材料-一场没有标准答案的班会-v1.0.md",
+        "size": 22712
+      }
+    ],
+    "ontology": {
+      "edge_types": [
+        {
+          "attributes": [
+            {
+              "description": "Additional details about this ontology type.",
+              "name": "details",
+              "type": "text"
+            }
+          ],
+          "description": "Indicates formal employment or official assignment (e.g., teacher assigned to class, staff report...",
+          "name": "WORKS_FOR",
+          "source_targets": [
+            {
+              "source": "Teacher",
+              "target": "ClassGroup"
+            },
+            {
+              "source": "Teacher",
+              "target": "SchoolAdministrator"
+            },
+            {
+              "source": "SchoolAdministrator",
+              "target": "Organization"
+            }
+          ]
+        },
+        {
+          "attributes": [
+            {
+              "description": "Additional details about this ontology type.",
+              "name": "details",
+              "type": "text"
+            }
+          ],
+          "description": "Student is enrolled in a specific class section.",
+          "name": "STUDIES_AT",
+          "source_targets": [
+            {
+              "source": "Student",
+              "target": "ClassGroup"
+            }
+          ]
+        },
+        {
+          "attributes": [
+            {
+              "description": "Additional details about this ontology type.",
+              "name": "details",
+              "type": "text"
+            }
+          ],
+          "description": "Formal or functional affiliation (e.g., student leader role, parent group membership, media opera...",
+          "name": "AFFILIATED_WITH",
+          "source_targets": [
+            {
+              "source": "StudentLeader",
+              "target": "ClassGroup"
+            },
+            {
+              "source": "StudentLeader",
+              "target": "Organization"
+            },
+            {
+              "source": "Parent",
+              "target": "ParentGroup"
+            },
+            {
+              "source": "MediaOperator",
+              "target": "Organization"
+            }
+          ]
+        },
+        {
+          "attributes": [
+            {
+              "description": "Additional details about this ontology type.",
+              "name": "details",
+              "type": "text"
+            }
+          ],
+          "description": "Acts as official representative or spokesperson for a group (e.g., class president speaks for cla...",
+          "name": "REPRESNTS",
+          "source_targets": [
+            {
+              "source": "StudentLeader",
+              "target": "ClassGroup"
+            },
+            {
+              "source": "Parent",
+              "target": "ParentGroup"
+            }
+          ]
+        },
+        {
+          "attributes": [
+            {
+              "description": "Additional details about this ontology type.",
+              "name": "details",
+              "type": "text"
+            }
+          ],
+          "description": "Direct interpersonal communication (private chat, face-to-face, DM), often influencing opinion or...",
+          "name": "COMMUNICATES_WITH",
+          "source_targets": [
+            {
+              "source": "Student",
+              "target": "Student"
+            },
+            {
+              "source": "Student",
+              "target": "Teacher"
+            },
+            {
+              "source": "Parent",
+              "target": "Teacher"
+            },
+            {
+              "source": "StudentLeader",
+              "target": "StudentLeader"
+            }
+          ]
+        },
+        {
+          "attributes": [
+            {
+              "description": "Additional details about this ontology type.",
+              "name": "details",
+              "type": "text"
+            }
+          ],
+          "description": "Publishes content on a public or semi-public platform (e.g., campus wall, class group, parent gro...",
+          "name": "POSTS_TO",
+          "source_targets": [
+            {
+              "source": "Student",
+              "target": "MediaOperator"
+            },
+            {
+              "source": "StudentLeader",
+              "target": "MediaOperator"
+            },
+            {
+              "source": "Parent",
+              "target": "ParentGroup"
+            },
+            {
+              "source": "Teacher",
+              "target": "ParentGroup"
+            }
+          ]
+        },
+        {
+          "attributes": [
+            {
+              "description": "Additional details about this ontology type.",
+              "name": "details",
+              "type": "text"
+            }
+          ],
+          "description": "Demonstrably shapes perception or stance of another entity through argument, authority, or visibi...",
+          "name": "INFLUENCES_OPINION_OF",
+          "source_targets": [
+            {
+              "source": "Teacher",
+              "target": "Student"
+            },
+            {
+              "source": "StudentLeader",
+              "target": "Student"
+            },
+            {
+              "source": "MediaOperator",
+              "target": "Student"
+            },
+            {
+              "source": "Parent",
+              "target": "Parent"
+            }
+          ]
+        },
+        {
+          "attributes": [
+            {
+              "description": "Additional details about this ontology type.",
+              "name": "details",
+              "type": "text"
+            }
+          ],
+          "description": "Engages in rivalry or comparative positioning (e.g., class vs. class, student leader vs. student ...",
+          "name": "COMPETES_WITH",
+          "source_targets": [
+            {
+              "source": "ClassGroup",
+              "target": "ClassGroup"
+            },
+            {
+              "source": "StudentLeader",
+              "target": "StudentLeader"
+            }
+          ]
+        }
+      ],
+      "entity_types": [
+        {
+          "attributes": [
+            {
+              "description": "Legal or commonly used full name",
+              "name": "full_name",
+              "type": "text"
+            },
+            {
+              "description": "e.g., 'Grade 10', 'High School Sophomore'",
+              "name": "grade_level",
+              "type": "text"
+            },
+            {
+              "description": "e.g., 'Class 5', '2-5', 'Gao Er (5)'",
+              "name": "class_section",
+              "type": "text"
+            }
+          ],
+          "description": "Enrolled high school student with active voice in class, grade, or school-level discourse.",
+          "examples": [
+            "Lin Xiao Lan",
+            "Zhao Yi Ming",
+            "Chen Yi Zhou"
+          ],
+          "name": "Student"
+        },
+        {
+          "attributes": [
+            {
+              "description": "Legal or commonly used full name",
+              "name": "full_name",
+              "type": "text"
+            },
+            {
+              "description": "Primary teaching subject, e.g., 'Chinese', 'Mathematics'",
+              "name": "subject",
+              "type": "text"
+            },
+            {
+              "description": "e.g., 'homeroom_teacher', 'subject_teacher', 'department_head'",
+              "name": "role",
+              "type": "text"
+            }
+          ],
+          "description": "School faculty member who teaches and/or serves as homeroom advisor.",
+          "examples": [
+            "Zhou Hai Feng",
+            "Shen Jian Guo"
+          ],
+          "name": "Teacher"
+        },
+        {
+          "attributes": [
+            {
+              "description": "Legal or commonly used full name",
+              "name": "full_name",
+              "type": "text"
+            },
+            {
+              "description": "e.g., 'Gao Er (5)', 'Grade 10 Class 5'",
+              "name": "child_class_section",
+              "type": "text"
+            },
+            {
+              "description": "e.g., 'parent_representative', 'PTA_deputy_director'",
+              "name": "role_in_parent_group",
+              "type": "text"
+            }
+          ],
+          "description": "Guardian of a student, actively participating in parent-teacher communication or group discussions.",
+          "examples": [
+            "He Mei Ling"
+          ],
+          "name": "Parent"
+        },
+        {
+          "attributes": [
+            {
+              "description": "Legal or commonly used full name",
+              "name": "full_name",
+              "type": "text"
+            },
+            {
+              "description": "e.g., 'class_president', 'student_council_disciplinary_officer'",
+              "name": "position",
+              "type": "text"
+            },
+            {
+              "description": "e.g., 'Class 5', 'Student Council Discipline Dept'",
+              "name": "affiliated_class_or_body",
+              "type": "text"
+            }
+          ],
+          "description": "Student holding formal leadership role: class president, student council member, or disciplinary ...",
+          "examples": [
+            "Lin Xiao Lan",
+            "Song Yu Tong",
+            "Liu Si Qi"
+          ],
+          "name": "StudentLeader"
+        },
+        {
+          "attributes": [
+            {
+              "description": "Legal or commonly used full name",
+              "name": "full_name",
+              "type": "text"
+            },
+            {
+              "description": "e.g., 'Academic Affairs Office', 'Discipline Department'",
+              "name": "department",
+              "type": "text"
+            },
+            {
+              "description": "e.g., 'Deputy Director', 'Head of Student Affairs'",
+              "name": "title",
+              "type": "text"
+            }
+          ],
+          "description": "School staff with administrative authority over policies, evaluations, or student conduct (non-te...",
+          "examples": [
+            "Shen Jian Guo"
+          ],
+          "name": "SchoolAdministrator"
+        },
+        {
+          "attributes": [
+            {
+              "description": "e.g., 'Linjiang No.2 Campus Wall'",
+              "name": "platform_name",
+              "type": "text"
+            },
+            {
+              "description": "e.g., 'anonymous_moderator', 'student_editor'",
+              "name": "operating_role",
+              "type": "text"
+            },
+            {
+              "description": "e.g., 'Linjiang No.2 High School'",
+              "name": "school_affiliation",
+              "type": "text"
+            }
+          ],
+          "description": "Individual or small group operating an informal, school-based information channel (e.g., anonymou...",
+          "examples": [
+            "Campus Wall Operator (anonymous)"
+          ],
+          "name": "MediaOperator"
+        },
+        {
+          "attributes": [
+            {
+              "description": "Official identifier, e.g., 'Gao Er (5)', 'Grade 10 Class 5'",
+              "name": "class_id",
+              "type": "text"
+            },
+            {
+              "description": "Brief collective descriptor, e.g., 'Red Flag Class', 'Rival of Class 6'",
+              "name": "reputation_summary",
+              "type": "text"
+            },
+            {
+              "description": "e.g., 'holding_top_rank', 'under_suspicion_of_complaint'",
+              "name": "current_status",
+              "type": "text"
+            }
+          ],
+          "description": "Formal classroom unit with shared identity, rules, and collective reputation (e.g., 'Class 5').",
+          "examples": [
+            "Gao Er (5)",
+            "Gao Er (6)"
+          ],
+          "name": "ClassGroup"
+        },
+        {
+          "attributes": [
+            {
+              "description": "e.g., 'Class 5 Parent Group', 'Gao Er Parents Network'",
+              "name": "group_name",
+              "type": "text"
+            },
+            {
+              "description": "Approximate number of members",
+              "name": "size",
+              "type": "text"
+            },
+            {
+              "description": "e.g., 'highly_active', 'mostly_quiet'",
+              "name": "activity_level",
+              "type": "text"
+            }
+          ],
+          "description": "Formal or informal parent communication group (e.g., WeChat group for one class or grade).",
+          "examples": [
+            "Class 5 Parent Group (70+ members)"
+          ],
+          "name": "ParentGroup"
+        },
+        {
+          "attributes": [
+            {
+              "description": "Legal or commonly used full name; use 'Anonymous' if unknown",
+              "name": "full_name",
+              "type": "text"
+            },
+            {
+              "description": "Contextual descriptor, e.g., 'classmate', 'cafeteria_staff', 'neighbor_parent'",
+              "name": "role_context",
+              "type": "text"
+            }
+          ],
+          "description": "Any natural person not covered by more specific entity types (e.g., unnamed students, casual obse...",
+          "examples": [
+            "Anonymous classmate",
+            "Unnamed cafeteria worker"
+          ],
+          "name": "Person"
+        },
+        {
+          "attributes": [
+            {
+              "description": "Official or common name of the organization",
+              "name": "org_name",
+              "type": "text"
+            },
+            {
+              "description": "e.g., 'informal_alliance', 'temporary_committee', 'unregistered_club'",
+              "name": "type",
+              "type": "text"
+            }
+          ],
+          "description": "Any formal or informal institutional body not covered by more specific types (e.g., ad-hoc commit...",
+          "examples": [
+            "Unofficial 5-6 Class Rivalry Watchers",
+            "Temporary Parent Concern Group"
+          ],
+          "name": "Organization"
+        }
+      ]
+    },
+    "project_id": "proj_49cb5ec3630f",
+    "project_name": "班会-B-解释版-第1次",
+    "total_text_length": 8361
+  },
+  "success": true
+}

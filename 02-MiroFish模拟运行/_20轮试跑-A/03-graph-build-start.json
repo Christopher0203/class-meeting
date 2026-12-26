@@ -1,0 +1,9 @@
+{
+  "data": {
+    "message": "图谱构建任务已启动，请通过 /task/112217cf-265b-4a2c-8ad6-705c6802b1f7 查询进度",
+    "project_id": "proj_ae10f494da57",
+    "resumed": false,
+    "task_id": "112217cf-265b-4a2c-8ad6-705c6802b1f7"
+  },
+  "success": true
+}

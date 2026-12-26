@@ -1,0 +1,298 @@
+{
+  "data": {
+    "agent_configs": [
+      {
+        "active_hours": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "activity_level": 0.55,
+        "agent_id": 0,
+        "comments_per_hour": 3.2,
+        "entity_name": "临江二中校园墙",
+        "entity_type": "MediaOperator",
+        "entity_uuid": "f144fc3a-5933-4685-87c1-e4a90fafa096",
+        "influence_weight": 2.3,
+        "posts_per_hour": 0.8,
+        "response_delay_max": 22,
+        "response_delay_min": 5,
+        "sentiment_bias": -0.15,
+        "stance": "observer"
+      },
+      {
+        "active_hours": [
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "activity_level": 0.82,
+        "agent_id": 1,
+        "comments_per_hour": 2.6,
+        "entity_name": "赵一鸣",
+        "entity_type": "Student",
+        "entity_uuid": "d15b437e-4f55-4835-b3bd-a9844e0478fc",
+        "influence_weight": 1.0,
+        "posts_per_hour": 0.3,
+        "response_delay_max": 12,
+        "response_delay_min": 1,
+        "sentiment_bias": 0.2,
+        "stance": "neutral"
+      },
+      {
+        "active_hours": [
+          9,
+          10,
+          11,
+          14,
+          15,
+          16
+        ],
+        "activity_level": 0.23,
+        "agent_id": 2,
+        "comments_per_hour": 0.1,
+        "entity_name": "周海峰",
+        "entity_type": "Teacher",
+        "entity_uuid": "bff60109-6c25-4ab3-ab42-54d3efef9056",
+        "influence_weight": 2.8,
+        "posts_per_hour": 0.02,
+        "response_delay_max": 210,
+        "response_delay_min": 90,
+        "sentiment_bias": -0.4,
+        "stance": "supportive"
+      },
+      {
+        "active_hours": [
+          19,
+          20,
+          21,
+          22
+        ],
+        "activity_level": 0.68,
+        "agent_id": 3,
+        "comments_per_hour": 1.4,
+        "entity_name": "陈亦舟",
+        "entity_type": "Student",
+        "entity_uuid": "9b9c6752-566d-42f8-bcb9-74230c32700d",
+        "influence_weight": 1.1,
+        "posts_per_hour": 0.05,
+        "response_delay_max": 15,
+        "response_delay_min": 3,
+        "sentiment_bias": -0.35,
+        "stance": "neutral"
+      },
+      {
+        "active_hours": [
+          9,
+          10,
+          11,
+          14,
+          15,
+          16
+        ],
+        "activity_level": 0.18,
+        "agent_id": 4,
+        "comments_per_hour": 0.05,
+        "entity_name": "沈建国",
+        "entity_type": "SchoolAdministrator",
+        "entity_uuid": "96600bd1-6ac5-4a7d-8949-ee4d637a8b24",
+        "influence_weight": 2.7,
+        "posts_per_hour": 0.01,
+        "response_delay_max": 240,
+        "response_delay_min": 120,
+        "sentiment_bias": -0.5,
+        "stance": "supportive"
+      },
+      {
+        "active_hours": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "activity_level": 0.75,
+        "agent_id": 5,
+        "comments_per_hour": 1.8,
+        "entity_name": "宋雨桐",
+        "entity_type": "StudentLeader",
+        "entity_uuid": "9577a288-f200-46a4-80f7-b55604087953",
+        "influence_weight": 1.4,
+        "posts_per_hour": 0.15,
+        "response_delay_max": 10,
+        "response_delay_min": 2,
+        "sentiment_bias": 0.1,
+        "stance": "observer"
+      },
+      {
+        "active_hours": [
+          19,
+          20,
+          21,
+          22
+        ],
+        "activity_level": 0.87,
+        "agent_id": 6,
+        "comments_per_hour": 2.9,
+        "entity_name": "何美玲",
+        "entity_type": "Parent",
+        "entity_uuid": "9225599a-ad2e-4501-8d7c-0e54bdb8b474",
+        "influence_weight": 1.2,
+        "posts_per_hour": 0.4,
+        "response_delay_max": 8,
+        "response_delay_min": 1,
+        "sentiment_bias": 0.6,
+        "stance": "opposing"
+      },
+      {
+        "active_hours": [
+          19,
+          20,
+          21,
+          22
+        ],
+        "activity_level": 0.85,
+        "agent_id": 7,
+        "comments_per_hour": 3.1,
+        "entity_name": "刘思琪",
+        "entity_type": "Student",
+        "entity_uuid": "52ff1ade-f786-4154-8757-1da26da298b2",
+        "influence_weight": 1.3,
+        "posts_per_hour": 0.35,
+        "response_delay_max": 10,
+        "response_delay_min": 1,
+        "sentiment_bias": 0.65,
+        "stance": "opposing"
+      },
+      {
+        "active_hours": [
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "activity_level": 0.79,
+        "agent_id": 8,
+        "comments_per_hour": 2.4,
+        "entity_name": "林晓岚",
+        "entity_type": "StudentLeader",
+        "entity_uuid": "3b95821f-4ff6-4b0b-a0d9-95a907dcb3ef",
+        "influence_weight": 1.1,
+        "posts_per_hour": 0.25,
+        "response_delay_max": 14,
+        "response_delay_min": 2,
+        "sentiment_bias": -0.2,
+        "stance": "neutral"
+      }
+    ],
+    "event_config": {
+      "hot_topics": [
+        "取消评比是好事还是坏事",
+        "五班这个学期是不是白干了",
+        "随机抽查会不会更严",
+        "如果丢分了该怪谁",
+        "红旗班特权是否被针对"
+      ],
+      "initial_posts": [
+        {
+          "content": "高二五班的红旗是不是被收回了？听说以后不评了，改随机抽查，有没有懂哥说说？",
+          "poster_agent_id": 0,
+          "poster_type": "MediaOperator"
+        },
+        {
+          "content": "？所以今年不发红旗了？那咱们白忙活了？",
+          "poster_agent_id": 1,
+          "poster_type": "Student"
+        },
+        {
+          "content": "各位家长，学校突然不评流动红旗了，说是随机抽查，这到底是怎么回事？有知道的吗？@周老师 方便的时候请回复一下。",
+          "poster_agent_id": 6,
+          "poster_type": "Parent"
+        },
+        {
+          "content": "你们五班的红旗还好吗？[狗头] 听说抽查第一周就开始了。",
+          "poster_agent_id": 5,
+          "poster_type": "StudentLeader"
+        },
+        {
+          "content": "【教务处通知】经校行政会研究，自本周起，本学期‘优秀班级’流动红旗月度评比不再开展，改为‘班级常规随机抽查’。抽查安排另行通知。请各班班长转达至本班同学。",
+          "poster_agent_id": 8,
+          "poster_type": "StudentLeader"
+        }
+      ],
+      "narrative_direction": "舆论演化呈‘涟漪扩散—圈层撕裂—事实锚定’三阶段：第1天由校园墙匿名帖触发学生圈层自发讨论，刘思琪成为隐性信息枢纽；第2–3天话题裂解为价值判断（形式主义vs实效管理）、情感归属（集体荣誉感消解）、责任归因（个体vs制度）三条主线，在班群、年级班长群、家长群交叉激荡；第4天起跨圈层误传加速——六班宋雨桐‘抽查表已印’说法经家长群变异为‘5班被重点盯防’，何美玲推动谣言升级为‘记入学生档案’；第5天沈建国在教师例会补充说明被陈亦舟偶然获知并冷处理转述，成为首个权威信源；第6天林晓岚发起‘我们这学期到底干了什么’班级自查接龙，将情绪导向建设性反思；第7天舆论收敛于‘规则不可控，但日常可控’的务实共识，红旗象征意义弱化，班级自治意识萌芽。",
+      "scheduled_events": []
+    },
+    "generated_at": "2026-12-26T19:00:25.112772",
+    "generation_reasoning": "时间配置: 模拟覆盖7个自然日（168小时），聚焦高二学生、班主任、家长、学生会等多圈层动态。学生群体核心活跃时段为晚自习后至睡前（20-22点），此时班群、校园墙、私聊高频发酵；家长群在19-21点集中追问，尤其何美玲类活跃家长常在此段密集发言；教师与行政人员仅在工作时间（9-18点）响应、协调或发布信息，沈建国、周海峰等不参与夜间舆论；校园墙由高三生运营，全天可投稿但高峰仍随学生作息集中在20-22点；凌晨0-5点全校静默，仅极个别焦虑个体（如林晓岚深夜核对通知）可能触发微量交互，故设为off_peak。早间6-8点为到校前信息扫读与班群零星回应，属次高峰准备期；不设午间高峰因午休时间短、纪律约束强，学生少发敏感话题。 | 事件配置: 初始帖子需覆盖全部核心圈层且严格匹配实体类型：校园墙作为信息引爆点必须首发（MediaOperator）；赵一鸣的质疑代表学生最本能的情绪反应（Student）；何美玲的追问体现家长层焦虑与问责诉求（Parent）；宋雨桐的私聊话术经林晓岚转发即具公开传播力，属StudentLeader间关键链路；教务处原始通知由班长群发布，林晓岚作为StudentLeader是法定传达节点。所有poster_type均来自可用实体类型列表，无新增或错配。 | Agent配置: 成功生成 9 个 | 初始帖子分配: 5 个帖子已分配发布者",
+    "graph_id": "mirofish_0e888ec700ad4f50",
+    "llm_base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "llm_model": "qwen-plus",
+    "project_id": "proj_ae10f494da57",
+    "reddit_config": {
+      "echo_chamber_strength": 0.6,
+      "platform": "reddit",
+      "popularity_weight": 0.4,
+      "recency_weight": 0.3,
+      "relevance_weight": 0.3,
+      "viral_threshold": 15
+    },
+    "simulation_id": "sim_5c7b6b81e9b9",
+    "simulation_requirement": "【对照 A｜沉默的班会】\n\n这是校园现实题材的虚构故事。第 0 天 16:50，高二（5）班班会开始。班主任周海峰没有解释原因，也没有征求学生意见，只照本宣科地说：\n\n“学校通知，优秀班级流动红旗评比取消，改成随机抽查。具体怎么查，等学校通知。这是上面的决定，大家心里有数。最近都收着点。”\n\n说完，他让班长林晓岚布置作业，班会就结束了。\n\n请从这一刻开始，模拟接下来 7 天，临江二中里围绕这件事的讨论、情绪和行动会怎样演化。重点关注：\n\n1. 谁最先发声，谁成为意见领袖，谁被说服或被反驳？\n2. “取消评比是好事还是坏事”“五班这个学期是不是白干了”“随机抽查会不会更严”“如果丢分了该怪谁”，这几个话题分别怎样发酵，又怎样互相影响？\n3. 学生、班主任、家长、六班和学生会之间如何跨圈层传播？谣言怎样产生、变异、被辟谣？\n4. 第 7 天结束时，班级舆论处于什么状态？列出最关键的 3—5 个转折点，以及最有传播力的原话。\n\n请按时间顺序推演，最后给出预测报告。",
+    "time_config": {
+      "agents_per_hour_max": 8,
+      "agents_per_hour_min": 3,
+      "minutes_per_round": 60,
+      "morning_activity_multiplier": 0.4,
+      "morning_hours": [
+        6,
+        7,
+        8
+      ],
+      "off_peak_activity_multiplier": 0.05,
+      "off_peak_hours": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "peak_activity_multiplier": 1.5,
+      "peak_hours": [
+        20,
+        21,
+        22
+      ],
+      "total_simulation_hours": 168,
+      "work_activity_multiplier": 0.7,
+      "work_hours": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    "twitter_config": {
+      "echo_chamber_strength": 0.5,
+      "platform": "twitter",
+      "popularity_weight": 0.3,
+      "recency_weight": 0.4,
+      "relevance_weight": 0.3,
+      "viral_threshold": 10
+    }
+  },
+  "success": true
+}

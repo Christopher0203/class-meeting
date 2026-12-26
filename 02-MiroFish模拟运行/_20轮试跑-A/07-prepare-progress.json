@@ -1,0 +1,32 @@
+{
+  "data": {
+    "already_prepared": true,
+    "message": "已有完成的准备工作，无需重复生成",
+    "prepare_info": {
+      "config_generated": true,
+      "created_at": "2026-12-26T18:58:20.212523",
+      "entities_count": 9,
+      "entity_types": [
+        "Teacher",
+        "SchoolAdministrator",
+        "Parent",
+        "MediaOperator",
+        "StudentLeader",
+        "Student"
+      ],
+      "existing_files": [
+        "state.json",
+        "simulation_config.json",
+        "reddit_profiles.json",
+        "twitter_profiles.csv"
+      ],
+      "profiles_count": 9,
+      "status": "ready",
+      "updated_at": "2026-12-26T19:00:25.114050"
+    },
+    "progress": 100,
+    "simulation_id": "sim_5c7b6b81e9b9",
+    "status": "ready"
+  },
+  "success": true
+}

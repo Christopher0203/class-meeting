@@ -1,0 +1,72 @@
+{
+  "A_project_id": "proj_ae10f494da57",
+  "A_project_name": "班会-A-沉默版-第1次",
+  "A_graph_task": "112217cf-265b-4a2c-8ad6-705c6802b1f7",
+  "A_graph_id": "mirofish_0e888ec700ad4f50",
+  "A_graph_stats": {
+    "chunk_count": 21,
+    "edge_count": 209,
+    "graph_id": "mirofish_0e888ec700ad4f50",
+    "node_count": 82,
+    "project_id": "proj_ae10f494da57",
+    "zep_batch_id": "fb2ce61c-23bf-473c-93b7-d98ebc2aac77"
+  },
+  "A_simulation_id": "sim_5c7b6b81e9b9",
+  "A_prepare_task_id": "05848551-5edf-4910-8cea-b92dd631d1da",
+  "A_expected_entities": 9,
+  "A_started_at": "2026-12-26T19:00:37.894180",
+  "A_run_state": "running",
+  "A_report_task": "d80965cd-7a9c-49df-ab5f-9639b8f85974",
+  "B_project_id": "proj_49cb5ec3630f",
+  "B_project_name": "班会-B-解释版-第1次",
+  "B_graph_id": "mirofish_900f0a0ae0574e45",
+  "B_graph_stats": {
+    "chunk_count": 21,
+    "edge_count": 202,
+    "graph_id": "mirofish_900f0a0ae0574e45",
+    "node_count": 82,
+    "project_id": "proj_49cb5ec3630f",
+    "zep_batch_id": "faf4cb08-c200-4358-8d9c-38d0073583a4"
+  },
+  "B_entity_uuids": [
+    "cc8471b6-0286-48b9-b5da-a3ed4c7ea4d7",
+    "bc356689-0eda-4d5c-a745-51e16dac2d69",
+    "9b8c7054-3d33-4fa3-83e1-33f398211e7b",
+    "98179650-cbee-4632-a956-75c03f1f6b01",
+    "84097d8a-9a0c-41c7-ac86-6f4d71f54652",
+    "66b5a11e-74ea-4367-9980-42c5faeab91f",
+    "546fdfaf-3591-4afe-80f2-8a94233eff8c",
+    "34f6132d-27b8-4385-ad33-100c1c20cf28",
+    "2307804b-12b3-4e68-a146-e4ef6a2603cb"
+  ],
+  "B_simulation_id": "sim_4e921c21a473",
+  "B_prepare_task_id": "4fe155c7-07e5-4fcd-bbb5-982bc2b0284a",
+  "B_expected_entities": 9,
+  "status": "completed",
+  "A_full": {
+    "simulation_id": "sim_5c7b6b81e9b9",
+    "rounds": 168,
+    "total_simulation_hours": 168,
+    "twitter_actions": 190,
+    "reddit_actions": 190,
+    "report_id": "report_e0ef2a0c4e39",
+    "report_completed_at": "2026-12-26T19:27:17.459999",
+    "run_closed_at": "2026-12-26T19:21:11.804026"
+  },
+  "B_full": {
+    "simulation_id": "sim_4e921c21a473",
+    "rounds": 168,
+    "total_simulation_hours": 168,
+    "twitter_actions": 217,
+    "reddit_actions": 168,
+    "report_id": "report_37716c652c29",
+    "report_completed_at": "2026-12-26T20:07:19.150029",
+    "run_closed_at": "2026-12-26T19:59:21.329624"
+  },
+  "pilot_20_round_A": {
+    "simulation_id": "sim_5c7b6b81e9b9",
+    "rounds": 20,
+    "report_id": "report_952a5d02cad8",
+    "note": "只覆盖约19小时；完整留档在 _20轮试跑-A"
+  }
+}

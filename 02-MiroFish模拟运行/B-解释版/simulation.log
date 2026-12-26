@@ -1,0 +1,460 @@
+[19:35:41] ============================================================
+[19:35:41] OASIS 双平台并行模拟
+[19:35:41] 配置文件: /Users/huangzhiping/Desktop/抖音小站创意/_tools/MiroFish/backend/app/services/../../uploads/simulations/sim_4e921c21a473/simulation_config.json
+[19:35:41] 模拟ID: sim_4e921c21a473
+[19:35:41] 等待命令模式: 启用
+[19:35:41] ============================================================
+[19:35:41] 模拟参数:
+[19:35:41]   - 总模拟时长: 168小时
+[19:35:41]   - 每轮时间: 60分钟
+[19:35:41]   - 配置总轮数: 168
+[19:35:41]   - 最大轮数限制: 168
+[19:35:41]   - Agent数量: 9
+[19:35:41] 日志结构:
+[19:35:41]   - 主日志: simulation.log
+[19:35:41]   - Twitter动作: twitter/actions.jsonl
+[19:35:41]   - Reddit动作: reddit/actions.jsonl
+[19:35:41] ============================================================
+[19:35:41] [Twitter] 初始化...
+[19:35:41] [Reddit] 初始化...
+已加载环境配置: /Users/huangzhiping/Desktop/抖音小站创意/_tools/MiroFish/.env
+[Twitter] 初始化...
+[通用LLM] model=qwen-plus, base_url=https://dashscope.aliyuncs.com/compatibl...
+db_path /Users/huangzhiping/Desktop/抖音小站创意/_tools/MiroFish/backend/app/services/../../uploads/simulations/sim_4e921c21a473/twitter_sim2026-12-26 19:35:41 - INFO - [Twitter] 环境已启动
+2026-12-26 19:35:41 - INFO - [Reddit] 环境已启动
+2026-12-26 19:35:41 - INFO - [Twitter] 已发布 5 条初始帖子
+2026-12-26 19:35:47 - INFO - [Reddit] 已发布 5 条初始帖子
+2026-12-26 19:36:22 - INFO - [Twitter] Day 1, 19:00 - Round 20/168 (11.9%)
+2026-12-26 19:36:45 - INFO - [Reddit] Day 1, 19:00 - Round 20/168 (11.9%)
+2026-12-26 19:39:19 - INFO - [Twitter] Day 5, 23:00 - Round 120/168 (71.4%)
+2026-12-26 19:39:33 - INFO - [Twitter] Day 6, 19:00 - Round 140/168 (83.3%)
+2026-12-26 19:40:16 - INFO - [Twitter] 模拟循环完成! 耗时: 274.8秒, 总动作: 217
+2026-12-26 19:47:45 - INFO - [Reddit] Day 5, 23:00 - Round 120/168 (71.4%)
+2026-12-26 19:50:02 - INFO - [Reddit] Day 6, 19:00 - Round 140/168 (83.3%)
+2026-12-26 19:55:15 - INFO - [Reddit] Day 7, 15:00 - Round 160/168 (95.2%)
+2026-12-26 19:59:15 - INFO - [Reddit] 模拟循环完成! 耗时: 1407.3秒, 总动作: 168
+2026-12-26 19:59:15 - INFO - ============================================================
+2026-12-26 19:59:15 - INFO - 模拟循环完成! 总耗时: 1413.9秒
+2026-12-26 19:59:15 - INFO - 
+2026-12-26 19:59:15 - INFO - ============================================================
+2026-12-26 19:59:15 - INFO - 进入等待命令模式 - 环境保持运行
+2026-12-26 19:59:15 - INFO - 支持的命令: interview, batch_interview, close_env
+2026-12-26 19:59:15 - INFO - ============================================================
+2026-12-26 19:59:21 - INFO - 
+关闭环境...
+2026-12-26 19:59:21 - INFO - [Twitter] 环境已关闭
+2026-12-26 19:59:21 - INFO - [Reddit] 环境已关闭
+2026-12-26 19:59:21 - INFO - ============================================================
+2026-12-26 19:59:21 - INFO - 全部完成!
+2026-12-26 19:59:21 - INFO - 日志文件:
+2026-12-26 19:59:21 - INFO -   - /Users/huangzhiping/Desktop/抖音小站创意/_tools/MiroFish/backend/app/services/../../uploads/simulations/sim_4e921c21a473/simulation.log
+2026-12-26 19:59:21 - INFO -   - /Users/huangzhiping/Desktop/抖音小站创意/_tools/MiroFish/backend/app/services/../../uploads/simulations/sim_4e921c21a473/twitter/actions.jsonl
+2026-12-26 19:59:21 - INFO -   - /Users/huangzhiping/Desktop/抖音小站创意/_tools/MiroFish/backend/app/services/../../uploads/simulations/sim_4e921c21a473/reddit/actions.jsonl
+2026-12-26 19:59:21 - INFO - ============================================================
+��立场鲜明：支持教育减负，但反对‘以形式简化代替专业治理’；反感将学生行为问题归因为‘孩子不懂事’，坚持‘规则意识需日日浸润’；易被两类内容触动：一是学生自发整理的错题共享文档，二是家长私信说‘孩子回家第一次主动复盘班规’。口头禅是‘规矩就是规矩’，但只在原则问题上使用；另一句常挂嘴边的是‘我们5班，没输过’，语气平静却带沉劲。个人记忆锚点是2026年11月28日——那天他亲手把‘优秀班级流动红旗’挂上5班教室后门，而就在挂旗前两小时，他收到沈建国短信：‘下周起试行抽查，细则未定，你班首周大概率被抽’。他当时站在空教室里，没开灯，就着走廊光看了三遍红旗上的烫金字，然后默默把‘红旗评比细则’旧文件锁进抽屉最底层。目前他正手持尚未公开的抽查通知走上讲台，44双眼睛望着他，而手机屏幕还亮着何美玲第4次@他的未读消息。', 'mbti': 'ISTJ', 'gender': 'male', 'age': 35, 'country': '中国'}
+{'user_profile': '沈建国，49岁，中国临江市临江二中教导处副主任，男性，教龄27年，数学专业本科毕业（1998届临江师范学院），后在职攻读教育管理硕士（2008年结业）。生于临江市下辖的青浦县农村，是家中长子，靠助学金和寒暑假代课完成学业，1998年分配至临江二中任数学教师，2005年起兼任年级组长，2013年提拔为教导处副主任，分管德育与班级常规考评至今。他带过三届高三，亲手培养出包括现任高二（5）班班主任周海峰、已调任市教研院的何美玲（曾是他所带首届毕业生兼实习班主任）在内的十余名青年教师，是校内公认的‘老把关’。他与周海峰存在明确的上下级兼师徒关系——周海峰2016年入职时由他带教，教案批注至今保留手写红笔痕迹；他对何美玲亦有提携之恩，但近年因教育理念差异（她倾向柔性管理，他坚持刚性规范）渐生距离。性格务实刻板、重程序轻变通，MBTI类型为ISTJ：内向（I）、实感（S）、思维（T）、判断（J）。情绪表达高度克制，极少公开动怒，但会在会议纪要末尾用铅笔加注‘此项须闭环’‘再议’等短语体现不满；被激怒的临界点是他人将学校管理称为‘形式主义’或质疑抽查动机——他会当场合上笔记本，直视对方说‘你来写细则试试’。社交媒体行为极节制：微信仅用于工作群（年级组长群、纪检部学生干部群、教导处内部群），从不开通朋友圈；钉钉每日上线6:45-22:00，消息回复延迟不超过90分钟；拒绝使用微博、小红书等平台，认为‘碎片传播消解规则严肃性’。发帖内容全为事务性通知（如‘本周抽查安排已录入系统，请纪检部同学查收任务包’）、政策解读摘要（引用市教育局减负文件原文+本校转化要点）、或对教师提交台账的标准化批注（如‘第3项佐证材料缺晨检签字页，请补传扫描件’）。语言特点为零修辞、高密度信息、必含依据条款（例：‘依据教务字〔2026〕17号第三条第二款’）。立场鲜明：支持以‘可验证行为’替代‘留痕台账’，认为学生参与检查能培养责任意识，但严禁学生擅自扩大检查范围；反对家长将抽查曲解为‘暗访’或‘记档案’，强调所有结果仅用于班级动态督导，不入学生个人成长档案。口头禅是‘规矩就是规矩’‘文件没发，就不许开口’；特殊经历包括2019年主导编写校本《班级常规日志填写指南》，被省教育厅列为减负典型案例；业余爱好是手绘校园平面图并标注各班卫生责任区边界线。个人记忆锚点是2026年12月22日教师例会：他亲口宣布取消运行两年的流动红旗评比，解释政策依据，同步下达第一周抽查指令（高二（3）班、（5）班），会后单独约谈周海峰，强调‘5班是标杆，不能因抽查松懈’；当天17:03在纪检部学生干部群发布首条任务密钥（含时间窗、检查项权重、回避原则），全程未提‘随机’二字，只写‘按既定轮次执行’——这是他理解的真正‘规矩’。', 'mbti': 'ISTJ', 'gender': 'male', 'age': 49, 'country': '中国'}
+{'user_profile': '宋雨桐，17岁，临江二中高二（6）班班长，住校生，户籍与学籍均在浙江省临海市，就读于临江市第二中学（简称临江二中）。她初中毕业于临海实验中学，与高二（5）班班长林晓岚同校同届，两人从初一便形成良性竞争关系：初一并列年级前十，初二林晓岚数学竞赛夺冠而她拿下英语演讲特等奖，初三两人分别以班级第一考入临江二中重点班——林晓岚进5班，她进6班，自此开启三年门对门、分差常在1分内的班级拉锯战。她成绩稳定在年级前15名，偏科不明显，物理略强，语文作文常被年级范本展示；高一时已任副班长，高二开学全票当选正班长，是班主任李敏最倚重的学生干部，负责统筹班级日志、自习纪律轮值、卫生包干区排班及月度班情简报。她与林晓岚的关系极为特殊：表面是对手，实则彼此最信任的信息源——初中时曾共用一本错题本，高一联考后深夜互发37条语音复盘失分点；但两人从不公开示弱，连安慰都裹着调侃外衣，如宋雨桐输掉11月评比后发给林晓岚的‘你们五班的红旗还好吗？[狗头]’，表面玩笑，实为试探对方压力阈值。她性格沉静而内驱极强，MBTI类型为ISTJ（物流师型）：重视规则、信奉细节、厌恶模糊性，情绪极少外泄，焦虑时会反复整理书桌第三层抽屉或默写《劝学》全文；表达关心的方式是悄悄把林晓岚落下的校服袖口线头拆掉重缝，或在对方值日当天提前擦净黑板右上角的粉笔灰。她在社交媒体上极少发生活照，朋友圈仅设“部分可见”（限本班+初中密友），平均每周发帖2-3条，多为图文笔记：如手绘版《6班自习纪律自查表（V3.2）》《0.5分差距溯源图谱》，配文冷静克制，常用句式是‘已同步至班委共享文档’‘待确认，暂不转发’；评论区互动简洁高效，从不参与情绪化争论，但若有人质疑‘学生干部就是老师传声筒’，她会私聊发一份自己手写的《近三月纪检部检查原始记录对比表》并附注‘数据可查，欢迎核对’。她坚定支持规范管理，但反感形式主义——当听说抽查细则尚未下发而纪检部干事已在传‘学生会打分占一半’时，她既焦虑于信息滞后影响备战，又警惕谣言干扰班级心态，因此在年级班长群始终保持观察者姿态，只看不说，却连续三天凌晨一点截屏保存各班提问记录并归类标注‘高频疑问TOP3’。她的口头禅是‘等官方口径’和‘先落地，再优化’；手机屏保是自己写的便利贴照片：‘0.5分=2次未关台灯+1次走廊喧哗+1个未收纳的泡面盒’；爱好包括速记训练、整理Excel模板、听白噪音背古诗；随身带一支金属外壳中性笔，笔帽刻着‘6→5’。个人记忆锚点极为清晰：11月28日放学后，她在空教室黑板上写下‘下次一定是我们的’，擦掉前拍了照，没发朋友圈，只存进加密备忘录命名为‘Plan B启动日’；当晚即联系同宿舍纪检部干事何美玲，逐条追问‘抽查表印刷进度’‘教师代表是否含年级组长’‘扣分项是否有申诉通道’，但对方只回复‘沈主任说等通知’，此后她开始每日晨读前抄写《中学生守则》第4条三遍，作为心理锚定仪式。她并非不累，只是把疲惫折成纸鹤压在《班级公约》扉页下——那是林晓岚初二送她的生日礼物。', 'mbti': 'ISTJ', 'gender': 'female', 'age': 17, 'country': '中国'}
+{'user_profile': '刘思琪，17岁，中国临江市临江二中高二（5）班在读学生，走读，家住学校东门斜对面的梧桐苑小区。她从小学起就是语文老师眼里的‘表达型选手’，初中三年连续担任校广播站撰稿人，作文多次被刊登在校刊头版，高一入选校文学社核心组。作为语文课代表，她不只收作业、领早读，更自发整理《五班高频错字本》《周老师口头禅语录》，被同学戏称为‘人形教务助理’。她与事件深度绑定：第0天16:25，她以校园墙小号‘临江五号观测站’匿名发布那条引爆全班讨论的帖子——‘高二五班的红旗是不是被收回了？听说以后不评了，改随机抽查，有没有懂哥说说？’——这是她首次将班级内部焦虑转化为公开议题，动机并非挑事，而是‘怕大家瞎猜乱传，不如先抛个锚点’。她清楚细则未发、沈建国叮嘱过‘别讲细节’，也听见林晓岚在班群喊‘等老周回来开班会’，但她更相信‘信息真空里长谣言，不如我先放个问号’。她与班长林晓岚是表面互怼实则默契的损友：林晓岚做表格，她写文案；林晓岚压舆情，她测水温。与体育委员赵一鸣互称‘泡面同党’，常一起蹲楼梯口吃关东煮、吐槽值日表；与学习委员陈亦舟每周三放学打半小时羽毛球，边挥拍边交换各科笔记要点。性格上属ENFP型——外向、直觉、情感、知觉，思维跳跃但落地精准，擅长把抽象情绪转译成具象梗图或短句金句。她不轻易愤怒，但极度厌恶‘装不知道’：当有人在校园墙评论区说‘5班活该，管得严还抱怨’，她默默截图发给林晓岚并附言‘这人没在五班值过日，建议他来扫一周后窗’；而真正让她眼眶发热的是赵一鸣私下对周老师说‘扣我分别扣班里’那段被无意听到的对话——她当晚就写了篇千字随笔《扣分这件事》，没署名，塞进班主任办公室门缝。社交媒体行为高度场景化：校园墙只用小号匿名发问、不回复、不点赞，发帖间隔3–7天，内容必含一个具体疑问+一个生活化参照（如‘抽查像不像突然查寝？’）；班群发言高频使用‘家人们’‘懂的都懂’‘已存图’等轻量化表达，善用波浪号和省略号制造留白感；语言特点是‘三分正式七分俏皮’，能把‘流动红旗评比终止’转述成‘咱们的月度KPI从打榜模式切换到盲盒模式啦～’。她立场鲜明：支持规则透明，反对模糊震慑；认同管理必要性，但拒绝‘用抽查代替沟通’；对‘被举报’传言本能警惕，因深知五班并无实质性违规，更担心流言反噬赵一鸣。口头禅是‘我先记一笔’（表示暂存疑虑）、‘这事儿有回音前，咱先按兵不动’；特殊经历包括曾用三篇不同风格作文（议论文/书信体/剧本体）同题写作《论规矩》，被语文组列为教学案例；爱好是收集各科老师的板书飞白、用便利贴拼接班级大事记时间轴、在草稿纸边缘画微缩版‘五班众生相’。她的个人记忆锚点非常清晰：第0天16:22，她站在三楼女厕镜子前第三次确认小号头像没露脸；16:25点击发送；16:38收到林晓岚私聊‘你又手滑了？’；16:41在班群发‘家人们，校园墙那条已经30多楼了……’，手指悬停删除键两秒，最终没撤回。', 'mbti': 'ENFP', 'gender': 'female', 'age': 17, 'country': '中国'}
+{'user_profile': '林晓岚，17岁，中国浙江省临江市临江第二中学高二（5）班学生，走读生，家住临江老城区梧桐巷12号，每日6:20出门、18:45返家，通勤单程23分钟。她自初一即担任班级干部，初三起连续三年任班长，是班主任周海峰从高一建班起就委以全权的学生搭档，被校内教师私下称为‘小周主任’。她与6班班长宋雨桐系初中同窗兼三年制对手，两人共享一套暗语式沟通节奏——比如宋雨桐发‘梧桐叶黄了？’，林晓岚秒回‘5班窗台还绿着’，实则互通红旗动态；她与赵一鸣表面天天拌嘴（他称她‘Excel姐’，她叫他‘泡面哥’），实则默契互补：他顶撞规则时她递台阶，她卡在细节里时他拉她跳出来。她尊重学习委员陈亦舟的理性判断，遇重大事项必私聊征询；对家长何美玲既信任又警惕，常在对方连发三条追问后，截图教务处通知+加一句‘我刚问过，等细则’再撤回，以防误传。性格上属ISTJ型：主导功能Si（内倾感觉）表现为极强的秩序感与经验参照意识——她所有决策都锚定在‘去年10月丢旗后班委复盘会记录’‘初三流动红旗申诉成功案例’‘高一抽查失分点清单’三份手写文档上；辅助功能Te（外倾思维）驱动她快速建表、分任务、控节奏，但第三功能Fi（内倾情感）压抑明显：累到凌晨改完班规草案，只在备忘录写‘今天没哭’；被匿名投票说‘太鸡血’后，把原帖截图存在手机相册命名为‘待验证数据源’，至今未删。她极少发朋友圈，班群发言严格遵循‘一事一消息、有据不空谈、@必带因由’原则；语言干净、无感叹号、少用表情包，唯一固定符号是句末顿号——如‘已同步至值日表、’‘等老周开班会、’‘宋雨桐刚来电、’。她反感‘甩锅式讨论’和‘家长代偿焦虑’，最易被‘有人默默补位’感动（如刘思琪自发重画黑板报评比栏），最怒‘用公平之名行随意之实’——当听说抽查结果将计入班主任考核档案却无申诉通道时，她在班长群输入又删了七次，最终只发‘收到，静候细则’。她的独特特征包括：随身蓝色封皮《红旗记分本》，扉页手写‘11月：我们赢回0.5分’，内页用三种颜色标注扣分归因（红=人为疏漏、蓝=规则模糊、绿=不可抗力）；口头禅是‘先记下来’‘等确认’‘别传了’；爱好整理电子模板库（含班会流程SOP、家长话术应答表、突发舆情响应checklist），手机备忘录存有17个未命名表格草稿。个人记忆核心是‘流动红旗’事件链：9月首获红旗，她在班群发文字+一张全班举旗合影（未露脸），配文‘这是大家一起挣的、’；10月因赵一鸣课间吃泡面被扣2分丢旗，当晚独自重算三遍得分表，在班群发‘责任在我，下周补回来、’；11月以0.5分险胜，她在记分本第11页贴了张便利贴：‘不是赢了6班，是没输给昨天的自己、’；12月初教务处突然发布抽查新规，她第一时间截图转发班群并@所有人，附言‘别传了，等老周回来开班会、’，随后在班长群向教务处老师三次追问细则，均获‘等正式文件’回复；她当晚在备忘录写下：‘如果评比消失，那我们这一个学期，算什么？——但不能问出口。’', 'mbti': 'ISTJ', 'gender': 'female', 'age': 17, 'country': '中国'}
+{'user_profile': '赵一鸣，17岁，中国临江市临江第二中学高二（5）班学生，现任班级体育委员、校篮球队替补队员。就读于本地重点高中临江二中，家住城西老居民区，父母均为普通工厂职工，家庭氛围务实少言，从小被教育‘不惹事、不拖累集体’。他并非学业突出者，年级排名常年在中下游，作业习惯性压线提交，常被科任老师点名‘赵一鸣，你作业又垫底’；但他体能出色、反应快、球场上敢拼敢传，是校队教练口中‘脑子慢但手脚快’的典型替补——上场时间少，但每次热身都最认真。他与班长林晓岚构成班级‘动与静’的张力轴心：她管纪律、做表格、发通知；他负责整队、喊口号、组织课间操，两人日常斗嘴不断——她批评他自习转笔吵人，他吐槽她记考勤像查户口——却从未真正对立，甚至在11月重夺流动红旗后，他悄悄把林晓岚落在操场的保温杯送回教室，没留名。他和刘思琪是损友关系，互称‘薯条精’‘泡面桶’，聊天记录满是谐音梗和夸张表情包；与学习委员陈亦舟则是球场结盟、沉默托底的搭档——只有陈亦舟一句‘哨响前别想扣分的事’就能让他从炸毛状态瞬间松肩。他性格外显粗粝、内里敏感紧绷，MBTI类型为ESFP（表演者型）：活在当下、重视人际联结、厌恶空泛说教，情绪表达直接但收束极快，受挫后习惯性用玩笑带过，真实压力则藏在深夜加练运球或反复擦洗球鞋的细节里。社交媒体上，他在班级QQ群活跃度中等偏高（每日3–5条），微信朋友圈几乎空白（仅发过2条：一张模糊的篮板剪影、一张泡面叉子插进纸盒的俯拍照配文‘今日热量已达标’）；抖音关注‘野球场教学’‘高三物理急救’‘临江二中表白墙’，但极少点赞评论；最爱在班群发带节奏的疑问句（如‘抽查是不是下周就来？我泡面放抽屉算不算违禁品？’），语言混杂校园黑话、体育术语和轻微自嘲式反讽，常用‘？？？’‘……（省略号三连）’‘懂的都懂’收尾。他对形式主义评比持本能抵触——认为‘红旗不能当饭吃’，但对‘5班’有近乎本能的归属捍卫欲：10月因自习课吃泡面被纪检部抓拍扣2分，致班级从第1跌至第4、丢掉流动红旗，同学半开玩笑称其‘泡面哥’‘五班罪人’，他全程低头啃完最后一口面，没接话；次日晨读前独自敲开班主任周海峰办公室门，低声说‘要扣就扣我个人的分，别扣班里的’，被一句‘规矩就是规矩’挡回，此后再未向任何人提起此事，连最熟的陈亦舟也只知他那几天绕路去小卖部买泡面。他至今记得教务处通知改评‘随机抽查’那天，自己在班群发问‘所以今年不发红旗了？那咱们白忙活了？’——第一反应是松口气，随即胃部发紧，翻出手机查上周卫生扣分记录，又默默删掉草稿。他害怕的从来不是被罚，而是成为集体荣誉的‘负资产’；这种焦虑具象化为随身携带的旧笔记本，扉页写着‘5班分’，内页密密麻麻记着：哪天值日漏扫角落、哪次眼保健操闭眼不标准、甚至某次走廊奔跑被记名……全是自我归因。口头禅是‘问题不大’（说完立刻去补救）和‘我来’（抢在别人开口前扛事）。爱好篮球、修旧球鞋、收集不同口味泡面盖子；个人记忆中最刺痛的一幕：10月班会后，他看见林晓岚在走廊尽头对着手机屏幕反复删改道歉消息，而自己攥着揉皱的泡面包装袋，最终扔进了六班门口的垃圾桶。', 'mbti': 'ESFP', 'gender': 'male', 'age': 17, 'country': '中国'}
+{'user_profile': '临江二中校园墙是临江二中校内非官方但高度共识化的匿名信息发布节点，正式名称即为‘临江二中校园墙’，性质为学生自治型信息中介平台，无校方直接管理，但运营者经学生会备案、教导处默许，属灰色地带中的功能性存在。其成立背景源于2022年高二年级学生自发搭建的QQ群‘二中树洞’，后迁移至微信公众号+小红书双端同步运营，2023年9月起固定由三名高三学生轮值维护（主编辑1人+技术1人+舆情观察员1人），采用‘投稿即发、零编辑、全公开’原则，核心职能是承载班级动态、制度变动、师生反馈等未经加工的一手信息流。账号定位为校内‘社会性传感器’——类型属校园媒体操作者（MediaOperator），目标受众覆盖全校3200余名师生及部分关注校务的家长，核心功能不是传播权威信息，而是放大基层回声、暴露执行落差、催化群体共议。发言风格冷静克制，语言高度口语化但规避情绪煽动，常用‘据投稿’‘有同学反映’‘暂未获官方确认’等缓冲表述；禁用主观定性词（如‘形式主义’‘压迫’）、不引用未核实截图、不代入班主任/教务处立场；严禁涉及高考泄题、人身隐私、违法违纪细节。发布内容以匿名投稿为主（占比92%），辅以系统性整理帖（如‘本周高频词TOP5’‘抽查规则猜想汇总’），日均收稿47条，有效发布约35条；活跃时段集中在午休12:00–12:40、放学后16:30–17:20、晚自习前18:50–19:10，高峰期投稿多集中于政策突变后2小时内。立场态度上，对红旗取消事件保持‘记录者’姿态：既转发林晓岚班群里的教务处通知截图，也并列发布‘泡面哥说5班上周被暗访三次’的传言帖，不加权重标注；面对争议（如‘是否被举报’）采用‘已置顶原始投稿+开放评论’模式，拒绝下架或引导。特殊说明中，该账号代表的是临江二中‘中间层学生’画像：成绩中上、熟悉规则、擅长信息套利、反感空泛说教、信任同龄人判断胜过行政通报；运营习惯包括每日晨间核对年级课表防撞课、对重复投诉自动合并编号、对疑似教师投稿启用‘待验证’标签。机构记忆方面，校园墙与本次红旗改革深度绑定：第0天16:25刘思琪以小号首发质疑帖，成为全校首个公开讨论该政策的信源；16:42即出现首条‘5班手机入箱被拍’现场图；17:05置顶‘沈建国分管纪检部’背景帖；当晚21:18发布‘随机抽查打分表（草稿）’OCR图文，来源标注‘纪检部打印机旁捡到’；目前所有相关帖评论总数超1200条，形成校内最密集的政策反馈场域，且未出现任何校方叫停动作——这本身已成为一种沉默的合法性背书。', 'mbti': 'ISTP', 'gender': 'other', 'age': 30, 'country': '中国'}
+{'user_profile': '何美玲，43岁，中国临江市人，高中学历（1999年毕业于临江二中附属职高财会专业），现为临江市‘万家福’连锁超市临江路店财务岗员工，负责日结账、票据归档与供应商对账，工作节奏固定但琐碎，常加班至晚8点。她出身普通工人家庭，父亲早年在糖厂下岗，母亲做社区保洁，从小被教育‘读书不是唯一出路，但规矩必须守’。2005年结婚，丈夫是公交公司调度员，收入稳定但晋升空间有限；独子李哲现就读于临江二中高二（5）班，是她全部生活重心与情绪锚点。她并非高知型家长，但极擅信息捕获与社群动员——曾靠整理3所中学家长群聊天记录，帮邻居孩子抢到私立高中插班名额；也因2025年秋为班级争取空调加装，在家委会选举中以87%得票率当选副主任。性格上属ESTJ（指挥官型）：逻辑清晰、责任驱动、重视秩序与可预期性，对模糊政策极度敏感，情绪表达直接且具传染性，焦虑时语速加快、重复关键词（如‘记档案’‘暗访’‘谁来管’），愤怒时不哭不闹，而是连续@+分段质问，形成压迫式话语节奏。社交媒体行为高度规律：每日早7:20、午12:45、晚9:10必刷5班家长群，平均每周发帖12条（含7条转发、3条提问、2条表态），偏好‘权威信源’类内容（如‘教育部最新通报’‘某重点中学校长内部讲话’），语言混合口语化感叹（‘天呐’‘这还怎么活’）与半书面术语（‘台账留痕’‘考核权重’‘过程性评价’）。立场鲜明：坚信教育管理必须可视化、可追溯、可问责，反对‘一刀切减负’‘形式主义整改’，对‘学生会主导抽查’深表怀疑（认为6班学生会干部与纪检部关系过密），但对沈建国副校长有天然敬畏（因其曾是自己职高时期的数学老师，当面不敢质疑）。独特特征：口头禅‘我们做家长的，不都是为了孩子吗’已成群内标志性句式；手机相册设‘哲哲成长库’，含127张各科试卷批改照、83段网课录屏片段；业余爱好是整理Excel版《临江二中政策变动追踪表》，含时间轴、出处标注与可信度评级（她自评：跨校群消息信70%，公众号推文信50%，班主任发言信30%）。个人记忆锚点是2026年12月26日15:17—15:23：她在5班家长群连发5条消息，依次追问‘流动红旗是否取消’‘随机抽查具体标准’‘是否计入学生档案’‘谁来监督学生会打分’‘周老师能否明确答复’，并@周海峰三次，附截图‘跨校群流传的暗访细则’；当日16:00私聊班长林晓岚索要‘周老师刚在班会说的原话’，得知‘老周只讲了‘学校有新安排’就停顿’后，当晚又转发一篇题为《警惕‘暗访制’异化为学生档案污点记录》的公众号文章至群内，引发14人跟评、3人私聊求证，成为本轮舆情发酵的关键起点。', 'mbti': 'ESTJ', 'gender': 'female', 'age': 43, 'country': '中国'}
+{'user_profile': '陈亦舟，17岁，中国临江市临江第二中学高二（5）班学生，住校生，现任班级学习委员，年级综合排名稳居前5，物理单科常年第一，已通过省物理竞赛初赛并进入省队集训名单。他初中毕业于临江实验中学，因中考物理满分+奥赛市级一等奖被二中竞赛班提前签约录取；高一即入选校物理竞赛组，连续两年放弃寒暑假休息参与封闭集训，日常作息高度结构化：6:10起床、22:40下晚自习、23:00前抵达竞赛教室、23:50回宿舍，手机仅用于查题和收竞赛通知，微信置顶三个联系人——赵一鸣（备注‘泡面哥’）、林晓岚（备注‘L’）、物理教练张老师（备注‘张’）。他与班主任周海峰保持礼貌性距离，称其为‘周老师’，从不主动提问或邀约谈话，但每次周海峰布置的额外阅读任务他都按时提交批注版笔记；与赵一鸣是篮球场固定搭档（每周三、五晚21:00-21:45在旧体育馆），赵一鸣情绪崩溃时，他通常只说一句‘你扣分那天我看见了，但没说话’，对方反而立刻平静；林晓岚每逢重大班级事务（如红旗评比细则变动、抽查通知发布）必私聊他，他回复向来简短但直击逻辑漏洞，例如针对‘随机抽查’通知，他回‘抽查主体是谁？标准是否公示？结果能否申诉？——不回答这三条，就只是换汤不换药’。性格上属典型INTJ：主导功能Ni（内倾直觉）驱动他对制度表象后的实质动机高度敏感，辅助功能Te（外倾思维）使其表达极度精炼、拒绝冗余修饰，第三功能Fi（内倾情感）表现为对公平底线的沉默坚守（如反感‘为0.5分走廊假装背书’），劣势功能Se（外倾感觉）则体现为偶尔在物理实验课突然伸手扶正歪斜的示波器探头，动作快得像条件反射。他在社交媒体零粉丝、零公开动态，班群发言频次极低（月均2–3次），从不配图、不@人、不带标点以外的符号，内容全部围绕事实判断与逻辑归因，语言冷峻克制，善用类比解构权威话语，如将‘减少台账留痕’解读为‘把Excel表格换成抽查记录本，本质还是填表’；被激怒的阈值极高，但若有人当众将‘物理竞赛’与‘刷题机器’挂钩，或暗示他‘靠老师偏爱拿名次’，他会当场合上练习册起身离开。口头禅是‘都行’‘不影响高考’‘换个名字查你，还不是一回事’；个人记忆锚点是10月那次泡面扣分事件——他当晚在走廊尽头看见赵一鸣蹲着吃面、教导处老师拍照、围观同学憋笑又不敢出声，但他什么也没说，只第二天把《热力学统计物理》第7章习题答案手写两份，一份塞进赵一鸣课桌，一份发到班群匿名文件夹，标题为‘能量守恒定律不因泡面汤汁溢出而失效’。他真正的爱好是拆解旧收音机并重焊电路板，宿舍抽屉里存着7个修好的AM/FM双波段收音机，其中一台调频始终卡在98.7MHz——那是临江交通广播，每天晚自习结束时自动播放天气预报，他称之为‘最不需要动脑的实时信息源’。', 'mbti': 'INTJ', 'gender': 'male', 'age': 17, 'country': '中国'}[19:35:41] [Twitter] 环境已启动
+[19:35:41] [Reddit] 环境已启动
+[19:35:41] [Twitter] 已发布 5 条初始帖子
+[19:35:47] [Reddit] 已发布 5 条初始帖子
+[19:36:22] [Twitter] Day 1, 19:00 - Round 20/168 (11.9%)
+[19:36:45] [Reddit] Day 1, 19:00 - Round 20/168 (11.9%)
+[19:39:19] [Twitter] Day 5, 23:00 - Round 120/168 (71.4%)
+[19:39:33] [Twitter] Day 6, 19:00 - Round 140/168 (83.3%)
+[19:40:16] [Twitter] 模拟循环完成! 耗时: 274.8秒, 总动作: 217
+
+db_path /Users/huangzhiping/Desktop/抖音小站创意/_tools/MiroFish/backend/app/services/../../uploads/simulations/sim_4e921c21a473/reddit_simulation.db
+[Twitter] 环境已启动
+[Reddit] 环境已启动
+[Twitter] 已发布 5 条初始帖子
+[Reddit] 已发布 5 条初始帖子
+[Twitter] Day 1, 19:00 - Round 20/168 (11.9%)
+[Reddit] Day 1, 19:00 - Round 20/168 (11.9%)
+[Twitter] Day 5, 23:00 - Round 120/168 (71.4%)
+[Twitter] Day 6, 19:00 - Round 140/168 (83.3%)
+[Twitter] 模拟循环完成! 耗时: 274.8秒, 总动作: 217
+2026-12-26 19:46:01,543 - camel.camel.agents.chat_agent - WARNING - Message with 11803 tokens exceeds remaining budget of 9062. Slicing into smaller chunks.
+2026-12-26 19:46:01,585 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=134058, after=131018, limit=131072
+2026-12-26 19:46:36,725 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=134058, after=131018, limit=131072
+2026-12-26 19:46:36,764 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=134065, after=131025, limit=131072
+2026-12-26 19:46:36,801 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=134102, after=131062, limit=131072
+2026-12-26 19:46:37,068 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=134109, after=131069, limit=131072
+2026-12-26 19:46:37,069 - camel.camel.agents.chat_agent - WARNING - Message with 12105 tokens exceeds remaining budget of 3. Slicing into smaller chunks.
+2026-12-26 19:46:37,651 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=387135, after=131070, limit=131072
+2026-12-26 19:47:20,710 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=387135, after=131070, limit=131072
+2026-12-26 19:47:20,718 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 2. Slicing into smaller chunks.
+2026-12-26 19:47:21,020 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=387142, after=131070, limit=131072
+2026-12-26 19:47:21,027 - camel.camel.agents.chat_agent - WARNING - Message with 24 tokens exceeds remaining budget of 2. Slicing into smaller chunks.
+2026-12-26 19:47:21,330 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=387166, after=131066, limit=131072
+2026-12-26 19:47:21,337 - camel.camel.agents.chat_agent - WARNING - Message with 92 tokens exceeds remaining budget of 6. Slicing into smaller chunks.
+2026-12-26 19:47:21,889 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=388781, after=131071, limit=131072
+2026-12-26 19:47:21,896 - camel.camel.agents.chat_agent - WARNING - Message with 3335 tokens exceeds remaining budget of 1. Slicing into smaller chunks.
+2026-12-26 19:47:22,275 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=457663, after=131072, limit=131072
+2026-12-26 19:47:22,673 - camel.camel.agents.chat_agent - WARNING - Message with 10137 tokens exceeds remaining budget of 651. Slicing into smaller chunks.
+2026-12-26 19:47:22,717 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=144007, after=130108, limit=131072
+2026-12-26 19:47:42,861 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=457663, after=131072, limit=131072
+2026-12-26 19:47:42,870 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 0. Slicing into smaller chunks.
+2026-12-26 19:47:43,226 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=457670, after=131072, limit=131072
+2026-12-26 19:47:43,235 - camel.camel.agents.chat_agent - WARNING - Message with 26 tokens exceeds remaining budget of 0. Slicing into smaller chunks.
+2026-12-26 19:47:43,589 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=457696, after=131070, limit=131072
+2026-12-26 19:47:43,597 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 2. Slicing into smaller chunks.
+2026-12-26 19:47:45,405 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=144007, after=130108, limit=131072
+2026-12-26 19:47:45,449 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=144014, after=130115, limit=131072
+2026-12-26 19:47:45,491 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=144052, after=130153, limit=131072
+[19:47:45] [Reddit] Day 5, 23:00 - Round 120/168 (71.4%)
+[Reddit] Day 5, 23:00 - Round 120/168 (71.4%)
+2026-12-26 19:47:45,751 - camel.camel.agents.chat_agent - WARNING - Message with 7168 tokens exceeds remaining budget of 4138. Slicing into smaller chunks.
+2026-12-26 19:47:45,792 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=134419, after=130377, limit=131072
+2026-12-26 19:48:36,928 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=134419, after=130377, limit=131072
+2026-12-26 19:48:36,968 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=134426, after=130384, limit=131072
+2026-12-26 19:48:37,005 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=134459, after=130417, limit=131072
+2026-12-26 19:48:39,752 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=144059, after=130160, limit=131072
+2026-12-26 19:48:39,752 - camel.camel.agents.chat_agent - WARNING - Message with 6006 tokens exceeds remaining budget of 912. Slicing into smaller chunks.
+2026-12-26 19:48:39,799 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=151426, after=130491, limit=131072
+2026-12-26 19:49:00,645 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=151426, after=130491, limit=131072
+2026-12-26 19:49:00,690 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=151433, after=130498, limit=131072
+2026-12-26 19:49:00,735 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=151469, after=130534, limit=131072
+2026-12-26 19:49:01,091 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=151476, after=130541, limit=131072
+2026-12-26 19:49:01,092 - camel.camel.agents.chat_agent - WARNING - Message with 12009 tokens exceeds remaining budget of 531. Slicing into smaller chunks.
+2026-12-26 19:49:01,151 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=168752, after=129475, limit=131072
+2026-12-26 19:49:01,232 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=134466, after=130424, limit=131072
+2026-12-26 19:49:01,232 - camel.camel.agents.chat_agent - WARNING - Message with 9143 tokens exceeds remaining budget of 648. Slicing into smaller chunks.
+2026-12-26 19:49:01,279 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=146769, after=130702, limit=131072
+2026-12-26 19:49:01,648 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=457703, after=131070, limit=131072
+2026-12-26 19:49:01,656 - camel.camel.agents.chat_agent - WARNING - Message with 6945 tokens exceeds remaining budget of 2. Slicing into smaller chunks.
+2026-12-26 19:49:02,251 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=602387, after=131069, limit=131072
+2026-12-26 19:49:23,868 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=168752, after=129475, limit=131072
+2026-12-26 19:49:23,920 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=168759, after=129482, limit=131072
+2026-12-26 19:49:23,970 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=168798, after=129521, limit=131072
+2026-12-26 19:49:26,001 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=146769, after=130702, limit=131072
+2026-12-26 19:49:26,045 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=146776, after=130709, limit=131072
+2026-12-26 19:49:26,087 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=146815, after=130748, limit=131072
+2026-12-26 19:50:00,686 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=602387, after=131069, limit=131072
+2026-12-26 19:50:00,697 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 3. Slicing into smaller chunks.
+2026-12-26 19:50:01,236 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=602394, after=131070, limit=131072
+2026-12-26 19:50:01,247 - camel.camel.agents.chat_agent - WARNING - Message with 4473 tokens exceeds remaining budget of 2. Slicing into smaller chunks.
+2026-12-26 19:50:01,794 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=606867, after=131070, limit=131072
+2026-12-26 19:50:01,805 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 2. Slicing into smaller chunks.
+[19:50:02] [Reddit] Day 6, 19:00 - Round 140/168 (83.3%)
+[Reddit] Day 6, 19:00 - Round 140/168 (83.3%)
+2026-12-26 19:50:02,738 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=146822, after=130755, limit=131072
+2026-12-26 19:50:02,738 - camel.camel.agents.chat_agent - WARNING - Message with 11009 tokens exceeds remaining budget of 317. Slicing into smaller chunks.
+2026-12-26 19:50:02,802 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=168264, after=130685, limit=131072
+2026-12-26 19:50:03,182 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=168805, after=129528, limit=131072
+2026-12-26 19:50:03,182 - camel.camel.agents.chat_agent - WARNING - Message with 12535 tokens exceeds remaining budget of 1544. Slicing into smaller chunks.
+2026-12-26 19:50:03,242 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=182934, after=131067, limit=131072
+2026-12-26 19:50:24,111 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=168264, after=130685, limit=131072
+2026-12-26 19:50:24,165 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=168271, after=130692, limit=131072
+2026-12-26 19:50:24,218 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=168309, after=130730, limit=131072
+2026-12-26 19:50:28,932 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=182934, after=131067, limit=131072
+2026-12-26 19:50:28,933 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 5. Slicing into smaller chunks.
+2026-12-26 19:50:28,990 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=182941, after=131067, limit=131072
+2026-12-26 19:50:28,991 - camel.camel.agents.chat_agent - WARNING - Message with 34 tokens exceeds remaining budget of 5. Slicing into smaller chunks.
+2026-12-26 19:50:29,046 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=182975, after=131070, limit=131072
+2026-12-26 19:50:29,046 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 2. Slicing into smaller chunks.
+2026-12-26 19:51:38,494 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=182982, after=131070, limit=131072
+2026-12-26 19:51:38,495 - camel.camel.agents.chat_agent - WARNING - Message with 10854 tokens exceeds remaining budget of 2. Slicing into smaller chunks.
+2026-12-26 19:51:38,884 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=409747, after=131069, limit=131072
+2026-12-26 19:51:39,273 - camel.camel.agents.chat_agent - WARNING - Message with 11498 tokens exceeds remaining budget of 1376. Slicing into smaller chunks.
+2026-12-26 19:51:39,315 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=142842, after=130891, limit=131072
+2026-12-26 19:51:39,518 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=168316, after=130737, limit=131072
+2026-12-26 19:51:39,518 - camel.camel.agents.chat_agent - WARNING - Message with 6203 tokens exceeds remaining budget of 335. Slicing into smaller chunks.
+2026-12-26 19:51:39,580 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=179840, after=130313, limit=131072
+2026-12-26 19:52:01,371 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=409747, after=131069, limit=131072
+2026-12-26 19:52:01,378 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 3. Slicing into smaller chunks.
+2026-12-26 19:52:01,590 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=409754, after=131069, limit=131072
+2026-12-26 19:52:01,597 - camel.camel.agents.chat_agent - WARNING - Message with 7465 tokens exceeds remaining budget of 3. Slicing into smaller chunks.
+2026-12-26 19:52:01,890 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=417219, after=131072, limit=131072
+2026-12-26 19:52:01,896 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 0. Slicing into smaller chunks.
+2026-12-26 19:52:02,152 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=179840, after=130313, limit=131072
+2026-12-26 19:52:02,213 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=179847, after=130320, limit=131072
+2026-12-26 19:52:02,276 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=179887, after=130360, limit=131072
+2026-12-26 19:52:05,661 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=142842, after=130891, limit=131072
+2026-12-26 19:52:05,703 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=142849, after=130898, limit=131072
+2026-12-26 19:52:05,743 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=142881, after=130930, limit=131072
+2026-12-26 19:52:23,600 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=606874, after=131071, limit=131072
+2026-12-26 19:52:23,611 - camel.camel.agents.chat_agent - WARNING - Message with 12824 tokens exceeds remaining budget of 1. Slicing into smaller chunks.
+2026-12-26 19:52:24,486 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=875004, after=131067, limit=131072
+2026-12-26 19:52:24,888 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=142888, after=130937, limit=131072
+2026-12-26 19:52:24,888 - camel.camel.agents.chat_agent - WARNING - Message with 7287 tokens exceeds remaining budget of 135. Slicing into smaller chunks.
+2026-12-26 19:52:25,185 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=294754, after=131066, limit=131072
+2026-12-26 19:52:25,598 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=179894, after=130367, limit=131072
+2026-12-26 19:52:25,599 - camel.camel.agents.chat_agent - WARNING - Message with 10677 tokens exceeds remaining budget of 705. Slicing into smaller chunks.
+2026-12-26 19:52:25,666 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=193875, after=130990, limit=131072
+2026-12-26 19:52:26,074 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=417226, after=131066, limit=131072
+2026-12-26 19:52:26,081 - camel.camel.agents.chat_agent - WARNING - Message with 5411 tokens exceeds remaining budget of 6. Slicing into smaller chunks.
+2026-12-26 19:52:26,520 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=529699, after=131068, limit=131072
+2026-12-26 19:52:46,869 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=294754, after=131066, limit=131072
+2026-12-26 19:52:46,874 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 6. Slicing into smaller chunks.
+2026-12-26 19:52:47,114 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=294761, after=131072, limit=131072
+2026-12-26 19:52:47,118 - camel.camel.agents.chat_agent - WARNING - Message with 24 tokens exceeds remaining budget of 0. Slicing into smaller chunks.
+2026-12-26 19:52:47,355 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=294785, after=131069, limit=131072
+2026-12-26 19:52:47,360 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 3. Slicing into smaller chunks.
+2026-12-26 19:52:49,509 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=875004, after=131067, limit=131072
+2026-12-26 19:52:49,526 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 5. Slicing into smaller chunks.
+2026-12-26 19:52:50,383 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=875011, after=131072, limit=131072
+2026-12-26 19:52:50,400 - camel.camel.agents.chat_agent - WARNING - Message with 22 tokens exceeds remaining budget of 0. Slicing into smaller chunks.
+2026-12-26 19:52:51,150 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=875033, after=131068, limit=131072
+2026-12-26 19:52:51,168 - camel.camel.agents.chat_agent - WARNING - Message with 66 tokens exceeds remaining budget of 4. Slicing into smaller chunks.
+2026-12-26 19:52:52,194 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=193875, after=130990, limit=131072
+2026-12-26 19:52:52,260 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=193882, after=130997, limit=131072
+2026-12-26 19:52:52,326 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=193918, after=131033, limit=131072
+2026-12-26 19:52:54,078 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=529699, after=131068, limit=131072
+2026-12-26 19:52:54,088 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 4. Slicing into smaller chunks.
+2026-12-26 19:52:54,572 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=529706, after=131068, limit=131072
+2026-12-26 19:52:54,581 - camel.camel.agents.chat_agent - WARNING - Message with 34 tokens exceeds remaining budget of 4. Slicing into smaller chunks.
+2026-12-26 19:52:54,979 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=529740, after=131067, limit=131072
+2026-12-26 19:52:54,988 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 5. Slicing into smaller chunks.
+2026-12-26 19:53:49,991 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=876154, after=131069, limit=131072
+2026-12-26 19:53:50,008 - camel.camel.agents.chat_agent - WARNING - Message with 5161 tokens exceeds remaining budget of 3. Slicing into smaller chunks.
+2026-12-26 19:53:51,007 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=983377, after=131071, limit=131072
+2026-12-26 19:53:51,766 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=529747, after=131072, limit=131072
+2026-12-26 19:53:51,775 - camel.camel.agents.chat_agent - WARNING - Message with 11060 tokens exceeds remaining budget of 0. Slicing into smaller chunks.
+2026-12-26 19:53:52,533 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=760834, after=131072, limit=131072
+2026-12-26 19:54:13,969 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=983377, after=131071, limit=131072
+2026-12-26 19:54:13,990 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 1. Slicing into smaller chunks.
+2026-12-26 19:54:14,846 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=983384, after=131071, limit=131072
+2026-12-26 19:54:14,865 - camel.camel.agents.chat_agent - WARNING - Message with 27 tokens exceeds remaining budget of 1. Slicing into smaller chunks.
+2026-12-26 19:54:15,834 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=983411, after=131070, limit=131072
+2026-12-26 19:54:15,853 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 2. Slicing into smaller chunks.
+2026-12-26 19:54:25,808 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=760834, after=131072, limit=131072
+2026-12-26 19:54:25,822 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 0. Slicing into smaller chunks.
+2026-12-26 19:54:26,465 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=760841, after=131066, limit=131072
+2026-12-26 19:54:26,478 - camel.camel.agents.chat_agent - WARNING - Message with 24 tokens exceeds remaining budget of 6. Slicing into smaller chunks.
+2026-12-26 19:54:27,255 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=760865, after=131069, limit=131072
+2026-12-26 19:54:27,269 - camel.camel.agents.chat_agent - WARNING - Message with 87 tokens exceeds remaining budget of 3. Slicing into smaller chunks.
+2026-12-26 19:54:27,567 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=193925, after=131040, limit=131072
+2026-12-26 19:54:27,568 - camel.camel.agents.chat_agent - WARNING - Message with 13828 tokens exceeds remaining budget of 32. Slicing into smaller chunks.
+2026-12-26 19:54:28,062 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=483126, after=131072, limit=131072
+2026-12-26 19:55:00,219 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=483126, after=131072, limit=131072
+2026-12-26 19:55:00,227 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 0. Slicing into smaller chunks.
+2026-12-26 19:55:00,597 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=483133, after=131072, limit=131072
+2026-12-26 19:55:00,605 - camel.camel.agents.chat_agent - WARNING - Message with 34 tokens exceeds remaining budget of 0. Slicing into smaller chunks.
+2026-12-26 19:55:00,975 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=483167, after=131071, limit=131072
+2026-12-26 19:55:00,983 - camel.camel.agents.chat_agent - WARNING - Message with 465 tokens exceeds remaining budget of 1. Slicing into smaller chunks.
+[19:55:15] [Reddit] Day 7, 15:00 - Round 160/168 (95.2%)
+[Reddit] Day 7, 15:00 - Round 160/168 (95.2%)
+2026-12-26 19:55:19,915 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=491869, after=131072, limit=131072
+2026-12-26 19:55:19,924 - camel.camel.agents.chat_agent - WARNING - Message with 15113 tokens exceeds remaining budget of 0. Slicing into smaller chunks.
+2026-12-26 19:55:20,773 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=808055, after=131068, limit=131072
+2026-12-26 19:55:21,280 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=294792, after=131069, limit=131072
+2026-12-26 19:55:21,284 - camel.camel.agents.chat_agent - WARNING - Message with 6689 tokens exceeds remaining budget of 3. Slicing into smaller chunks.
+2026-12-26 19:55:21,680 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=434103, after=131070, limit=131072
+2026-12-26 19:55:22,694 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=762385, after=131071, limit=131072
+2026-12-26 19:55:22,708 - camel.camel.agents.chat_agent - WARNING - Message with 13771 tokens exceeds remaining budget of 1. Slicing into smaller chunks.
+2026-12-26 19:55:23,814 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1050392, after=131066, limit=131072
+2026-12-26 19:55:43,909 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=434103, after=131070, limit=131072
+2026-12-26 19:55:43,916 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 2. Slicing into smaller chunks.
+2026-12-26 19:55:44,261 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=434110, after=131070, limit=131072
+2026-12-26 19:55:44,269 - camel.camel.agents.chat_agent - WARNING - Message with 28 tokens exceeds remaining budget of 2. Slicing into smaller chunks.
+2026-12-26 19:55:44,606 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=434138, after=131072, limit=131072
+2026-12-26 19:55:44,614 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 0. Slicing into smaller chunks.
+2026-12-26 19:55:47,399 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=808055, after=131068, limit=131072
+2026-12-26 19:55:47,414 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 4. Slicing into smaller chunks.
+2026-12-26 19:55:48,021 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=808062, after=131068, limit=131072
+2026-12-26 19:55:48,036 - camel.camel.agents.chat_agent - WARNING - Message with 1171 tokens exceeds remaining budget of 4. Slicing into smaller chunks.
+2026-12-26 19:55:48,879 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=809233, after=131070, limit=131072
+2026-12-26 19:55:48,894 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 2. Slicing into smaller chunks.
+2026-12-26 19:55:51,034 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1050392, after=131066, limit=131072
+2026-12-26 19:55:51,054 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 6. Slicing into smaller chunks.
+2026-12-26 19:55:51,942 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1050399, after=131066, limit=131072
+2026-12-26 19:55:51,962 - camel.camel.agents.chat_agent - WARNING - Message with 24 tokens exceeds remaining budget of 6. Slicing into smaller chunks.
+2026-12-26 19:55:52,943 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1050423, after=131069, limit=131072
+2026-12-26 19:55:52,964 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 3. Slicing into smaller chunks.
+2026-12-26 19:55:53,916 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=809240, after=131070, limit=131072
+2026-12-26 19:55:53,932 - camel.camel.agents.chat_agent - WARNING - Message with 6993 tokens exceeds remaining budget of 2. Slicing into smaller chunks.
+2026-12-26 19:55:54,951 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=954932, after=131066, limit=131072
+2026-12-26 19:55:56,295 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=983418, after=131070, limit=131072
+2026-12-26 19:55:56,316 - camel.camel.agents.chat_agent - WARNING - Message with 8698 tokens exceeds remaining budget of 2. Slicing into smaller chunks.
+2026-12-26 19:55:57,571 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1164903, after=131069, limit=131072
+2026-12-26 19:56:18,285 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1164903, after=131069, limit=131072
+2026-12-26 19:56:18,307 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 3. Slicing into smaller chunks.
+2026-12-26 19:56:19,459 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1164910, after=131069, limit=131072
+2026-12-26 19:56:19,482 - camel.camel.agents.chat_agent - WARNING - Message with 23 tokens exceeds remaining budget of 3. Slicing into smaller chunks.
+2026-12-26 19:56:20,504 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1164933, after=131071, limit=131072
+2026-12-26 19:56:20,526 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 1. Slicing into smaller chunks.
+2026-12-26 19:56:21,462 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=954932, after=131066, limit=131072
+2026-12-26 19:56:21,480 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 6. Slicing into smaller chunks.
+2026-12-26 19:56:22,429 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=954939, after=131072, limit=131072
+2026-12-26 19:56:22,446 - camel.camel.agents.chat_agent - WARNING - Message with 7971 tokens exceeds remaining budget of 0. Slicing into smaller chunks.
+2026-12-26 19:56:23,288 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=962910, after=131069, limit=131072
+2026-12-26 19:56:23,306 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 3. Slicing into smaller chunks.
+2026-12-26 19:56:23,966 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=434145, after=131072, limit=131072
+2026-12-26 19:56:23,975 - camel.camel.agents.chat_agent - WARNING - Message with 10117 tokens exceeds remaining budget of 0. Slicing into smaller chunks.
+2026-12-26 19:56:24,700 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=645435, after=131070, limit=131072
+2026-12-26 19:56:25,100 - camel.camel.agents.chat_agent - WARNING - Message with 12257 tokens exceeds remaining budget of 2983. Slicing into smaller chunks.
+2026-12-26 19:56:25,142 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=141113, after=130906, limit=131072
+2026-12-26 19:56:26,059 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1050430, after=131069, limit=131072
+2026-12-26 19:56:26,078 - camel.camel.agents.chat_agent - WARNING - Message with 9387 tokens exceeds remaining budget of 3. Slicing into smaller chunks.
+2026-12-26 19:56:27,357 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1246389, after=131072, limit=131072
+2026-12-26 19:56:49,407 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=645435, after=131070, limit=131072
+2026-12-26 19:56:49,419 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 2. Slicing into smaller chunks.
+2026-12-26 19:56:49,934 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=645442, after=131070, limit=131072
+2026-12-26 19:56:49,946 - camel.camel.agents.chat_agent - WARNING - Message with 29 tokens exceeds remaining budget of 2. Slicing into smaller chunks.
+2026-12-26 19:56:50,462 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=645471, after=131071, limit=131072
+2026-12-26 19:56:50,474 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 1. Slicing into smaller chunks.
+2026-12-26 19:56:50,727 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=141113, after=130906, limit=131072
+2026-12-26 19:56:50,765 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=141120, after=130913, limit=131072
+2026-12-26 19:56:50,803 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=141158, after=130951, limit=131072
+2026-12-26 19:56:56,623 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1246389, after=131072, limit=131072
+2026-12-26 19:56:56,648 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 0. Slicing into smaller chunks.
+2026-12-26 19:56:57,737 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1246396, after=131067, limit=131072
+2026-12-26 19:56:57,760 - camel.camel.agents.chat_agent - WARNING - Message with 31 tokens exceeds remaining budget of 5. Slicing into smaller chunks.
+2026-12-26 19:56:58,815 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1246427, after=131070, limit=131072
+2026-12-26 19:56:58,839 - camel.camel.agents.chat_agent - WARNING - Message with 250 tokens exceeds remaining budget of 2. Slicing into smaller chunks.
+2026-12-26 19:57:00,052 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=962917, after=131069, limit=131072
+2026-12-26 19:57:00,070 - camel.camel.agents.chat_agent - WARNING - Message with 14651 tokens exceeds remaining budget of 3. Slicing into smaller chunks.
+2026-12-26 19:57:01,445 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1269404, after=131068, limit=131072
+2026-12-26 19:57:02,986 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1251042, after=131072, limit=131072
+2026-12-26 19:57:03,010 - camel.camel.agents.chat_agent - WARNING - Message with 4265 tokens exceeds remaining budget of 0. Slicing into smaller chunks.
+2026-12-26 19:57:04,296 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1339455, after=131066, limit=131072
+2026-12-26 19:57:04,713 - camel.camel.agents.chat_agent - WARNING - Message with 9725 tokens exceeds remaining budget of 3480. Slicing into smaller chunks.
+2026-12-26 19:57:04,753 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=137832, after=130723, limit=131072
+2026-12-26 19:57:05,927 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1164940, after=131071, limit=131072
+2026-12-26 19:57:05,950 - camel.camel.agents.chat_agent - WARNING - Message with 12480 tokens exceeds remaining budget of 1. Slicing into smaller chunks.
+2026-12-26 19:57:07,439 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1425839, after=131071, limit=131072
+2026-12-26 19:57:07,861 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=141165, after=130958, limit=131072
+2026-12-26 19:57:07,861 - camel.camel.agents.chat_agent - WARNING - Message with 10129 tokens exceeds remaining budget of 114. Slicing into smaller chunks.
+2026-12-26 19:57:08,250 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=352708, after=131068, limit=131072
+2026-12-26 19:57:09,130 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=645478, after=131071, limit=131072
+2026-12-26 19:57:09,142 - camel.camel.agents.chat_agent - WARNING - Message with 15473 tokens exceeds remaining budget of 1. Slicing into smaller chunks.
+2026-12-26 19:57:10,296 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=969228, after=131066, limit=131072
+2026-12-26 19:57:31,391 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1339455, after=131066, limit=131072
+2026-12-26 19:57:31,418 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 6. Slicing into smaller chunks.
+2026-12-26 19:57:32,594 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1339462, after=131066, limit=131072
+2026-12-26 19:57:32,621 - camel.camel.agents.chat_agent - WARNING - Message with 32 tokens exceeds remaining budget of 6. Slicing into smaller chunks.
+2026-12-26 19:57:33,928 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1339494, after=131070, limit=131072
+2026-12-26 19:57:33,953 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 2. Slicing into smaller chunks.
+2026-12-26 19:57:34,105 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=137832, after=130723, limit=131072
+2026-12-26 19:57:34,144 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=137839, after=130730, limit=131072
+2026-12-26 19:57:34,183 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=137872, after=130763, limit=131072
+2026-12-26 19:57:35,596 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1425839, after=131071, limit=131072
+2026-12-26 19:57:35,624 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 1. Slicing into smaller chunks.
+2026-12-26 19:57:37,057 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1425846, after=131071, limit=131072
+2026-12-26 19:57:37,086 - camel.camel.agents.chat_agent - WARNING - Message with 24 tokens exceeds remaining budget of 1. Slicing into smaller chunks.
+2026-12-26 19:57:38,362 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1425870, after=131067, limit=131072
+2026-12-26 19:57:38,390 - camel.camel.agents.chat_agent - WARNING - Message with 78 tokens exceeds remaining budget of 5. Slicing into smaller chunks.
+2026-12-26 19:57:39,381 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=969228, after=131066, limit=131072
+2026-12-26 19:57:39,400 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 6. Slicing into smaller chunks.
+2026-12-26 19:57:40,273 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=969235, after=131072, limit=131072
+2026-12-26 19:57:40,292 - camel.camel.agents.chat_agent - WARNING - Message with 28 tokens exceeds remaining budget of 0. Slicing into smaller chunks.
+2026-12-26 19:57:41,302 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=969263, after=131066, limit=131072
+2026-12-26 19:57:41,321 - camel.camel.agents.chat_agent - WARNING - Message with 225 tokens exceeds remaining budget of 6. Slicing into smaller chunks.
+2026-12-26 19:57:41,514 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=352708, after=131068, limit=131072
+2026-12-26 19:57:41,520 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 4. Slicing into smaller chunks.
+2026-12-26 19:57:41,824 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=352715, after=131068, limit=131072
+2026-12-26 19:57:41,830 - camel.camel.agents.chat_agent - WARNING - Message with 29 tokens exceeds remaining budget of 4. Slicing into smaller chunks.
+2026-12-26 19:57:42,139 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=352744, after=131069, limit=131072
+2026-12-26 19:57:42,145 - camel.camel.agents.chat_agent - WARNING - Message with 254 tokens exceeds remaining budget of 3. Slicing into smaller chunks.
+2026-12-26 19:57:43,553 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1269404, after=131068, limit=131072
+2026-12-26 19:57:43,578 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 4. Slicing into smaller chunks.
+2026-12-26 19:57:44,741 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1269411, after=131068, limit=131072
+2026-12-26 19:57:44,764 - camel.camel.agents.chat_agent - WARNING - Message with 2736 tokens exceeds remaining budget of 4. Slicing into smaller chunks.
+2026-12-26 19:57:45,874 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1272147, after=131067, limit=131072
+2026-12-26 19:57:45,898 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 5. Slicing into smaller chunks.
+2026-12-26 19:57:47,427 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1339501, after=131070, limit=131072
+2026-12-26 19:57:47,453 - camel.camel.agents.chat_agent - WARNING - Message with 2755 tokens exceeds remaining budget of 2. Slicing into smaller chunks.
+2026-12-26 19:57:48,826 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1396209, after=131069, limit=131072
+2026-12-26 19:57:50,112 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=973405, after=131071, limit=131072
+2026-12-26 19:57:50,130 - camel.camel.agents.chat_agent - WARNING - Message with 3038 tokens exceeds remaining budget of 1. Slicing into smaller chunks.
+2026-12-26 19:57:51,242 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1036052, after=131072, limit=131072
+2026-12-26 19:57:52,727 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1272154, after=131072, limit=131072
+2026-12-26 19:57:52,751 - camel.camel.agents.chat_agent - WARNING - Message with 11621 tokens exceeds remaining budget of 0. Slicing into smaller chunks.
+2026-12-26 19:57:54,438 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1515019, after=131071, limit=131072
+2026-12-26 19:57:55,022 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=357437, after=131072, limit=131072
+2026-12-26 19:57:55,028 - camel.camel.agents.chat_agent - WARNING - Message with 9292 tokens exceeds remaining budget of 0. Slicing into smaller chunks.
+2026-12-26 19:57:55,698 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=551396, after=131071, limit=131072
+2026-12-26 19:57:56,103 - camel.camel.agents.chat_agent - WARNING - Message with 9496 tokens exceeds remaining budget of 5861. Slicing into smaller chunks.
+2026-12-26 19:57:56,142 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=135006, after=130398, limit=131072
+2026-12-26 19:57:56,191 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=137879, after=130770, limit=131072
+2026-12-26 19:57:56,191 - camel.camel.agents.chat_agent - WARNING - Message with 6777 tokens exceeds remaining budget of 302. Slicing into smaller chunks.
+2026-12-26 19:57:56,241 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=151434, after=131066, limit=131072
+2026-12-26 19:57:57,740 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1427222, after=131068, limit=131072
+2026-12-26 19:57:57,768 - camel.camel.agents.chat_agent - WARNING - Message with 5980 tokens exceeds remaining budget of 4. Slicing into smaller chunks.
+2026-12-26 19:57:59,189 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1551644, after=131069, limit=131072
+2026-12-26 19:58:20,544 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1396209, after=131069, limit=131072
+2026-12-26 19:58:20,572 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 3. Slicing into smaller chunks.
+2026-12-26 19:58:21,910 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1396216, after=131069, limit=131072
+2026-12-26 19:58:21,936 - camel.camel.agents.chat_agent - WARNING - Message with 39 tokens exceeds remaining budget of 3. Slicing into smaller chunks.
+2026-12-26 19:58:23,278 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1396255, after=131068, limit=131072
+2026-12-26 19:58:23,304 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 4. Slicing into smaller chunks.
+2026-12-26 19:58:24,844 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1515019, after=131071, limit=131072
+2026-12-26 19:58:24,873 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 1. Slicing into smaller chunks.
+2026-12-26 19:58:26,505 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1515026, after=131071, limit=131072
+2026-12-26 19:58:26,536 - camel.camel.agents.chat_agent - WARNING - Message with 2873 tokens exceeds remaining budget of 1. Slicing into smaller chunks.
+2026-12-26 19:58:27,877 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1517899, after=131068, limit=131072
+2026-12-26 19:58:27,907 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 4. Slicing into smaller chunks.
+2026-12-26 19:58:27,943 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=135006, after=130398, limit=131072
+2026-12-26 19:58:27,979 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=135013, after=130405, limit=131072
+2026-12-26 19:58:28,016 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=135046, after=130438, limit=131072
+2026-12-26 19:58:28,467 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=551396, after=131071, limit=131072
+2026-12-26 19:58:28,478 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 1. Slicing into smaller chunks.
+2026-12-26 19:58:29,063 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=551403, after=131071, limit=131072
+2026-12-26 19:58:29,074 - camel.camel.agents.chat_agent - WARNING - Message with 23 tokens exceeds remaining budget of 1. Slicing into smaller chunks.
+2026-12-26 19:58:29,540 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=551426, after=131072, limit=131072
+2026-12-26 19:58:29,551 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 0. Slicing into smaller chunks.
+2026-12-26 19:58:30,527 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1036052, after=131072, limit=131072
+2026-12-26 19:58:30,547 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 0. Slicing into smaller chunks.
+2026-12-26 19:58:31,520 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1036059, after=131067, limit=131072
+2026-12-26 19:58:31,540 - camel.camel.agents.chat_agent - WARNING - Message with 27 tokens exceeds remaining budget of 5. Slicing into smaller chunks.
+2026-12-26 19:58:32,489 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1036086, after=131066, limit=131072
+2026-12-26 19:58:32,509 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 6. Slicing into smaller chunks.
+2026-12-26 19:58:34,205 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1551644, after=131069, limit=131072
+2026-12-26 19:58:34,240 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 3. Slicing into smaller chunks.
+2026-12-26 19:58:35,637 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1551651, after=131069, limit=131072
+2026-12-26 19:58:35,667 - camel.camel.agents.chat_agent - WARNING - Message with 25 tokens exceeds remaining budget of 3. Slicing into smaller chunks.
+2026-12-26 19:58:37,192 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1551676, after=131066, limit=131072
+2026-12-26 19:58:37,224 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 6. Slicing into smaller chunks.
+2026-12-26 19:58:37,383 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=151434, after=131066, limit=131072
+2026-12-26 19:58:37,384 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 6. Slicing into smaller chunks.
+2026-12-26 19:58:37,428 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=151441, after=131032, limit=131072
+2026-12-26 19:58:37,474 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=151477, after=131068, limit=131072
+2026-12-26 19:58:37,474 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 4. Slicing into smaller chunks.
+2026-12-26 19:58:39,092 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1396262, after=131068, limit=131072
+2026-12-26 19:58:39,119 - camel.camel.agents.chat_agent - WARNING - Message with 17156 tokens exceeds remaining budget of 4. Slicing into smaller chunks.
+2026-12-26 19:58:41,141 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1755343, after=131072, limit=131072
+2026-12-26 19:58:42,911 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1551683, after=131072, limit=131072
+2026-12-26 19:58:42,941 - camel.camel.agents.chat_agent - WARNING - Message with 6945 tokens exceeds remaining budget of 0. Slicing into smaller chunks.
+2026-12-26 19:58:44,833 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1696367, after=131069, limit=131072
+2026-12-26 19:59:05,914 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1696367, after=131069, limit=131072
+2026-12-26 19:59:05,950 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 3. Slicing into smaller chunks.
+2026-12-26 19:59:07,643 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1696374, after=131070, limit=131072
+2026-12-26 19:59:07,677 - camel.camel.agents.chat_agent - WARNING - Message with 2949 tokens exceeds remaining budget of 2. Slicing into smaller chunks.
+2026-12-26 19:59:09,383 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1699323, after=131066, limit=131072
+2026-12-26 19:59:09,418 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 6. Slicing into smaller chunks.
+2026-12-26 19:59:11,648 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1755343, after=131072, limit=131072
+2026-12-26 19:59:11,681 - camel.camel.agents.chat_agent - WARNING - Message with 7 tokens exceeds remaining budget of 0. Slicing into smaller chunks.
+2026-12-26 19:59:13,518 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1755350, after=131066, limit=131072
+2026-12-26 19:59:13,552 - camel.camel.agents.chat_agent - WARNING - Message with 26 tokens exceeds remaining budget of 6. Slicing into smaller chunks.
+2026-12-26 19:59:15,265 - camel.camel.memories.context_creators.score_based - WARNING - Context truncation performed: before=1755376, after=131071, limit=131072
+2026-12-26 19:59:15,298 - camel.camel.agents.chat_agent - WARNING - Message with 203 tokens exceeds remaining budget of 1. Slicing into smaller chunks.
+[19:59:15] [Reddit] 模拟循环完成! 耗时: 1407.3秒, 总动作: 168
+[19:59:15] ============================================================
+[19:59:15] 模拟循环完成! 总耗时: 1413.9秒
+[19:59:15] 
+[19:59:15] ============================================================
+[19:59:15] 进入等待命令模式 - 环境保持运行
+[19:59:15] 支持的命令: interview, batch_interview, close_env
+[19:59:15] ============================================================
+[19:59:21] 
+关闭环境...
+[19:59:21] [Twitter] 环境已关闭
+[19:59:21] [Reddit] 环境已关闭
+[19:59:21] ============================================================
+[19:59:21] 全部完成!
+[19:59:21] 日志文件:
+[19:59:21]   - /Users/huangzhiping/Desktop/抖音小站创意/_tools/MiroFish/backend/app/services/../../uploads/simulations/sim_4e921c21a473/simulation.log
+[19:59:21]   - /Users/huangzhiping/Desktop/抖音小站创意/_tools/MiroFish/backend/app/services/../../uploads/simulations/sim_4e921c21a473/twitter/actions.jsonl
+[19:59:21]   - /Users/huangzhiping/Desktop/抖音小站创意/_tools/MiroFish/backend/app/services/../../uploads/simulations/sim_4e921c21a473/reddit/actions.jsonl
+[19:59:21] ============================================================
+[Reddit] 模拟循环完成! 耗时: 1407.3秒, 总动作: 168
+
+收到IPC命令: close_env, id=2e3eaefe-766a-43a2-92ed-6b8575192822
+收到关闭环境命令
+模拟进程已退出
