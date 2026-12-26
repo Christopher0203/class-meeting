@@ -1,0 +1,1089 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b2720">
+  <title>一场没有标准答案的班会 · 互动剧</title>
+  <style>
+    :root {
+      --paper: #f3ecda;
+      --paper-hi: #fcf7ea;
+      --ink: #1c2b23;
+      --soft: #6b756b;
+      --line: rgba(28, 43, 35, .14);
+      --red: #c9473e;
+      --red-deep: #9e2e28;
+      --green: #163a31;
+      --gold: #b2884b;
+      --serif: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+      --sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+
+    body {
+      background:
+        radial-gradient(ellipse at 18% 0%, #1b473b 0%, #0b2720 56%, #061712 100%);
+      color: var(--ink);
+      font-family: var(--sans);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      overflow: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      opacity: .18;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(243, 236, 218, .11) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(243, 236, 218, .08) 1px, transparent 1px);
+      background-size: 44px 44px;
+    }
+
+    .device {
+      position: relative;
+      width: min(430px, calc(100vw - 24px));
+      height: min(910px, calc(100dvh - 24px));
+      padding: 9px;
+      border-radius: 38px;
+      background: linear-gradient(145deg, #2f5548 0%, #0b251e 42%, #27493d 100%);
+      box-shadow:
+        0 34px 70px rgba(0, 0, 0, .48),
+        0 2px 0 rgba(255, 255, 255, .14) inset,
+        0 -2px 0 rgba(0, 0, 0, .5) inset;
+    }
+
+    .phone {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 30px;
+      overflow: hidden;
+      background: var(--paper);
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, .45);
+    }
+
+    #app {
+      height: 100%;
+      overflow-y: auto;
+      overflow-x: hidden;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(28, 43, 35, .28) transparent;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    #app::-webkit-scrollbar { width: 4px; }
+    #app::-webkit-scrollbar-thumb { background: rgba(28, 43, 35, .28); border-radius: 4px; }
+
+    .page {
+      min-height: 100%;
+      padding: 25px 23px 22px;
+      display: flex;
+      flex-direction: column;
+      /* 不依赖入場动画可见性：部分 Edge 窗口会让动画停在第一帧，整页会变空白 */
+      background:
+        radial-gradient(circle at 105% 0%, rgba(201, 71, 62, .12), transparent 34%),
+        linear-gradient(180deg, #f5efdf 0%, #eee4cf 100%);
+    }
+
+    .boot {
+      min-height: 100%;
+      display: grid;
+      place-items: center;
+      padding: 40px 26px;
+      text-align: center;
+      font-size: 14px;
+      line-height: 1.9;
+      color: #5c665b;
+    }
+
+    .noscript {
+      position: fixed;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 10;
+      max-width: 360px;
+      padding: 18px 20px;
+      border-radius: 14px;
+      background: #fcf7ea;
+      color: #1c2b23;
+      font-size: 14px;
+      line-height: 1.8;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .2);
+    }
+
+    .eyebrow {
+      font-size: 10.5px;
+      letter-spacing: .14em;
+      font-weight: 700;
+      color: var(--red);
+    }
+
+    .cover-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 11px;
+    }
+
+    .edition { font-size: 10px; letter-spacing: .08em; color: var(--soft); }
+
+    .flag-wrap { align-self: flex-end; margin: 10px 4px 0 0; }
+    .flag { display: block; transform: rotate(-2deg); }
+
+    .cover h1 {
+      margin: 5px 0 8px;
+      font-family: var(--serif);
+      font-weight: 900;
+      font-size: clamp(38px, 10.5vw, 46px);
+      line-height: 1.2;
+      letter-spacing: -.03em;
+    }
+
+    .cover h1 em { font-style: normal; color: var(--red); }
+
+    .three {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin: 5px 0 20px;
+      font-family: var(--serif);
+      font-size: 15px;
+      color: var(--soft);
+    }
+
+    .three i { display: block; width: 18px; height: 1px; background: var(--gold); }
+
+    .lede {
+      font-size: 15.5px;
+      line-height: 1.95;
+      margin: 0 0 22px;
+      color: #334138;
+    }
+
+    .lede strong { font-weight: 600; color: var(--ink); }
+
+    .spacer { flex: 1; min-height: 12px; }
+
+    .primary {
+      width: 100%;
+      border: 0;
+      cursor: pointer;
+      border-radius: 999px;
+      padding: 15px 17px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--ink);
+      color: var(--paper);
+      font-family: var(--sans);
+      font-size: 16px;
+      letter-spacing: .02em;
+      transition: transform .18s ease, background .18s ease;
+    }
+
+    .primary:hover { transform: translateY(-2px); background: #253c30; }
+    .primary span { color: #e9c97d; font-size: 20px; line-height: 1; }
+    .primary:focus-visible, .choice:focus-visible, .ghost:focus-visible, .smallbtn:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .cover-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 12px;
+      font-size: 11.5px;
+      color: var(--soft);
+    }
+
+    .ghost {
+      margin-top: 13px;
+      border: 0;
+      border-bottom: 1px dotted var(--soft);
+      background: none;
+      font-family: var(--sans);
+      font-size: 12px;
+      color: var(--soft);
+      padding: 3px 0;
+      cursor: pointer;
+      align-self: flex-start;
+    }
+
+    .cover-foot {
+      margin-top: auto;
+      padding-top: 22px;
+      font-size: 10.5px;
+      color: #827a68;
+      letter-spacing: .02em;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: var(--soft);
+      letter-spacing: .02em;
+    }
+
+    .topbar b { color: var(--ink); font-weight: 600; }
+
+    .segments {
+      display: flex;
+      gap: 5px;
+      margin-top: 9px;
+      margin-bottom: 24px;
+    }
+
+    .segments i {
+      height: 2px;
+      flex: 1;
+      background: rgba(28, 43, 35, .14);
+      border-radius: 3px;
+    }
+
+    .segments i.now { background: var(--red); }
+    .segments i.done { background: var(--ink); }
+
+    .kicker {
+      font-size: 10.5px;
+      letter-spacing: .15em;
+      color: var(--red);
+      font-weight: 700;
+    }
+
+    .scene-title {
+      margin: 3px 0 15px;
+      font-family: var(--serif);
+      font-size: 34px;
+      font-weight: 900;
+      letter-spacing: .03em;
+      line-height: 1.2;
+    }
+
+    .nar {
+      font-size: 16px;
+      line-height: 1.9;
+      margin: 0 0 14px;
+      color: #2e3d33;
+    }
+
+    .nar.small { font-size: 14.5px; color: #48564a; }
+    .nar strong { color: var(--ink); }
+
+    .beat {
+      margin: 15px 0 4px;
+      padding-left: 12px;
+      border-left: 2px solid var(--red);
+      font-size: 14.5px;
+      line-height: 1.8;
+      color: #465249;
+    }
+
+    .chat {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      margin: 11px 0;
+    }
+
+    .avatar {
+      flex: 0 0 33px;
+      width: 33px;
+      height: 33px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: 15px;
+      color: #3c4a3e;
+      background: #d9d0ba;
+      border: 1px solid rgba(28, 43, 35, .13);
+    }
+
+    .avatar.a-liu { background: #f0d7a9; color: #6b4c20; }
+    .avatar.a-chen { background: #d6e1d1; color: #34513f; }
+    .avatar.a-he { background: #edd0c7; color: #7a3b2e; }
+    .avatar.a-zhou { background: #d1dce7; color: #2f4860; }
+
+    .bubble {
+      flex: 1;
+      min-width: 0;
+      padding: 9px 13px 10px;
+      background: #fffaf0;
+      border: 1px solid var(--line);
+      border-radius: 4px 15px 15px 15px;
+      box-shadow: 0 1px 0 rgba(28, 43, 35, .04);
+    }
+
+    .bubble.group { background: #f9f0dc; }
+
+    .who {
+      font-size: 12px;
+      font-weight: 700;
+      color: #3b493f;
+    }
+
+    .who span {
+      margin-left: 5px;
+      font-weight: 400;
+      font-size: 10.5px;
+      color: var(--soft);
+    }
+
+    .bubble p {
+      margin: 4px 0 0;
+      font-size: 15px;
+      line-height: 1.72;
+      white-space: pre-line;
+    }
+
+    .papertrail {
+      margin: 13px 0 4px;
+      padding: 14px 15px 13px;
+      border: 1px solid #c4b089;
+      border-left: 3px solid var(--red);
+      background:
+        linear-gradient(90deg, rgba(178, 136, 75, .10) 1px, transparent 1px) 0 0 / 22px 22px,
+        #fbf3dd;
+      font-family: var(--serif);
+      font-size: 17px;
+      line-height: 1.9;
+      color: #2b3025;
+      box-shadow: 2px 3px 0 rgba(35, 47, 32, .07);
+    }
+
+    .papertrail .pt-meta {
+      margin-top: 7px;
+      text-align: right;
+      font-family: var(--sans);
+      font-size: 11px;
+      color: var(--soft);
+    }
+
+    .ask {
+      margin: 19px 0 9px;
+      padding-top: 13px;
+      border-top: 1px dashed var(--line);
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .choices { display: grid; gap: 9px; }
+
+    .choice {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      width: 100%;
+      padding: 12px 13px 11px 11px;
+      text-align: left;
+      border: 1px solid #d4c7af;
+      border-radius: 16px;
+      background: #fff9eb;
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 15px;
+      line-height: 1.55;
+      cursor: pointer;
+      transition: transform .16s ease, border-color .16s ease, background .16s ease;
+      box-shadow: 0 2px 0 rgba(38, 44, 28, .06);
+    }
+
+    .choice:hover { transform: translateY(-2px); border-color: var(--red); background: #fffdf5; }
+
+    .choice-index {
+      flex: 0 0 23px;
+      width: 23px;
+      height: 23px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-family: var(--serif);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--paper);
+      background: var(--red);
+      margin-top: 1px;
+    }
+
+    .choice-copy { flex: 1; min-width: 0; }
+
+    .choice-note {
+      display: block;
+      margin-top: 3px;
+      font-size: 11.5px;
+      color: var(--soft);
+    }
+
+    details.source {
+      margin-top: 18px;
+      padding-top: 11px;
+      border-top: 1px solid var(--line);
+      font-size: 11.5px;
+      line-height: 1.65;
+      color: var(--soft);
+    }
+
+    details.source summary { cursor: pointer; color: #7b7b6c; }
+    details.source p { margin: 7px 0 0; }
+
+    .outcome-mark {
+      margin-top: 22px;
+      font-size: 10.5px;
+      letter-spacing: .14em;
+      font-weight: 700;
+      color: var(--red);
+    }
+
+    .chosen {
+      margin: 8px 0 18px;
+      padding: 13px 15px;
+      border-left: 3px solid var(--ink);
+      background: rgba(255, 250, 240, .6);
+      font-size: 15px;
+      line-height: 1.7;
+      font-weight: 600;
+    }
+
+    .consequence {
+      margin: 0 0 18px;
+      font-family: var(--serif);
+      font-size: 21px;
+      line-height: 1.8;
+      color: #2b382f;
+    }
+
+    .tendency {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(255, 250, 240, .5);
+      font-size: 11.5px;
+      color: var(--soft);
+      margin-bottom: 5px;
+    }
+
+    .tendency b { color: var(--red); }
+
+    .smallbtn {
+      width: 100%;
+      margin-top: 15px;
+      padding: 13px 15px;
+      border: 1px solid var(--ink);
+      border-radius: 999px;
+      background: transparent;
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .smallbtn:hover { background: rgba(28, 43, 35, .06); }
+
+    .finale {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: left;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(201, 71, 62, .18), transparent 45%),
+        #122f27;
+      color: var(--paper);
+    }
+
+    .finale .daymark { font-size: 11px; letter-spacing: .16em; color: #d8b06e; }
+    .finale h2 { font-family: var(--serif); font-size: 45px; line-height: 1.25; margin: 12px 0 24px; font-weight: 900; }
+    .finale p { font-family: var(--serif); font-size: 19px; line-height: 2; color: #e8dfca; margin: 0 0 13px; }
+    .finale .primary { background: var(--paper); color: var(--ink); }
+    .finale .primary span { color: var(--red); }
+
+    .ending .end-kicker { font-size: 10.5px; letter-spacing: .16em; color: var(--red); font-weight: 700; }
+    .ending h2 { font-family: var(--serif); font-size: 39px; line-height: 1.35; margin: 5px 0 16px; font-weight: 900; }
+    .ending .end-text { font-family: var(--serif); font-size: 20px; line-height: 1.95; color: #2c3a30; white-space: pre-line; }
+    .ending .end-text p { margin: 0 0 15px; }
+
+    .tendencies { margin: 22px 0 18px; padding-top: 14px; border-top: 1px solid var(--line); }
+    .tend-title { font-size: 11px; letter-spacing: .1em; color: var(--soft); margin-bottom: 8px; }
+    .tend-row { display: flex; align-items: center; gap: 8px; margin: 6px 0; font-size: 12px; }
+    .tend-row .tl { flex: 0 0 46px; color: #4a574c; }
+    .tend-track { display: block; flex: 1; height: 4px; border-radius: 4px; background: rgba(28, 43, 35, .1); overflow: hidden; }
+    .tend-fill { display: block; height: 100%; border-radius: 4px; background: var(--red); }
+    .tend-row .tn { flex: 0 0 18px; text-align: right; color: var(--soft); font-variant-numeric: tabular-nums; }
+
+    .ending-list { display: grid; gap: 4px; margin: 0 0 16px; font-size: 12.5px; color: var(--soft); }
+    .ending-list div { display: flex; justify-content: space-between; border-bottom: 1px dotted var(--line); padding: 4px 0; }
+    .ending-list .seen { color: var(--ink); }
+    .ending-list .current { color: var(--red); font-weight: 700; }
+
+    .ending .mini-label { font-size: 11px; color: var(--soft); margin-bottom: 2px; }
+
+    .about h2 { font-family: var(--serif); font-size: 32px; margin: 9px 0 15px; }
+    .about p { font-size: 14.5px; line-height: 1.9; color: #35443a; }
+    .about ul { padding-left: 18px; font-size: 14px; line-height: 1.85; }
+    .about li { margin-bottom: 5px; }
+
+    .backlink {
+      align-self: flex-start;
+      border: 0;
+      background: none;
+      padding: 0;
+      color: var(--soft);
+      font-family: var(--sans);
+      font-size: 12px;
+      cursor: pointer;
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 560px) {
+      body { padding: 0; }
+      .device { width: 100vw; height: 100dvh; padding: 0; border-radius: 0; }
+      .phone { border-radius: 0; }
+      .page { padding: 22px 20px 20px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .page { animation: none; }
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="device">
+    <div class="phone">
+      <div id="app" aria-live="polite">
+        <div class="boot">剧本载入中……<br>如果一直停在这里，请用 Chrome 或 Safari 打开这个文件。</div>
+      </div>
+    </div>
+  </main>
+
+  <noscript>
+    <div class="noscript">这个互动剧需要 JavaScript 才能播放。请用 Chrome 或 Safari 打开 <b>index.html</b>。</div>
+  </noscript>
+
+  <script>
+    "use strict";
+
+    window.addEventListener("error", function () {
+      var app = document.getElementById("app");
+      if (app && !document.querySelector(".page")) {
+        app.innerHTML = '<div class="boot">剧本没有加载成功。<br>请刷新页面；如果还是不行，请换 Chrome 或 Safari 再试。</div>';
+      }
+    });
+
+    const ENDINGS = {
+      together: {
+        n: "01",
+        title: "一起写的规则",
+        text:
+          "第 7 天，学校还是没有发细则。但黑板上已经有了三行字：谁来查，标准在哪，能不能申诉。\n\n" +
+          "你把那张折过两次的作业纸推给周海峰。他看了很久，说：“我没法替学校回答。但下周的年级会，我把这三个问题带上去。”\n\n" +
+          "没有人鼓掌。赵一鸣把手机放进箱子，陈亦舟翻开物理书。你在记分本最后一页写：“第 7 天，问题没有被解决，但被提出来了。”"
+      },
+      selfcheck: {
+        n: "02",
+        title: "自查帝国",
+        text:
+          "“手机入箱率 100%。公物登记完整率 100%。午休静音达标率 97%。”\n\n" +
+          "你把三个数字念完，周海峰点了点头。\n\n" +
+          "没有人再问“为什么要查”。也没有人问“能不能申诉”。第 7 天的班会准时下课。\n\n" +
+          "一周后，抽查组来了。5 班拿了满分。陈亦舟合上草稿本，把那三行没人回答的问题，划掉了。"
+      },
+      rumor: {
+        n: "03",
+        title: "抬头率",
+        text:
+          "“抬头率由后排同学匿名扫码打分。”\n\n" +
+          "第 7 天，这句话已经出现在三个年级的群里。有人说“是真的”，有人说“我表姐在教务处”。最后一个版本是：要提前背好“抬头标准答案”。\n\n" +
+          "抽查真的来了。没有人再问细则——他们都在忙着练习怎么抬头。"
+      },
+      silence: {
+        n: "04",
+        title: "沉默的班会",
+        text:
+          "第 7 天，班会还是那三句话。没人再问，没人再猜。大家都很安静，好像这件事从来没有发生过。\n\n" +
+          "你回到座位，摸到书包里的蓝色本子。《红旗记分本》第一页还写着：“11 月：我们赢回 0.5 分。”\n\n" +
+          "你翻到最后一页。上面只有陈亦舟那张纸留下的折痕。"
+      },
+      half: {
+        n: "05",
+        title: "一半的答案",
+        text:
+          "你只敢问一半。周海峰也只答了一半。“再说吧。”\n\n" +
+          "班会散场的时候，大家好像都懂了，又好像都没懂。\n\n" +
+          "有些事没有变坏，也没有变好。它只是被推到了下一周。下一周，又要再问一次。"
+      }
+    };
+
+    const ENDING_ORDER = ["together", "selfcheck", "rumor", "silence", "half"];
+    const TONES = { ask: "问出口", steady: "稳住", spread: "传出去", wait: "等一等" };
+
+    const CHAPTERS = [
+      {
+        title: "抬头率",
+        day: "第 1 天",
+        clock: "07:12",
+        where: "班级群",
+        html:
+          '<p class="nar">周一傍晚，班会只开了三分钟。周海峰把通知念完，说：“这是上面的决定。”然后就走了。晚上七点，班级群没停过。第二天早上，你还没进教室，刘思琪的消息先到了。</p>' +
+          '<div class="chat"><div class="avatar a-liu">刘</div><div class="bubble"><div class="who">刘思琪<span>语文课代表</span></div><p>我扒到细则了！！抽查要看“课堂抬头率”“自习无声时长”“值日完成度”——抬头率还让后排同学匿名扫码打分？？？</p></div></div>' +
+          '<div class="chat"><div class="avatar a-liu">刘</div><div class="bubble"><div class="who">刘思琪</div><p>真的假的？你是班长，你赶紧说句话，群里都在等你。</p></div></div>' +
+          '<p class="beat">你盯着那行字。它像真的。可你只知道通知原文：<strong>抽查安排，另行通知。</strong></p>',
+        prompt: "你在班群里发——",
+        source: 'A 版 · 信息广场 · 第 1 天：刘思琪“我扒到细则了…抬头率还让后排同学匿名扫码打分”；林晓岚“已核实…手机入箱执行率…午休静音达标度”。',
+        choices: [
+          {
+            text: "「已核实：抽查新增手机入箱执行率、午休静音达标度，细则明早班会解读。」",
+            note: "把听来的，说成“已核实”",
+            mark: "已发送 · 不能撤回",
+            consequence: "三分钟后，你的“已核实”被刘思琪截图发到校园墙，标题是《五班班长确认》。周海峰的私聊紧跟着跳出来：“谁让你说细则的？”",
+            scores: { steady: 2 }
+          },
+          {
+            text: "「我只看到通知原文：抽查安排另行通知。扫码打分这条，先别当细则。」",
+            note: "只说你知道的",
+            mark: "已发送 · 不能撤回",
+            consequence: "群里安静了五秒。刘思琪回：“好吧，等通知。”可那张截图还是被转去了校园墙，只是标题变成了——《五班班长说：那还不是细则》。",
+            scores: { ask: 2 }
+          },
+          {
+            text: "转发刘思琪的截图：「家人们，注意抬头率。」",
+            note: "把问题丢进群里",
+            mark: "已发送 · 不能撤回",
+            consequence: "十分钟后，“抬头率”出现在三个班的群里。有人开始练：老师问问题时，要抬多高。",
+            scores: { spread: 2 }
+          }
+        ]
+      },
+      {
+        title: "盲盒",
+        day: "第 1 天",
+        clock: "21:40",
+        where: "班级群",
+        html:
+          '<p class="nar">晚自习铃响过半小时，陈亦舟在群里说了一句：</p>' +
+          '<div class="chat"><div class="avatar a-chen">陈</div><div class="bubble"><div class="who">陈亦舟<span>学习委员</span></div><p>规则没变，只是把公示日历换成盲盒。</p></div></div>' +
+          '<p class="nar">他很少在群里说话。这句话立刻被截了图，群里接着一片“那还查什么”“摆烂算了”。</p>',
+        prompt: "他这句话下面，你回——",
+        source: 'A 版 · 话题社区 · 第 1 天：陈亦舟原话“规则没变，只是把公示日历换成盲盒。”',
+        choices: [
+          {
+            text: "「那你告诉我：怎么查，才不算盲盒？」",
+            note: "把冷话变成问题",
+            mark: "已发送 · 不能撤回",
+            consequence: "陈亦舟 @你：“三个问题：谁来查，标准在哪，能不能申诉。你敢问吗？”",
+            scores: { ask: 2 }
+          },
+          {
+            text: "「别在群里说丧气话。作业写完了吗？」",
+            note: "把话题压回去",
+            mark: "已发送 · 不能撤回",
+            consequence: "陈亦舟回了一个句号。话题很快沉了下去。只有赵一鸣还在发“笑死”。",
+            scores: { steady: 1 }
+          },
+          {
+            text: "「……确实。」",
+            note: "顺着他说",
+            mark: "已发送 · 不能撤回",
+            consequence: "截图被转到校园墙。当晚新帖：《连五班学霸都说：换汤不换药》。陈亦舟没再说话。",
+            scores: { wait: 1 }
+          }
+        ]
+      },
+      {
+        title: "三连问",
+        day: "第 2 天",
+        clock: "12:20",
+        where: "教室",
+        html:
+          '<p class="nar">午休前，一张作业纸被推到你的桌角。是陈亦舟的字：</p>' +
+          '<div class="papertrail">抽查主体是谁？<br>标准是否公示？<br>结果能否申诉？<br>——不回答这三条，就只是换汤不换药。<div class="pt-meta">陈亦舟 · 作业纸</div></div>' +
+          '<p class="nar">他把笔帽盖上：“你是班长。你敢把它们抄到黑板上去吗？”</p>',
+        prompt: "你拿起粉笔——",
+        source: 'B 版 · 话题社区 · 第 1 天起：陈亦舟反复问的“抽查主体是谁？标准是否公示？结果能否申诉？——不回答这三条，就只是换汤不换药。”',
+        choices: [
+          {
+            text: "把三行完整抄上黑板，在旁边写：「周一班会，请周老师回答。」",
+            note: "完整地问",
+            mark: "粉笔落下",
+            consequence: "教室突然静了。周海峰走过来，把三行字看了一遍，只说：“周一班会，我回答。”陈亦舟在座位上，第一次抬头看了你一眼。",
+            scores: { ask: 3 }
+          },
+          {
+            text: "只抄最安全的一句：「抽查主体是谁？」",
+            note: "问一半",
+            mark: "粉笔落下",
+            consequence: "周海峰看到了，答得很客气：“这个看学校通知。”陈亦舟“哦”了一声——你分不清他是失望，还是早料到。",
+            scores: { ask: 1 }
+          },
+          {
+            text: "把纸折起来，塞进桌洞：「等老周自己说。」",
+            note: "等",
+            mark: "纸被折了两折",
+            consequence: "陈亦舟把纸收回去，折了两折：“行。那就继续不知道吧。”",
+            scores: { wait: 2 }
+          }
+        ]
+      },
+      {
+        title: "记档案",
+        day: "第 3 天",
+        clock: "19:48",
+        where: "私聊",
+        html:
+          '<p class="nar">何美玲在家长群里 @ 周老师三次，没有回复。然后她来找你。</p>' +
+          '<div class="chat"><div class="avatar a-he">何</div><div class="bubble"><div class="who">何美玲<span>5 班家长 · 家委会副主任</span></div><p>晓岚，阿姨不把你当外人。听说抽查要给孩子记档案，是真的吗？我家孩子回来连手机都不敢碰了。你老实告诉我。</p></div></div>' +
+          '<p class="beat">“记档案”这件事，你只在跨校家长群看过一眼。老师没说过，通知里也没有。</p>',
+        prompt: "你回——",
+        source: 'B 版 · 话题社区 · 何美玲的三原则要求；种子材料中家长圈流传的“改暗访、要记档案”。',
+        choices: [
+          {
+            text: "「阿姨，学校说‘不打分、不通报、不存档’，只是动态督导。」",
+            note: "给她一个答案",
+            mark: "已回复",
+            consequence: "她回了一个“好”，然后把这句话原样发回了家长群。十分钟后，有人问：“这是学校说的，还是你说的？”你忽然不知道怎么答。",
+            scores: { steady: 2 }
+          },
+          {
+            text: "「阿姨，这个我真的不确定。我把您的问题转给周老师。」",
+            note: "承认不知道",
+            mark: "已回复",
+            consequence: "周老师过了一会儿回你：“让我想想。”这是他第一次，没有直接说“等通知”。",
+            scores: { ask: 2 }
+          },
+          {
+            text: "把聊天截图发到班群：「大家看看，家长比我们还急。」",
+            note: "把私聊变成公开",
+            mark: "已发送",
+            consequence: "班群炸了。有人笑，有人骂。第二天，何美玲在群里说了一句：“某些班干部，我记住了。”",
+            scores: { spread: 2 }
+          }
+        ]
+      },
+      {
+        title: "签字",
+        day: "第 4 天",
+        clock: "17:20",
+        where: "家长群 / 私聊",
+        html:
+          '<p class="nar">何美玲在家长群发了一段长长的话：</p>' +
+          '<div class="chat"><div class="avatar a-he">何</div><div class="bubble group"><div class="who">何美玲<span>家长群</span></div><p>“不打分、不通报、不存档”——这三句话必须白纸黑字写进班会纪要！请周老师当场宣读并签字留痕。@周海峰</p></div></div>' +
+          '<div class="chat"><div class="avatar a-zhou">周</div><div class="bubble"><div class="who">周海峰<span>私聊</span></div><p>晓岚，这个字，我该签吗？</p></div></div>' +
+          '<p class="nar small">离第 7 天的班会，还有三天。</p>',
+        prompt: "你回复周老师——",
+        source: 'B 版 · 话题社区 · 何美玲：“‘不打分、不通报、不存档’——这三句话必须白纸黑字写进班会纪要！请周老师当场宣读并签字留痕。”',
+        choices: [
+          {
+            text: "「签吧。把话说在前面，大家才能安心。」",
+            note: "让他签",
+            mark: "已回复",
+            consequence: "周老师说：“好。如果到时候做不到，今天签字的人就是我。”家长群一片叫好。你盯着屏幕，忽然有点后悔。",
+            scores: { steady: 2 }
+          },
+          {
+            text: "「别签。谁也保证不了的事，不能写进纪要。」",
+            note: "让他不签",
+            mark: "已回复",
+            consequence: "周老师回你一个“嗯”。家长群那边，他一直没有说话。何美玲的最后一行消息停在“@周海峰”。",
+            scores: { wait: 2 }
+          },
+          {
+            text: "「要不……我们把全班想问的问题写成一张清单，您带到年级会上去问？」",
+            note: "把问题带上去",
+            mark: "已回复",
+            consequence: "他隔了很久才回：“你把清单收齐，周五给我。我去问。”那天晚上，你在《红旗记分本》最后一页写下第一个问题：谁来查？",
+            scores: { ask: 3 }
+          }
+        ]
+      }
+    ];
+
+    const state = { view: "cover", i: 0, picks: [], last: 0 };
+    let discovered = loadDiscovered();
+
+    function loadDiscovered() {
+      try {
+        const x = JSON.parse(localStorage.getItem("classmeeting-endings-v1") || "[]");
+        return Array.isArray(x) ? x.filter(k => ENDINGS[k]) : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveDiscovered() {
+      try { localStorage.setItem("classmeeting-endings-v1", JSON.stringify(discovered)); } catch (e) {}
+    }
+
+    function topbar(day, clock, where, i) {
+      return (
+        '<div class="topbar"><span><b>' + day + '</b> ' + clock + (where ? ' · ' + where : '') + '</span><span>' + (i + 1) + ' / 5</span></div>' +
+        '<div class="segments" aria-hidden="true">' +
+        CHAPTERS.map((_, j) => '<i class="' + (j < i ? 'done' : j === i ? 'now' : '') + '"></i>').join("") +
+        '</div>'
+      );
+    }
+
+    function cover() {
+      const found = discovered.length;
+      return (
+        '<section class="page cover">' +
+          '<div class="cover-top"><span class="eyebrow">MIROFISH 模拟改编 · 互动叙事</span><span class="edition">v1.0</span></div>' +
+          '<div class="flag-wrap">' +
+            '<svg class="flag" width="100" height="88" viewBox="0 0 100 88" aria-hidden="true">' +
+              '<line x1="14" y1="7" x2="14" y2="82" stroke="#4a3828" stroke-width="2.6" stroke-linecap="round"/>' +
+              '<path d="M14 11 C27 3 40 19 53 11 C66 3 78 17 91 10 L91 48 C78 55 66 40 53 48 C40 56 27 41 14 49 Z" fill="#c9473e"/>' +
+              '<path d="M14 49 C27 41 40 56 53 48 C66 40 78 55 91 48 L91 53 C78 60 66 45 53 53 C40 61 27 46 14 54 Z" fill="#9e2e28" opacity=".7"/>' +
+              '<text x="52" y="33" font-size="9.5" fill="#f7e7d7" text-anchor="middle" font-family="Songti SC, serif">流动红旗</text>' +
+            '</svg>' +
+          '</div>' +
+          '<h1>一场<em>没有标准答案</em><br>的班会</h1>' +
+          '<div class="three"><span>七天</span><i></i><span>一个班</span><i></i><span>五个问题</span></div>' +
+          '<p class="lede">学校一句话，取消了你们拼了一个学期的流动红旗。<br>你是高二（5）班班长林晓岚。<br>接下来的 7 天，<strong>每一条发出去的消息</strong>，都会决定这个班最后相信什么。</p>' +
+          '<div class="spacer"></div>' +
+          '<button class="primary" onclick="startStory()"><span>推门进教室</span><span>→</span></button>' +
+          '<div class="cover-meta"><span>竖屏 · 约 5 分钟 · 5 个结局</span><span>已发现 ' + found + ' / 5</span></div>' +
+          '<button class="ghost" onclick="openAbout()">这个剧是怎么来的？</button>' +
+          '<div class="cover-foot">全部人物与学校为虚构 · 依据 MiroFish 168 轮双平台模拟 · 引语来自原始动作日志</div>' +
+        '</section>'
+      );
+    }
+
+    function prologue() {
+      return (
+        '<section class="page">' +
+          '<div class="topbar"><span><b>第 0 天</b> 16:45 · 教室</span><span>序</span></div>' +
+          '<div class="segments" aria-hidden="true"><i class="now"></i><i></i><i></i><i></i><i></i></div>' +
+          '<div class="kicker">序 · 班会铃响</div>' +
+          '<h2 class="scene-title">三分钟</h2>' +
+          '<p class="nar">周海峰拿着那张通知推开门，走上讲台。</p>' +
+          '<div class="papertrail">“学校通知：优秀班级流动红旗评比取消，改成随机抽查。<br>具体怎么查，等学校通知。<br>这是上面的决定，大家心里有数。”<div class="pt-meta">周海峰 · 班会</div></div>' +
+          '<p class="nar">三分钟。班会结束。</p>' +
+          '<p class="beat">你的蓝色《红旗记分本》还夹在课本里。第一页写着：<strong>“11 月：我们赢回 0.5 分。”</strong></p>' +
+          '<p class="nar">手机在桌洞里震了一下。</p>' +
+          '<div class="spacer"></div>' +
+          '<button class="primary" onclick="openScene(0)"><span>手机在桌洞里震了一下</span><span>→</span></button>' +
+        '</section>'
+      );
+    }
+
+    function scene(i) {
+      const c = CHAPTERS[i];
+      const letters = ["A", "B", "C"];
+      const choices = c.choices.map((o, oi) =>
+        '<button class="choice" onclick="pick(' + i + ',' + oi + ')">' +
+          '<span class="choice-index">' + letters[oi] + '</span>' +
+          '<span class="choice-copy"><span>' + o.text + '</span><span class="choice-note">' + o.note + '</span></span>' +
+        '</button>'
+      ).join("");
+      return (
+        '<section class="page scene">' +
+          topbar(c.day, c.clock, c.where, i) +
+          '<div class="kicker">第 ' + (i + 1) + ' 幕 / 5</div>' +
+          '<h2 class="scene-title">' + c.title + '</h2>' +
+          c.html +
+          '<p class="ask">' + c.prompt + '</p>' +
+          '<div class="choices">' + choices + '</div>' +
+          '<details class="source"><summary>这一句，来自模拟</summary><p>' + c.source + '</p></details>' +
+        '</section>'
+      );
+    }
+
+    function outcome(i) {
+      const c = CHAPTERS[i];
+      const o = c.choices[state.picks[i]];
+      const toneKeys = Object.keys(o.scores);
+      const tone = toneKeys.map(k => TONES[k] + ' +' + o.scores[k]).join(" · ");
+      const nextLabel = i < 4 ? '继续 → 第 ' + (i + 2) + ' 幕' : '走进第 7 天 →';
+      return (
+        '<section class="page scene">' +
+          topbar(c.day, c.clock, c.where, i) +
+          '<div class="outcome-mark">' + o.mark + '</div>' +
+          '<div class="chosen">' + o.text + '</div>' +
+          '<p class="consequence">' + o.consequence + '</p>' +
+          '<div class="tendency">倾向 · <b>' + tone + '</b></div>' +
+          '<div class="spacer"></div>' +
+          '<button class="primary" onclick="nextScene(' + i + ')"><span>' + nextLabel + '</span><span>→</span></button>' +
+        '</section>'
+      );
+    }
+
+    function finale() {
+      return (
+        '<section class="page finale">' +
+          '<div class="daymark">第 7 天 · 16:45 · 班会</div>' +
+          '<h2>班会铃响。</h2>' +
+          '<p>周海峰推门进来。他没有拿通知。</p>' +
+          '<p>44 双眼睛抬起来。这一次，他们看的不是黑板。</p>' +
+          '<p>——你手里那本蓝色记分本，翻到了最后一页。</p>' +
+          '<div class="spacer"></div>' +
+          '<button class="primary" onclick="finishStory()"><span>翻开记分本</span><span>→</span></button>' +
+        '</section>'
+      );
+    }
+
+    function totalScores(picks) {
+      const t = { ask: 0, steady: 0, spread: 0, wait: 0 };
+      picks.forEach((pi, i) => {
+        if (pi == null) return;
+        const s = CHAPTERS[i].choices[pi].scores;
+        Object.keys(s).forEach(k => { t[k] += s[k]; });
+      });
+      return t;
+    }
+
+    function getEnding(picks) {
+      const t = totalScores(picks);
+      if (t.spread >= 4) return "rumor";
+      if (t.ask >= 6) return "together";
+      if (t.steady >= 4) return "selfcheck";
+      if (t.wait >= 3) return "silence";
+      return "half";
+    }
+
+    function ending() {
+      const id = getEnding(state.picks);
+      if (discovered.indexOf(id) === -1) { discovered.push(id); saveDiscovered(); }
+      const e = ENDINGS[id];
+      const t = totalScores(state.picks);
+      const max = Math.max(1, t.ask, t.steady, t.spread, t.wait);
+      const rows = Object.keys(TONES).map(k =>
+        '<div class="tend-row"><span class="tl">' + TONES[k] + '</span><span class="tend-track"><span class="tend-fill" style="width:' + Math.round(t[k] / max * 100) + '%"></span></span><span class="tn">' + t[k] + '</span></div>'
+      ).join("");
+      const list = ENDING_ORDER.map(k =>
+        '<div class="' + (discovered.indexOf(k) !== -1 ? 'seen' : '') + (k === id ? ' current' : '') + '"><span>ENDING ' + ENDINGS[k].n + '</span><span>' + (discovered.indexOf(k) !== -1 ? ENDINGS[k].title : '？？？') + '</span></div>'
+      ).join("");
+      const recap = state.picks.map((pi, i) =>
+        '<div><span>第 ' + (i + 1) + ' 幕 · ' + CHAPTERS[i].title + '</span><span>' + CHAPTERS[i].choices[pi].note + '</span></div>'
+      ).join("");
+      return (
+        '<section class="page ending">' +
+          '<div class="end-kicker">ENDING ' + e.n + ' / 05</div>' +
+          '<h2>' + e.title + '</h2>' +
+          '<div class="end-text">' + e.text.split("\n\n").map(p => '<p>' + p + '</p>').join("") + '</div>' +
+          '<div class="tendencies"><div class="tend-title">这 7 天，你让什么变多了</div>' + rows + '</div>' +
+          '<details class="source"><summary>你的五个瞬间</summary>' + recap + '</details>' +
+          '<div class="ending-list" style="margin-top:15px">' + list + '</div>' +
+          '<div class="mini-label">已发现 ' + discovered.length + ' / 5 个结局</div>' +
+          '<div class="spacer"></div>' +
+          '<button class="primary" onclick="restart()"><span>再走一遍这 7 天</span><span>↺</span></button>' +
+          '<button class="smallbtn" onclick="goCover()">回到封面</button>' +
+        '</section>'
+      );
+    }
+
+    function about() {
+      return (
+        '<section class="page about">' +
+          '<button class="backlink" onclick="goCover()">← 回到封面</button>' +
+          '<div class="kicker">创作说明</div>' +
+          '<h2>这个剧是怎么来的？</h2>' +
+          '<p>它改编自一次真实的 MiroFish 多智能体模拟：同一份 8300 字的虚构种子，同一个 168 小时的校园事件，A 版让班主任只说“这是上面的决定”，B 版让他把话说开并征集意见。</p>' +
+          '<p>模拟跑完 7 天、9 个智能体、两个平台，留下了 380 / 385 条动作记录。我们后来才发现：最可用的不是那两篇漂亮的 ReportAgent 报告，而是动作日志里几句带着火气的原话。</p>' +
+          '<ul>' +
+            '<li>刘思琪：“抬头率还让后排同学匿名扫码打分？？？”</li>' +
+            '<li>陈亦舟：“规则没变，只是把公示日历换成盲盒。”</li>' +
+            '<li>陈亦舟：“抽查主体是谁？标准是否公示？结果能否申诉？”</li>' +
+            '<li>何美玲：“‘不打分、不通报、不存档’——这三句话必须白纸黑字写进班会纪要！”</li>' +
+          '</ul>' +
+          '<p>于是我们把视角交给林晓岚——A 版里，那个在权威真空中被推出来收拾局面的人。五个选择，没有对错：你只是在决定，这 7 天里，<strong>问题、确定性、传言，还是沉默</strong>，哪一种会变多。</p>' +
+          '<p>本剧是创作，不是模拟记录本身；所有人物、学校、事件均为虚构。完整依据见项目里的《对比-基于动作日志.md》。</p>' +
+        '</section>'
+      );
+    }
+
+    function render() {
+      const app = document.getElementById("app");
+      let html = "";
+      if (state.view === "cover") html = cover();
+      else if (state.view === "about") html = about();
+      else if (state.view === "prologue") html = prologue();
+      else if (state.view === "scene") html = scene(state.i);
+      else if (state.view === "outcome") html = outcome(state.i);
+      else if (state.view === "finale") html = finale();
+      else if (state.view === "ending") html = ending();
+      app.innerHTML = html;
+      app.scrollTop = 0;
+    }
+
+    function startStory() {
+      state.view = "prologue";
+      render();
+    }
+
+    function openScene(i) {
+      state.i = i;
+      state.view = "scene";
+      render();
+    }
+
+    function pick(i, oi) {
+      state.i = i;
+      state.picks[i] = oi;
+      state.last = oi;
+      state.view = "outcome";
+      render();
+    }
+
+    function nextScene(i) {
+      if (i < CHAPTERS.length - 1) {
+        state.i = i + 1;
+        state.view = "scene";
+      } else {
+        state.view = "finale";
+      }
+      render();
+    }
+
+    function finishStory() {
+      state.view = "ending";
+      render();
+    }
+
+    function restart() {
+      state.i = 0;
+      state.picks = [];
+      state.last = 0;
+      state.view = "scene";
+      render();
+    }
+
+    function goCover() {
+      state.view = "cover";
+      state.i = 0;
+      state.picks = [];
+      render();
+    }
+
+    function openAbout() {
+      state.view = "about";
+      render();
+    }
+
+    document.addEventListener("keydown", function (ev) {
+      if (state.view === "scene" && ["1", "2", "3"].indexOf(ev.key) !== -1) {
+        const oi = Number(ev.key) - 1;
+        if (CHAPTERS[state.i].choices[oi]) pick(state.i, oi);
+      }
+      if (state.view === "outcome" && ev.key === "Enter") nextScene(state.i);
+    });
+
+    render();
+  </script>
+</body>
+</html>

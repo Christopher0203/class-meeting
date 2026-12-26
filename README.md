@@ -7,7 +7,9 @@
 
 ## 立刻试玩
 
-下载这个仓库，然后用 Chrome / Safari 打开：
+**在线地址：** <https://christopher0203.github.io/class-meeting/>
+
+或下载这个仓库，然后用 Chrome / Safari 打开：
 
 ```text
 03-互动剧原型/index.html
